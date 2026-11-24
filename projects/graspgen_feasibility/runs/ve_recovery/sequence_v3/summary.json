@@ -1,0 +1,203 @@
+{
+  "status": "success",
+  "continuous_physics_client": true,
+  "objects_removed": false,
+  "steps": [
+    {
+      "target": "cup",
+      "candidate_id": 33,
+      "task_success": true,
+      "grasp_success": true,
+      "failure_stage": null,
+      "error": null,
+      "animation": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\ve_recovery\\sequence_v3\\01_cup\\pick_place.gif"
+    },
+    {
+      "target": "milk",
+      "candidate_id": 33,
+      "task_success": true,
+      "grasp_success": true,
+      "failure_stage": null,
+      "error": null,
+      "animation": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\ve_recovery\\sequence_v3\\02_milk\\pick_place.gif"
+    },
+    {
+      "target": "pill",
+      "candidate_id": 33,
+      "task_success": true,
+      "grasp_success": true,
+      "failure_stage": null,
+      "error": null,
+      "animation": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\ve_recovery\\sequence_v3\\03_pill\\pick_place.gif"
+    },
+    {
+      "target": "VE",
+      "candidate_id": 55,
+      "task_success": true,
+      "grasp_success": true,
+      "failure_stage": null,
+      "error": null,
+      "animation": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\ve_recovery\\sequence_v3\\04_VE\\pick_place.gif"
+    }
+  ],
+  "settings": {
+    "collision_margin_m": 0.004,
+    "position_tolerance_m": 0.002,
+    "angle_tolerance_deg": 2,
+    "ik_initializations": 33,
+    "retreat": "vertical 0.12 m"
+  },
+  "limitations": "Non-active objects are static, as in baseline. All original objects retained with current poses. Simplified cylinder geometry and assumed friction/mass.",
+  "mapping": {
+    "passed": true,
+    "T_graspgen_base_simulation_tcp": [
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        -1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.2
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "official_collision_mesh_sha256": "553cbaa1383379bda82f72cd2328c70464b5395b239b0a1b97f1ed4da1303dbb",
+    "transformed_simulation_open_pad_centers_m": [
+      [
+        -0.06801731884479523,
+        2.9802322387695312e-08,
+        0.17696309089660645
+      ],
+      [
+        0.06801731139421463,
+        2.9802322387695312e-08,
+        0.17696309089660645
+      ]
+    ],
+    "official_mesh_open_pad_centers_m": [
+      [
+        -0.068017295,
+        5.4165000000000116e-05,
+        0.17696309999999998
+      ],
+      [
+        0.068017295,
+        -5.4165000000000116e-05,
+        0.17696309999999998
+      ]
+    ],
+    "pad_center_errors_m": [
+      5.413520369445567e-05,
+      5.419480556662915e-05
+    ],
+    "simulation_tcp_in_base_m": [
+      0.0,
+      7.450580596923828e-09,
+      0.19999998807907104
+    ],
+    "convention": "T_world_tcp = T_world_graspgen_base @ T_graspgen_base_simulation_tcp",
+    "limits": "Frame and open-pad landmarks verified; not proof of identical dynamics or all joint geometry."
+  },
+  "baseline_candidates_unchanged": true,
+  "fallback_ik_events": [
+    {
+      "position": [
+        0.6704880595207214,
+        -0.006907480061054239,
+        0.10943922579288481
+      ],
+      "accepted_seed_index": 12
+    },
+    {
+      "position": [
+        0.4942439022732701,
+        0.30463409220152143,
+        0.17695526778697968
+      ],
+      "accepted_seed_index": 30
+    }
+  ],
+  "final_physical_poses": {
+    "cup": [
+      [
+        0.307571152672102,
+        0.305936381936133,
+        0.06897377896560233
+      ],
+      [
+        4.431052397422918e-05,
+        3.5641020686436145e-05,
+        -0.09015402551781997,
+        0.9959278329523819
+      ]
+    ],
+    "milk": [
+      [
+        0.7528595670104898,
+        0.31834370228075604,
+        0.050228674744270674
+      ],
+      [
+        -6.0030971322063464e-05,
+        -8.448781364542139e-05,
+        0.0069777176133295205,
+        0.9999756500610405
+      ]
+    ],
+    "pill": [
+      [
+        0.4995357562737232,
+        0.15196893337497344,
+        0.04915693302897976
+      ],
+      [
+        8.188254993244431e-05,
+        2.3129326741310598e-05,
+        0.1500107649846394,
+        0.9886843597169956
+      ]
+    ],
+    "lotion": [
+      [
+        0.4587053669622881,
+        0.04596895839782021,
+        0.04525998351810278
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "VE": [
+      [
+        0.49960328122581116,
+        0.30887469909625703,
+        0.02121326468681248
+      ],
+      [
+        3.1928106742771675e-05,
+        5.4066499378624865e-05,
+        0.047003182570903794,
+        0.9988947376403662
+      ]
+    ]
+  },
+  "animation": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\ve_recovery\\sequence_v3\\sequence.gif"
+}

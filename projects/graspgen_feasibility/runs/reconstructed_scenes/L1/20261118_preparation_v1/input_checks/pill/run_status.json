@@ -1,0 +1,10 @@
+{
+  "scene_source": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\reconstructed_scenes\\L1\\20261118_preparation_v1\\scene.json",
+  "scene_fingerprint": "28b6b6a0bc4aa19de9ea4b645e8e2133987d59dffa3594a873e0054e77eacdc2",
+  "target": "pill",
+  "stages_completed": [
+    "prepare"
+  ],
+  "status": "prepared",
+  "current_stage": "prepare"
+}

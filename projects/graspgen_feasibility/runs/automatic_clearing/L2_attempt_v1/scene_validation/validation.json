@@ -1,0 +1,103 @@
+{
+  "scene": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\reconstructed_scenes\\L2\\20261119_preparation_v1\\scene.json",
+  "scene_fingerprint": "b8853750f8e67b5d3271c50ece2e7568e8b9655c27e107d17322ece5501b1b2c",
+  "object_count": 5,
+  "targets": {
+    "pill": {
+      "scene_loaded": true,
+      "start_collision": null
+    },
+    "VE": {
+      "scene_loaded": true,
+      "start_collision": null
+    },
+    "milk": {
+      "scene_loaded": true,
+      "start_collision": null
+    },
+    "lotion": {
+      "scene_loaded": true,
+      "start_collision": null
+    },
+    "cup": {
+      "scene_loaded": true,
+      "start_collision": null
+    }
+  },
+  "object_proxy_penetrations": [
+    {
+      "first": "lotion",
+      "second": "cup",
+      "penetration_m": 0.011213764591723767
+    }
+  ],
+  "graspgen_mapping": {
+    "passed": true,
+    "T_graspgen_base_simulation_tcp": [
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        -1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.2
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "official_collision_mesh_sha256": "553cbaa1383379bda82f72cd2328c70464b5395b239b0a1b97f1ed4da1303dbb",
+    "transformed_simulation_open_pad_centers_m": [
+      [
+        -0.06801731884479523,
+        -2.9802322387695312e-08,
+        0.17696306109428406
+      ],
+      [
+        0.06801730394363403,
+        -2.9802322387695312e-08,
+        0.17696309089660645
+      ]
+    ],
+    "official_mesh_open_pad_centers_m": [
+      [
+        -0.068017295,
+        5.4165000000000116e-05,
+        0.17696309999999998
+      ],
+      [
+        0.068017295,
+        -5.4165000000000116e-05,
+        0.17696309999999998
+      ]
+    ],
+    "pad_center_errors_m": [
+      5.419482153298119e-05,
+      5.413519918181272e-05
+    ],
+    "simulation_tcp_in_base_m": [
+      0.0,
+      0.0,
+      0.19999998807907104
+    ],
+    "convention": "T_world_tcp = T_world_graspgen_base @ T_graspgen_base_simulation_tcp",
+    "limits": "Frame and open-pad landmarks verified; not proof of identical dynamics or all joint geometry."
+  },
+  "grasp_executed": false,
+  "background_collision_modeled": false,
+  "scope": "Initial modeled scene checks only; reachability, unmodeled surroundings and grasp dynamics remain unverified.",
+  "initial_modeled_scene_passed": false
+}

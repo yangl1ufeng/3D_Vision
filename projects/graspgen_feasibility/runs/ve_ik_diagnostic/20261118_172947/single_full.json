@@ -1,0 +1,1226 @@
+{
+  "condition": "single_full",
+  "records": [
+    {
+      "candidate_id": 27,
+      "score": 0.8318178653717041,
+      "original_reason": "ik_unreachable: position_error=0.0240, angle_error=0.0092",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": false,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_ik",
+          "reason": "ik_unreachable: position_error=0.0240, angle_error=0.0092",
+          "seconds": 0.0015543999998044455,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 44,
+      "score": 0.8268957734107971,
+      "original_reason": "ik_unreachable: position_error=0.0101, angle_error=0.0057",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": false,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_ik",
+          "reason": "ik_unreachable: position_error=0.0101, angle_error=0.0057",
+          "seconds": 0.0015482000017073005,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 24,
+      "score": 0.8263514637947083,
+      "original_reason": "ik_unreachable: position_error=0.0718, angle_error=0.0144",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": false,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_ik",
+          "reason": "ik_unreachable: position_error=0.0718, angle_error=0.0144",
+          "seconds": 0.001581300000907504,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 59,
+      "score": 0.7991644144058228,
+      "original_reason": "ik_branch_discontinuity",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": false,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_ik",
+          "reason": "ik_branch_discontinuity",
+          "seconds": 0.0014917000007699244,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 58,
+      "score": 0.7897653579711914,
+      "original_reason": "pregrasp_collision: {'kind': 'environment_collision', 'object': 'table', 'link': 'robotiq_arg2f_base_link', 'distance_m': -0.0005549142558360833}",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": true,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_collision",
+          "pregrasp_q_rad": [
+            0.42310953718788724,
+            -0.9418015522803205,
+            1.9817955168963808,
+            -2.0770553780897267,
+            -3.1122707681216717,
+            0.5466898438044221
+          ],
+          "reason": "pregrasp_collision: {'kind': 'environment_collision', 'object': 'table', 'link': 'robotiq_arg2f_base_link', 'distance_m': -0.0005549142558360833}",
+          "seconds": 0.0032296000008500414,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 50,
+      "score": 0.7896696925163269,
+      "original_reason": "ik_branch_discontinuity",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": false,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_ik",
+          "reason": "ik_branch_discontinuity",
+          "seconds": 0.0015839999996387633,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 37,
+      "score": 0.7721795439720154,
+      "original_reason": "ik_unreachable: position_error=0.0301, angle_error=0.0110",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": false,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_ik",
+          "reason": "ik_unreachable: position_error=0.0301, angle_error=0.0110",
+          "seconds": 0.0015210000001388835,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 47,
+      "score": 0.7699337005615234,
+      "original_reason": "ik_unreachable: position_error=0.1248, angle_error=0.0221",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": false,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_ik",
+          "reason": "ik_unreachable: position_error=0.1248, angle_error=0.0221",
+          "seconds": 0.0015135000012378441,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 16,
+      "score": 0.7698342800140381,
+      "original_reason": "ik_unreachable: position_error=0.0359, angle_error=0.0071",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": false,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_ik",
+          "reason": "ik_unreachable: position_error=0.0359, angle_error=0.0071",
+          "seconds": 0.0015566999991278863,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 48,
+      "score": 0.7642130851745605,
+      "original_reason": "pregrasp_collision: {'kind': 'environment_collision', 'object': 'cup', 'link': 'left_outer_finger', 'distance_m': 0.0014571094845688827}",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": true,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_collision",
+          "pregrasp_q_rad": [
+            0.3231925450084896,
+            -1.157281453462144,
+            2.0044816741258504,
+            -2.5911272302297945,
+            -2.727856423268963,
+            -2.9751792823994396
+          ],
+          "reason": "pregrasp_collision: {'kind': 'environment_collision', 'object': 'cup', 'link': 'left_outer_finger', 'distance_m': 0.0014571094845688827}",
+          "seconds": 0.003197899999577203,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 36,
+      "score": 0.7610461711883545,
+      "original_reason": "pregrasp_collision: {'kind': 'environment_collision', 'object': 'cup', 'link': 'right_inner_finger', 'distance_m': -0.00294511856275282}",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": true,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_collision",
+          "pregrasp_q_rad": [
+            0.20109667914176033,
+            -1.0657882019398932,
+            1.3752575731778327,
+            -1.5554843611067324,
+            -2.3318663185683834,
+            0.2827945390871678
+          ],
+          "reason": "pregrasp_collision: {'kind': 'environment_collision', 'object': 'cup', 'link': 'right_inner_finger', 'distance_m': -0.00294511856275282}",
+          "seconds": 0.002993399999468238,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 23,
+      "score": 0.7532256245613098,
+      "original_reason": "ik_unreachable: position_error=0.0867, angle_error=0.0499",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": false,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_ik",
+          "reason": "ik_unreachable: position_error=0.0867, angle_error=0.0499",
+          "seconds": 0.0016044000003603287,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 3,
+      "score": 0.7489094138145447,
+      "original_reason": "ik_unreachable: position_error=0.0176, angle_error=0.0059",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": false,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_ik",
+          "reason": "ik_unreachable: position_error=0.0176, angle_error=0.0059",
+          "seconds": 0.0015746999997645617,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 5,
+      "score": 0.7246571183204651,
+      "original_reason": "ik_unreachable: position_error=0.0903, angle_error=0.0423",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": false,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_ik",
+          "reason": "ik_unreachable: position_error=0.0903, angle_error=0.0423",
+          "seconds": 0.0015852999986236682,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 8,
+      "score": 0.7139591574668884,
+      "original_reason": "ik_unreachable: position_error=0.1854, angle_error=0.0180",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": false,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_ik",
+          "reason": "ik_unreachable: position_error=0.1854, angle_error=0.0180",
+          "seconds": 0.0015600000006088521,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 53,
+      "score": 0.7019220590591431,
+      "original_reason": "ik_unreachable: position_error=0.0999, angle_error=0.0167",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": false,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_ik",
+          "reason": "ik_unreachable: position_error=0.0999, angle_error=0.0167",
+          "seconds": 0.0015705999994679587,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 12,
+      "score": 0.6972516775131226,
+      "original_reason": "ik_unreachable: position_error=0.0743, angle_error=0.0142",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": false,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_ik",
+          "reason": "ik_unreachable: position_error=0.0743, angle_error=0.0142",
+          "seconds": 0.0015782000009494368,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 45,
+      "score": 0.6899192333221436,
+      "original_reason": "ik_branch_discontinuity",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": false,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_ik",
+          "reason": "ik_branch_discontinuity",
+          "seconds": 0.0013956999991933117,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 19,
+      "score": 0.6794179081916809,
+      "original_reason": "ik_unreachable: position_error=0.1232, angle_error=0.0191",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": false,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_ik",
+          "reason": "ik_unreachable: position_error=0.1232, angle_error=0.0191",
+          "seconds": 0.0016100000011647353,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 40,
+      "score": 0.6658902764320374,
+      "original_reason": "pregrasp_collision: {'kind': 'environment_collision', 'object': 'lotion', 'link': 'right_inner_finger', 'distance_m': 0.0019541899024118972}",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": true,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_collision",
+          "pregrasp_q_rad": [
+            0.004403076225967695,
+            -1.5677767341020723,
+            2.175338997323987,
+            -2.7430803471020835,
+            -2.0025911371093126,
+            -1.132659001370314
+          ],
+          "reason": "pregrasp_collision: {'kind': 'environment_collision', 'object': 'lotion', 'link': 'right_inner_finger', 'distance_m': 0.0019541899024118972}",
+          "seconds": 0.002975200000946643,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 31,
+      "score": 0.6577526330947876,
+      "original_reason": "pregrasp_collision: {'kind': 'environment_collision', 'object': 'table', 'link': 'wrist_2_link', 'distance_m': -0.0014358667567884644}",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": true,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_collision",
+          "pregrasp_q_rad": [
+            -0.9741689809542149,
+            -0.8364400458045558,
+            1.6016957691464437,
+            -0.7723109935234578,
+            -0.4600579194277805,
+            -1.6006079701252653
+          ],
+          "reason": "pregrasp_collision: {'kind': 'environment_collision', 'object': 'table', 'link': 'wrist_2_link', 'distance_m': -0.0014358667567884644}",
+          "seconds": 0.003516499999022926,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 25,
+      "score": 0.6553900241851807,
+      "original_reason": "ik_branch_discontinuity",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": false,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_ik",
+          "reason": "ik_branch_discontinuity",
+          "seconds": 0.0014549999996233964,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 28,
+      "score": 0.6226097345352173,
+      "original_reason": "ik_unreachable: position_error=0.0837, angle_error=0.0153",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": false,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_ik",
+          "reason": "ik_unreachable: position_error=0.0837, angle_error=0.0153",
+          "seconds": 0.0015323999996326165,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 49,
+      "score": 0.6184201240539551,
+      "original_reason": "ik_unreachable: position_error=0.0891, angle_error=0.0166",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": false,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_ik",
+          "reason": "ik_unreachable: position_error=0.0891, angle_error=0.0166",
+          "seconds": 0.0014783000005991198,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 22,
+      "score": 0.6050946712493896,
+      "original_reason": "ik_unreachable: position_error=0.1667, angle_error=0.0194",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": false,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_ik",
+          "reason": "ik_unreachable: position_error=0.1667, angle_error=0.0194",
+          "seconds": 0.0014501999994536163,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 54,
+      "score": 0.5943407416343689,
+      "original_reason": "ik_unreachable: position_error=0.0281, angle_error=0.0049",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": false,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_ik",
+          "reason": "ik_unreachable: position_error=0.0281, angle_error=0.0049",
+          "seconds": 0.0015154999982769368,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 62,
+      "score": 0.5927115082740784,
+      "original_reason": "ik_unreachable: position_error=0.0793, angle_error=0.0294",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": false,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_ik",
+          "reason": "ik_unreachable: position_error=0.0793, angle_error=0.0294",
+          "seconds": 0.0015681999993830686,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 30,
+      "score": 0.5867928862571716,
+      "original_reason": "ik_unreachable: position_error=0.1536, angle_error=0.0180",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": false,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_ik",
+          "reason": "ik_unreachable: position_error=0.1536, angle_error=0.0180",
+          "seconds": 0.0014841000011074357,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 41,
+      "score": 0.5750108957290649,
+      "original_reason": "ik_unreachable: position_error=0.1780, angle_error=0.0169",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": false,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_ik",
+          "reason": "ik_unreachable: position_error=0.1780, angle_error=0.0169",
+          "seconds": 0.001448799999707262,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 18,
+      "score": 0.5747069716453552,
+      "original_reason": "ik_branch_discontinuity",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": false,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_ik",
+          "reason": "ik_branch_discontinuity",
+          "seconds": 0.0015566999991278863,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 20,
+      "score": 0.5638989210128784,
+      "original_reason": "ik_branch_discontinuity",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": false,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_ik",
+          "reason": "ik_branch_discontinuity",
+          "seconds": 0.001141000000643544,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 52,
+      "score": 0.5563316941261292,
+      "original_reason": "ik_unreachable: position_error=0.0328, angle_error=0.0057",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": false,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_ik",
+          "reason": "ik_unreachable: position_error=0.0328, angle_error=0.0057",
+          "seconds": 0.0014465999993262812,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 63,
+      "score": 0.5525668263435364,
+      "original_reason": "ik_unreachable: position_error=0.1411, angle_error=0.0177",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": false,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_ik",
+          "reason": "ik_unreachable: position_error=0.1411, angle_error=0.0177",
+          "seconds": 0.0014365000006364426,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 2,
+      "score": 0.5446749925613403,
+      "original_reason": "pregrasp_collision: {'kind': 'environment_collision', 'object': 'table', 'link': 'forearm_link', 'distance_m': -0.20368754347451182}",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": true,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_collision",
+          "pregrasp_q_rad": [
+            -0.9593196595241089,
+            -0.16740311998903668,
+            1.9493354881064704,
+            0.3945328125090253,
+            -0.6253939777841628,
+            0.8443717991707191
+          ],
+          "reason": "pregrasp_collision: {'kind': 'environment_collision', 'object': 'table', 'link': 'forearm_link', 'distance_m': -0.20368754347451182}",
+          "seconds": 0.0031846000001678476,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 11,
+      "score": 0.5362434387207031,
+      "original_reason": "ik_unreachable: position_error=0.0701, angle_error=0.0138",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": false,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_ik",
+          "reason": "ik_unreachable: position_error=0.0701, angle_error=0.0138",
+          "seconds": 0.0015893999989202712,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 4,
+      "score": 0.5274554491043091,
+      "original_reason": "pregrasp_collision: {'kind': 'environment_collision', 'object': 'table', 'link': 'upper_arm_link', 'distance_m': 0.0033136258623173796}",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": true,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_collision",
+          "pregrasp_q_rad": [
+            -0.45985523967710806,
+            0.05946741486365781,
+            1.6927533295561474,
+            -3.0038738935345966,
+            1.3797528706877102,
+            0.07044690168101786
+          ],
+          "reason": "pregrasp_collision: {'kind': 'environment_collision', 'object': 'table', 'link': 'upper_arm_link', 'distance_m': 0.0033136258623173796}",
+          "seconds": 0.00304859999960172,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 15,
+      "score": 0.5128093957901001,
+      "original_reason": "ik_unreachable: position_error=0.1826, angle_error=0.0202",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": false,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_ik",
+          "reason": "ik_unreachable: position_error=0.1826, angle_error=0.0202",
+          "seconds": 0.0014762000009795884,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 17,
+      "score": 0.4894839823246002,
+      "original_reason": "approach_collision: {'kind': 'environment_collision', 'object': 'cup', 'link': 'right_outer_finger', 'distance_m': 0.003988369196202967}",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": true,
+          "approach_ik_passed": false,
+          "stage": "approach_collision",
+          "pregrasp_q_rad": [
+            -0.3753004538506741,
+            -1.6177028090820147,
+            2.1399576787432935,
+            -2.591934643579026,
+            -1.448557728636609,
+            -0.09403132941560122
+          ],
+          "approach_step": 9,
+          "reason": "approach_collision: {'kind': 'environment_collision', 'object': 'cup', 'link': 'right_outer_finger', 'distance_m': 0.003988369196202967}",
+          "seconds": 0.06973870000001625,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 39,
+      "score": 0.4863400459289551,
+      "original_reason": "pregrasp_collision: {'kind': 'self_collision', 'links': ['forearm_link', 'wrist_2_link'], 'distance_m': -0.008199825222479785}",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": true,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_collision",
+          "pregrasp_q_rad": [
+            0.3194060678707311,
+            -0.25357719147216606,
+            1.5897070885478755,
+            0.8161753476524547,
+            -2.626941589902661,
+            -1.1219477122877537
+          ],
+          "reason": "pregrasp_collision: {'kind': 'self_collision', 'links': ['forearm_link', 'wrist_2_link'], 'distance_m': -0.008199825222479785}",
+          "seconds": 0.0035754000000451924,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 56,
+      "score": 0.4835100471973419,
+      "original_reason": "pregrasp_collision: {'kind': 'environment_collision', 'object': 'table', 'link': 'forearm_link', 'distance_m': -0.22902878697555779}",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": true,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_collision",
+          "pregrasp_q_rad": [
+            -0.49669493854988245,
+            -0.0016407038337913349,
+            1.7569942285330429,
+            -2.987171290186543,
+            1.2763412839739958,
+            0.844931106068735
+          ],
+          "reason": "pregrasp_collision: {'kind': 'environment_collision', 'object': 'table', 'link': 'forearm_link', 'distance_m': -0.22902878697555779}",
+          "seconds": 0.0026533999989624135,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 60,
+      "score": 0.48260781168937683,
+      "original_reason": "pregrasp_collision: {'kind': 'self_collision', 'links': ['forearm_link', 'left_outer_knuckle'], 'distance_m': -0.014178989707147713}",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": true,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_collision",
+          "pregrasp_q_rad": [
+            -0.32992393727130187,
+            -0.32815499136346604,
+            2.51979544973506,
+            0.8720423467262677,
+            -1.5145723571260008,
+            -0.05814614122400785
+          ],
+          "reason": "pregrasp_collision: {'kind': 'self_collision', 'links': ['forearm_link', 'left_outer_knuckle'], 'distance_m': -0.014178989707147713}",
+          "seconds": 0.0031933000009303214,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 32,
+      "score": 0.4724450707435608,
+      "original_reason": "ik_unreachable: position_error=0.1121, angle_error=0.0138",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": false,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_ik",
+          "reason": "ik_unreachable: position_error=0.1121, angle_error=0.0138",
+          "seconds": 0.0016869999999471474,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 57,
+      "score": 0.43967583775520325,
+      "original_reason": "ik_unreachable: position_error=0.3221, angle_error=0.0165",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": false,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_ik",
+          "reason": "ik_unreachable: position_error=0.3221, angle_error=0.0165",
+          "seconds": 0.0014699000003020046,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 9,
+      "score": 0.4333093762397766,
+      "original_reason": "approach_collision: {'kind': 'environment_collision', 'object': 'pill', 'link': 'right_inner_finger_pad', 'distance_m': 0.002994509905309568}",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": true,
+          "approach_ik_passed": false,
+          "stage": "approach_collision",
+          "pregrasp_q_rad": [
+            0.12671477972537293,
+            -1.3173020793875143,
+            1.708488651596797,
+            -2.037811357441028,
+            -2.1991438833661188,
+            -1.5447359642393808
+          ],
+          "approach_step": 6,
+          "reason": "approach_collision: {'kind': 'environment_collision', 'object': 'pill', 'link': 'right_inner_finger_pad', 'distance_m': 0.002994509905309568}",
+          "seconds": 0.0475096999998641,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 61,
+      "score": 0.42533037066459656,
+      "original_reason": "ik_unreachable: position_error=0.1674, angle_error=0.0192",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": false,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_ik",
+          "reason": "ik_unreachable: position_error=0.1674, angle_error=0.0192",
+          "seconds": 0.001530399998955545,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 34,
+      "score": 0.4167138934135437,
+      "original_reason": "ik_unreachable: position_error=0.0091, angle_error=0.0019",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": false,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_ik",
+          "reason": "ik_unreachable: position_error=0.0091, angle_error=0.0019",
+          "seconds": 0.0016845999998622574,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 42,
+      "score": 0.41589978337287903,
+      "original_reason": "ik_unreachable: position_error=0.1194, angle_error=0.0198",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": false,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_ik",
+          "reason": "ik_unreachable: position_error=0.1194, angle_error=0.0198",
+          "seconds": 0.0016121999997267267,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 29,
+      "score": 0.4048193693161011,
+      "original_reason": "ik_unreachable: position_error=0.1620, angle_error=0.0176",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": false,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_ik",
+          "reason": "ik_unreachable: position_error=0.1620, angle_error=0.0176",
+          "seconds": 0.0016321000002790242,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 13,
+      "score": 0.3782491385936737,
+      "original_reason": "ik_unreachable: position_error=0.1412, angle_error=0.0213",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": false,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_ik",
+          "reason": "ik_unreachable: position_error=0.1412, angle_error=0.0213",
+          "seconds": 0.002249400000437163,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 35,
+      "score": 0.36828479170799255,
+      "original_reason": "ik_branch_discontinuity",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": false,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_ik",
+          "reason": "ik_branch_discontinuity",
+          "seconds": 0.0019351999999344116,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 0,
+      "score": 0.35616666078567505,
+      "original_reason": "ik_unreachable: position_error=0.1862, angle_error=0.0042",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": false,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_ik",
+          "reason": "ik_unreachable: position_error=0.1862, angle_error=0.0042",
+          "seconds": 0.0016930000001593726,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 51,
+      "score": 0.35464221239089966,
+      "original_reason": "ik_unreachable: position_error=0.0813, angle_error=0.0120",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": false,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_ik",
+          "reason": "ik_unreachable: position_error=0.0813, angle_error=0.0120",
+          "seconds": 0.001722300001347321,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 33,
+      "score": 0.3398420512676239,
+      "original_reason": "approach_collision: {'kind': 'environment_collision', 'object': 'table', 'link': 'right_inner_finger_pad', 'distance_m': 0.003970424564759817}",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": true,
+          "approach_ik_passed": false,
+          "stage": "approach_collision",
+          "pregrasp_q_rad": [
+            -0.6689384933442568,
+            -1.1592294937474945,
+            1.4165943566708785,
+            -1.494583861532995,
+            -1.0194877251376155,
+            1.0656849493085945
+          ],
+          "approach_step": 24,
+          "reason": "approach_collision: {'kind': 'environment_collision', 'object': 'table', 'link': 'right_inner_finger_pad', 'distance_m': 0.003970424564759817}",
+          "seconds": 0.182380700000067,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 6,
+      "score": 0.3364834487438202,
+      "original_reason": "pregrasp_collision: {'kind': 'environment_collision', 'object': 'table', 'link': 'left_outer_finger', 'distance_m': -0.010266858302158687}",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": true,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_collision",
+          "pregrasp_q_rad": [
+            -0.8576778080750316,
+            -0.6577633250005999,
+            1.1413570964813085,
+            -0.5846138611699851,
+            -0.6853747805580754,
+            -0.5342124995143225
+          ],
+          "reason": "pregrasp_collision: {'kind': 'environment_collision', 'object': 'table', 'link': 'left_outer_finger', 'distance_m': -0.010266858302158687}",
+          "seconds": 0.0029978999991726596,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 38,
+      "score": 0.3294301927089691,
+      "original_reason": "ik_unreachable: position_error=0.0531, angle_error=0.0108",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": false,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_ik",
+          "reason": "ik_unreachable: position_error=0.0531, angle_error=0.0108",
+          "seconds": 0.0016324999996868428,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 26,
+      "score": 0.32299718260765076,
+      "original_reason": "ik_unreachable: position_error=0.0060, angle_error=0.0012",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": false,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_ik",
+          "reason": "ik_unreachable: position_error=0.0060, angle_error=0.0012",
+          "seconds": 0.0017113000012614066,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 1,
+      "score": 0.3205442726612091,
+      "original_reason": "pregrasp_collision: {'kind': 'self_collision', 'links': ['forearm_link', 'wrist_2_link'], 'distance_m': -0.01225185421036305}",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": true,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_collision",
+          "pregrasp_q_rad": [
+            0.14636563792027824,
+            -0.1671755358251925,
+            1.7878164832789407,
+            0.8384187724654533,
+            -2.27901131280743,
+            -0.37162631037387417
+          ],
+          "reason": "pregrasp_collision: {'kind': 'self_collision', 'links': ['forearm_link', 'wrist_2_link'], 'distance_m': -0.01225185421036305}",
+          "seconds": 0.003019300000232761,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 55,
+      "score": 0.3158814609050751,
+      "original_reason": "ik_unreachable: position_error=0.0045, angle_error=0.0013",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": false,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_ik",
+          "reason": "ik_unreachable: position_error=0.0045, angle_error=0.0013",
+          "seconds": 0.002136600000085309,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 14,
+      "score": 0.3037945330142975,
+      "original_reason": "ik_branch_discontinuity",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": false,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_ik",
+          "reason": "ik_branch_discontinuity",
+          "seconds": 0.0014895000003889436,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 10,
+      "score": 0.30322250723838806,
+      "original_reason": "ik_unreachable: position_error=0.1057, angle_error=0.0159",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": false,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_ik",
+          "reason": "ik_unreachable: position_error=0.1057, angle_error=0.0159",
+          "seconds": 0.0014718000002176268,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 7,
+      "score": 0.29594606161117554,
+      "original_reason": "ik_branch_discontinuity",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": false,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_ik",
+          "reason": "ik_branch_discontinuity",
+          "seconds": 0.0015864999986661132,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 21,
+      "score": 0.2660870850086212,
+      "original_reason": "ik_unreachable: position_error=0.1261, angle_error=0.0162",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": false,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_ik",
+          "reason": "ik_unreachable: position_error=0.1261, angle_error=0.0162",
+          "seconds": 0.0015857000016694656,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 46,
+      "score": 0.21396619081497192,
+      "original_reason": "ik_unreachable: position_error=0.0445, angle_error=0.0074",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": false,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_ik",
+          "reason": "ik_unreachable: position_error=0.0445, angle_error=0.0074",
+          "seconds": 0.001669099998252932,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    },
+    {
+      "candidate_id": 43,
+      "score": 0.1666758954524994,
+      "original_reason": "ik_unreachable: position_error=0.0268, angle_error=0.0048",
+      "trials": [
+        {
+          "status": "rejected",
+          "pregrasp_ik_passed": false,
+          "approach_ik_passed": false,
+          "stage": "pregrasp_ik",
+          "reason": "ik_unreachable: position_error=0.0268, angle_error=0.0048",
+          "seconds": 0.0016056999993452337,
+          "seed_index": 0
+        }
+      ],
+      "status": "rejected"
+    }
+  ],
+  "elapsed_seconds": 0.4299537999995664,
+  "validated_ids": [],
+  "original_49_validated_ids": [],
+  "original_49_pregrasp_ik_recovered_ids": [],
+  "trial_failure_counts": {
+    "ik_unreachable": 40,
+    "ik_branch_discontinuity": 9,
+    "pregrasp_collision": 12,
+    "approach_collision": 3
+  }
+}

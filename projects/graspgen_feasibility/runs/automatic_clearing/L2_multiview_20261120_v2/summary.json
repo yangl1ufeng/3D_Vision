@@ -1,0 +1,273 @@
+{
+  "status": "needs_review",
+  "goal_targets": [
+    "VE"
+  ],
+  "steps": [
+    {
+      "target": "cup",
+      "candidate_id": 38,
+      "drop_xy_robot_m": [
+        0.2,
+        -0.35
+      ],
+      "task_success": true,
+      "grasp_success": true,
+      "failure_stage": null,
+      "error": null,
+      "hold_min_lift_m": 0.1411840730093283,
+      "animation": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L2_multiview_20261120_v2\\execution_01_cup\\pick_place.gif"
+    },
+    {
+      "target": "milk",
+      "candidate_id": 33,
+      "drop_xy_robot_m": [
+        0.65,
+        0.25
+      ],
+      "task_success": true,
+      "grasp_success": true,
+      "failure_stage": null,
+      "error": null,
+      "hold_min_lift_m": 0.1402597562302651,
+      "animation": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L2_multiview_20261120_v2\\execution_02_milk\\pick_place.gif"
+    }
+  ],
+  "decisions": [
+    "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L2_multiview_20261120_v2\\round_01\\decision.json",
+    "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L2_multiview_20261120_v2\\round_02\\decision.json",
+    "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L2_multiview_20261120_v2\\round_03\\decision.json"
+  ],
+  "candidate_selection": "unchanged GraspGen poses, score descending",
+  "collision_margin_m": 0.004,
+  "preview_physics_separate_from_execution": true,
+  "limitations": "Bounded greedy search, fixed-pose upright proxies, inactive objects static; no guarantee of globally minimal moves.",
+  "mapping": {
+    "passed": true,
+    "T_graspgen_base_simulation_tcp": [
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        -1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.2
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "official_collision_mesh_sha256": "553cbaa1383379bda82f72cd2328c70464b5395b239b0a1b97f1ed4da1303dbb",
+    "transformed_simulation_open_pad_centers_m": [
+      [
+        -0.06801731884479523,
+        2.9802322387695312e-08,
+        0.17696309089660645
+      ],
+      [
+        0.06801731139421463,
+        2.9802322387695312e-08,
+        0.17696309089660645
+      ]
+    ],
+    "official_mesh_open_pad_centers_m": [
+      [
+        -0.068017295,
+        5.4165000000000116e-05,
+        0.17696309999999998
+      ],
+      [
+        0.068017295,
+        -5.4165000000000116e-05,
+        0.17696309999999998
+      ]
+    ],
+    "pad_center_errors_m": [
+      5.413520369445567e-05,
+      5.419480556662915e-05
+    ],
+    "simulation_tcp_in_base_m": [
+      0.0,
+      7.450580596923828e-09,
+      0.19999998807907104
+    ],
+    "convention": "T_world_tcp = T_world_graspgen_base @ T_graspgen_base_simulation_tcp",
+    "limits": "Frame and open-pad landmarks verified; not proof of identical dynamics or all joint geometry."
+  },
+  "reason": "No complete action passed within configured search budget; no execution attempted in this round",
+  "completed_objects": [
+    "cup",
+    "milk"
+  ],
+  "remaining_goals": [
+    "VE"
+  ],
+  "all_original_bodies_retained": true,
+  "final_state": {
+    "poses": {
+      "cup": [
+        [
+          0.21161855551036698,
+          -0.34474276409443233,
+          0.06960439450787452
+        ],
+        [
+          4.3792618040950935e-06,
+          -4.456825789543957e-05,
+          -0.10539357443322543,
+          0.9944305870510423
+        ]
+      ],
+      "lotion": [
+        [
+          0.5368077638577438,
+          -0.01606176896285342,
+          0.044595336476188914
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "milk": [
+        [
+          0.6507382313426827,
+          0.24817383219100128,
+          0.05080245776905782
+        ],
+        [
+          -8.251862697122496e-05,
+          7.355232364931665e-05,
+          0.00653658363731313,
+          0.999978630199208
+        ]
+      ],
+      "pill": [
+        [
+          0.5753216076937557,
+          -0.025161987323112634,
+          0.046887979013838434
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "VE": [
+        [
+          0.4927946995238153,
+          0.011643444634845164,
+          0.02481645510087948
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "joints": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        -3.1212390719517484e-08,
+        3.2247241335547905e-11
+      ],
+      [
+        -1.5400000047057567,
+        -1.7999169255739078e-10
+      ],
+      [
+        1.3400000174975257,
+        -3.826815253571425e-11
+      ],
+      [
+        -1.3699999299826846,
+        2.4689339461758664e-10
+      ],
+      [
+        -1.5707957574213958,
+        -3.765350362235076e-10
+      ],
+      [
+        -2.4627622873971665e-08,
+        -9.385445207468757e-10
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        2.7729892272861725e-20,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        -5.752870221997878e-08,
+        -2.463307335887066e-14
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        -7.279262798187824e-06,
+        -9.32618565707699e-13
+      ],
+      [
+        -1.2286533998505064e-05,
+        -1.580208186524601e-12
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        1.5028832370796394e-05,
+        1.9065582446131657e-12
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        -1.603569417631185e-05,
+        -2.0584679794044547e-12
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  "elapsed_seconds": 572.8480012999999,
+  "source_candidates_unchanged": true,
+  "animation": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L2_multiview_20261120_v2\\sequence.gif"
+}

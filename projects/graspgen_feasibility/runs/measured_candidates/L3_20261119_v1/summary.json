@@ -1,0 +1,66 @@
+{
+  "status": "inference_only",
+  "grasp_executed": false,
+  "execution_eligible": false,
+  "objects": {
+    "cup": {
+      "passed": true,
+      "candidate_count": 64,
+      "point_count": 4061,
+      "min_score": 0.12710028886795044,
+      "max_score": 0.9175200462341309,
+      "inference_seconds": 0.4838639999998122,
+      "candidate_sha256": "97e6076acb80cf8d27971533589739200fc48fec4734472390f8938aaaaaddf7",
+      "error": null,
+      "process_returncode": 0
+    },
+    "lotion": {
+      "passed": true,
+      "candidate_count": 64,
+      "point_count": 523,
+      "min_score": 0.1182507649064064,
+      "max_score": 0.8123753070831299,
+      "inference_seconds": 0.5104182000004585,
+      "candidate_sha256": "42f9f6a811780323f54e8f32addfacbccbbc780c5f256f3e8a1ef711328bc0d0",
+      "error": null,
+      "process_returncode": 0
+    },
+    "pill": {
+      "passed": true,
+      "candidate_count": 64,
+      "point_count": 1815,
+      "min_score": 0.21682289242744446,
+      "max_score": 0.8809090852737427,
+      "inference_seconds": 0.47117960000014136,
+      "candidate_sha256": "ec6dc426ae42eb34062af31e1d4e0b9cb426712290e1e4b14b5a52ef440be7af",
+      "error": null,
+      "process_returncode": 0
+    },
+    "VE": {
+      "passed": true,
+      "candidate_count": 64,
+      "point_count": 1415,
+      "min_score": 0.1976507306098938,
+      "max_score": 0.7863354086875916,
+      "inference_seconds": 0.4885952000004181,
+      "candidate_sha256": "6290b6ae4eec554f9bb5777a7f0f7eaade1dfc91b2c96aa08d29f3a657f171ae",
+      "error": null,
+      "process_returncode": 0
+    },
+    "milk": {
+      "passed": true,
+      "candidate_count": 64,
+      "point_count": 1230,
+      "min_score": 0.13671407103538513,
+      "max_score": 0.9376282095909119,
+      "inference_seconds": 0.4788652999995975,
+      "candidate_sha256": "af98bd7a17db03bc751f77b16737143f2a4543085b3f5c0b6757d10922ab0cb4",
+      "error": null,
+      "process_returncode": 0
+    }
+  },
+  "physical_execution_reason": "No validated six-degree-of-freedom collision geometry or object support dynamics",
+  "source_manifest_sha256": "442c3ad9f7d2181b610ce434775c45f853fcd90917b3d6c8863184b75087bd6a",
+  "all_inferences_passed": true,
+  "total_candidates": 320
+}

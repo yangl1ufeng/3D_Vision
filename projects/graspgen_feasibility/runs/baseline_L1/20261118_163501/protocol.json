@@ -1,0 +1,67 @@
+{
+  "scene_source": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\reconstructed_scenes\\L1\\20261118_preparation_v1\\scene.json",
+  "target_names": [
+    "cup",
+    "milk",
+    "pill",
+    "lotion",
+    "VE"
+  ],
+  "trials_per_target": 1,
+  "inference_seed": 1000,
+  "planner_seed": 7,
+  "candidates_per_target": 64,
+  "candidate_policy": "descending model score among pregrasp/approach-validated candidates; stop on full task success or exhaustion",
+  "attempt_limit": null,
+  "top3_metric": "Post-hoc prefix of actually executed feasible attempts; not a configured attempt cap or raw-score top3.",
+  "reset_policy": "Each target and each candidate attempt restarts the original scene; other objects remain static obstacles.",
+  "preprocessing": {
+    "voxel_m": 0.002,
+    "component_radius_m": 0.008,
+    "height_min_m": 0.003,
+    "height_max_m": 0.5,
+    "minimum_points": 100,
+    "keep_largest_component": true
+  },
+  "target_physics": {
+    "mass_kg": 0.09,
+    "lateral_friction": 1.2
+  },
+  "collision_margin_m": 0.004,
+  "validation_joint_step_rad": 0.005,
+  "grasp_acceptance": {
+    "minimum_lift_m": 0.1,
+    "hold_steps": 720,
+    "minimum_both_pad_contact_fraction": 0.95
+  },
+  "placement_acceptance": {
+    "xy_error_lt_m": 0.05,
+    "height_error_lt_m": 0.01,
+    "linear_speed_lt_m_s": 0.01,
+    "angular_speed_lt_rad_s": 0.1
+  },
+  "geometry": "upright solid-cylinder proxies; single-view measured input; unselected background not modeled",
+  "source_sha256": {
+    "run_measured_grasp.py": "89c0f560076d6bb5456388afafc5e95fa2f75823722997169d16e8e6d20fd20e",
+    "smoke_graspgen.py": "990fc2d99e1b7dbccbe5e87b209630791db863589031b87202509987d53e9441",
+    "prepare_measured_grasps.py": "5f3232728c8571e236993c4cdc4098b5215833be09c6631afd942849f8d3fa1f",
+    "reconstruct_segmented_scene.py": "d7755b856a5fddb21a613615b6545e252fd3b6d99520be4dcf93a3f3af174ba2",
+    "simulation/graspgen_bridge.py": "86b4505f1b509474a369c5bca91cbcd90a2cc65d4d98149877cbd912e9ae7ecd",
+    "simulation/graspgen_task.py": "9a52e5b0790d78c23dcb04855806f21cce516199da64527c33a260252758e0ef",
+    "simulation/reconstructed_animation.py": "ae75a91364c04a966cb3da7210bde6f27b1fa397c3e0d32acc20d869267192d2",
+    "simulation/planned_demo.py": "840fdea7b6225b7099f72c4ebfc46b7691e825dab98b1f7cffa906864d56343b",
+    "simulation/planning.py": "59e471b844344c8fdb4f03a63f44c8a4f0b8b02bce4134f8a93d557ee42e6ca0",
+    "simulation/pick_place.py": "3d06e88c754b8e5b03106dcdba569710c1d522dc3231405dbc33e431e4a5b289",
+    "simulation/ur5_robotiq.py": "cef78da0ed8b4d6f154183c636b83945cb9ea1ca86f3c2ef9d929a8f6ab957b6",
+    "simulation/measured_visuals.py": "0a9d35bc1c7bff9f03e3378b19a9bf81ede7a962eb2652862608a22c684db46c",
+    "simulation/scene_spec.py": "f27c641138f145b8f0e60e32e4a0aae273250bb7cedc22e67f32448defa8f555",
+    "checkpoints/graspgen_robotiq_2f_140.yml": "93804f423ec02def08add164d83379212204ddc33779cd273ffffdacf94f67f3",
+    "data/model_files.json": "a177acd9c5ad8237824cf681e7077a55b956b88cc2c5088ec7121b5f0437b754"
+  },
+  "scene_file_sha256": "6c403d095023fc56a43fda697163d69234fe85e811eac862eeb30db7da9487ea",
+  "weight_sha256": {
+    "graspgen_robotiq_2f_140_dis.pth": "52f68d3cd3decb71499e084fdb88808d174419a72cd9ef38f821083a4409895d",
+    "graspgen_robotiq_2f_140_gen.pth": "fe8497108e39d8fc50be06cd7df22a2f680e0495e713d24c3104616f291e00dd"
+  },
+  "recording_note": "Protocol consolidated after execution from unchanged source and saved per-target records; not a preregistration."
+}

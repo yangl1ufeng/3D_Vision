@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "objects": [
+    "VE",
+    "cup",
+    "lotion",
+    "milk",
+    "pill"
+  ],
+  "executions": [
+    {
+      "target": "cup",
+      "candidate_id": 33,
+      "hold_min_lift_m": 0.1394684471944776,
+      "dual_contact_fraction": 1.0,
+      "placement_xy_error_m": 0.0025212808627676528,
+      "preview_attempts_in_round": 1
+    },
+    {
+      "target": "milk",
+      "candidate_id": 33,
+      "hold_min_lift_m": 0.14071069517708323,
+      "dual_contact_fraction": 1.0,
+      "placement_xy_error_m": 0.0036593720855644814,
+      "preview_attempts_in_round": 21
+    },
+    {
+      "target": "VE",
+      "candidate_id": 55,
+      "hold_min_lift_m": 0.1398516839168949,
+      "dual_contact_fraction": 1.0,
+      "placement_xy_error_m": 0.001154106734050066,
+      "preview_attempts_in_round": 1
+    }
+  ],
+  "all_source_candidates_preserved": true,
+  "continuous_execution_poses_verified": true,
+  "all_neighbors_remain_in_collision_queries": true,
+  "scope": "Audit of recorded execution evidence; does not claim real hardware performance or continuous collision detection."
+}

@@ -1,0 +1,379 @@
+{
+  "grasp_executed": false,
+  "planning_margin_m": 0.004,
+  "records": [
+    {
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L2_multiview_20261120_v2\\round_02\\preview_001\\preview_result.json",
+      "result_sha256": "a508bf9ce3d09ceb3eaf30e91d5899aa269f69782212a1899b2405eb7f449261",
+      "target": "VE",
+      "candidate_id": 9,
+      "lift_start_collision": {
+        "kind": "payload_collision",
+        "object": "lotion",
+        "distance_m": -0.00028494082801057614
+      },
+      "independent_environment_checks": {
+        "lotion": {
+          "kind": "payload_collision",
+          "object": "lotion",
+          "distance_m": -0.00028494082801057614
+        }
+      },
+      "recorded_path_collision": {
+        "kind": "payload_collision",
+        "object": "lotion",
+        "distance_m": -0.00028494082801057614
+      }
+    },
+    {
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L2_multiview_20261120_v2\\round_03\\preview_001\\preview_result.json",
+      "result_sha256": "a27e51cc5a5b860c5daeb0b1630a93ce00f4280b579e94c88e370a7b18c717f3",
+      "target": "VE",
+      "candidate_id": 11,
+      "lift_start_collision": {
+        "kind": "environment_collision",
+        "object": "pill",
+        "link": "right_inner_knuckle",
+        "distance_m": 0.0007349907260626402
+      },
+      "independent_environment_checks": {
+        "pill": {
+          "kind": "environment_collision",
+          "object": "pill",
+          "link": "right_inner_knuckle",
+          "distance_m": 0.0007349907260626402
+        }
+      },
+      "recorded_path_collision": {
+        "kind": "environment_collision",
+        "object": "pill",
+        "link": "right_inner_knuckle",
+        "distance_m": 0.0007349907260626402
+      }
+    },
+    {
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L2_multiview_20261120_v2\\round_03\\preview_002\\preview_result.json",
+      "result_sha256": "bffe016f43ccc9423afd86ef68f81a6a2d6c827e7e09d8ba633dbb9893b84aea",
+      "target": "VE",
+      "candidate_id": 38,
+      "lift_start_collision": {
+        "kind": "environment_collision",
+        "object": "pill",
+        "link": "right_inner_finger_pad",
+        "distance_m": 0.0014616342050377388
+      },
+      "independent_environment_checks": {
+        "pill": {
+          "kind": "environment_collision",
+          "object": "pill",
+          "link": "right_inner_finger_pad",
+          "distance_m": 0.0014616342050377388
+        }
+      },
+      "recorded_path_collision": {
+        "kind": "environment_collision",
+        "object": "pill",
+        "link": "right_inner_finger_pad",
+        "distance_m": 0.0014616342050377388
+      }
+    },
+    {
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L2_multiview_20261120_v2\\round_03\\preview_003\\preview_result.json",
+      "result_sha256": "913cc98c595dcec662950f791281d920a0bb66da9be6b179088b1b1b11e33560",
+      "target": "VE",
+      "candidate_id": 9,
+      "lift_start_collision": {
+        "kind": "payload_collision",
+        "object": "lotion",
+        "distance_m": -4.79497422870229e-05
+      },
+      "independent_environment_checks": {
+        "lotion": {
+          "kind": "payload_collision",
+          "object": "lotion",
+          "distance_m": -4.79497422870229e-05
+        }
+      },
+      "recorded_path_collision": {
+        "kind": "payload_collision",
+        "object": "lotion",
+        "distance_m": -4.79497422870229e-05
+      }
+    },
+    {
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L2_multiview_20261120_v2\\round_03\\preview_004\\preview_result.json",
+      "result_sha256": "55b9223d82b51b9488b38fb51157a6b2d3d998538edb1a1a5ba6c79cf2949394",
+      "target": "pill",
+      "candidate_id": 36,
+      "lift_start_collision": {
+        "kind": "environment_collision",
+        "object": "lotion",
+        "link": "right_inner_finger_pad",
+        "distance_m": 0.00014516669948338827
+      },
+      "independent_environment_checks": {
+        "lotion": {
+          "kind": "environment_collision",
+          "object": "lotion",
+          "link": "right_inner_finger_pad",
+          "distance_m": 0.00014516669948338827
+        },
+        "VE": {
+          "kind": "environment_collision",
+          "object": "VE",
+          "link": "right_inner_finger_pad",
+          "distance_m": 0.00118290828575373
+        }
+      },
+      "recorded_path_collision": {
+        "kind": "environment_collision",
+        "object": "lotion",
+        "link": "right_inner_finger_pad",
+        "distance_m": 0.00014516669948338827
+      }
+    },
+    {
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L2_multiview_20261120_v2\\round_03\\preview_005\\preview_result.json",
+      "result_sha256": "e98260a06ae818d06f19b04f428da123f06a6e1cc7c73032ad76b6886312639d",
+      "target": "pill",
+      "candidate_id": 57,
+      "lift_start_collision": {
+        "kind": "environment_collision",
+        "object": "lotion",
+        "link": "left_inner_finger_pad",
+        "distance_m": -6.870726449976854e-05
+      },
+      "independent_environment_checks": {
+        "lotion": {
+          "kind": "environment_collision",
+          "object": "lotion",
+          "link": "left_inner_finger_pad",
+          "distance_m": -6.870726449976854e-05
+        }
+      },
+      "recorded_path_collision": {
+        "kind": "environment_collision",
+        "object": "lotion",
+        "link": "left_inner_finger_pad",
+        "distance_m": -6.870726449976854e-05
+      }
+    },
+    {
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L2_multiview_20261120_v2\\round_03\\preview_006\\preview_result.json",
+      "result_sha256": "739fd9465865e76d0f0ade75a64ab706c63c5f0e97f015f7594600c608598fd7",
+      "target": "pill",
+      "candidate_id": 48,
+      "lift_start_collision": {
+        "kind": "environment_collision",
+        "object": "lotion",
+        "link": "right_inner_finger_pad",
+        "distance_m": -1.826576107471882e-05
+      },
+      "independent_environment_checks": {
+        "lotion": {
+          "kind": "environment_collision",
+          "object": "lotion",
+          "link": "right_inner_finger_pad",
+          "distance_m": -1.826576107471882e-05
+        }
+      },
+      "recorded_path_collision": {
+        "kind": "environment_collision",
+        "object": "lotion",
+        "link": "right_inner_finger_pad",
+        "distance_m": -1.826576107471882e-05
+      }
+    },
+    {
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L2_multiview_20261120_v2\\round_03\\preview_007\\preview_result.json",
+      "result_sha256": "53698d12876d1f365bb92620d2ce04dccba2cb0cb2262f32ab112ae1f081b6a7",
+      "target": "pill",
+      "candidate_id": 9,
+      "lift_start_collision": {
+        "kind": "environment_collision",
+        "object": "lotion",
+        "link": "right_inner_finger_pad",
+        "distance_m": 0.00013503381687530926
+      },
+      "independent_environment_checks": {
+        "lotion": {
+          "kind": "environment_collision",
+          "object": "lotion",
+          "link": "right_inner_finger_pad",
+          "distance_m": 0.00013503381687530926
+        }
+      },
+      "recorded_path_collision": {
+        "kind": "environment_collision",
+        "object": "lotion",
+        "link": "right_inner_finger_pad",
+        "distance_m": 0.00013503381687530926
+      }
+    },
+    {
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L2_multiview_20261120_v2\\round_03\\preview_008\\preview_result.json",
+      "result_sha256": "41b52f7f0d21da0ec850d41b19ddaef768b9657766c5a7ef080ce76e15be92db",
+      "target": "pill",
+      "candidate_id": 40,
+      "lift_start_collision": {
+        "kind": "environment_collision",
+        "object": "lotion",
+        "link": "right_inner_finger_pad",
+        "distance_m": 0.003658257997352604
+      },
+      "independent_environment_checks": {
+        "lotion": {
+          "kind": "environment_collision",
+          "object": "lotion",
+          "link": "right_inner_finger_pad",
+          "distance_m": 0.003658257997352604
+        }
+      },
+      "recorded_path_collision": {
+        "kind": "environment_collision",
+        "object": "lotion",
+        "link": "right_inner_finger_pad",
+        "distance_m": 0.003658257997352604
+      }
+    },
+    {
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L2_multiview_20261120_v2\\round_03\\preview_009\\preview_result.json",
+      "result_sha256": "d21a32ae4d28b99d229a1c9a17e50236c784523e54df1af3d70daec7fe3568b6",
+      "target": "lotion",
+      "candidate_id": 33,
+      "lift_start_collision": {
+        "kind": "environment_collision",
+        "object": "pill",
+        "link": "right_inner_finger_pad",
+        "distance_m": -3.790849563435053e-05
+      },
+      "independent_environment_checks": {
+        "pill": {
+          "kind": "environment_collision",
+          "object": "pill",
+          "link": "right_inner_finger_pad",
+          "distance_m": -3.790849563435053e-05
+        },
+        "VE": {
+          "kind": "environment_collision",
+          "object": "VE",
+          "link": "left_inner_finger_pad",
+          "distance_m": 0.0006154019169295516
+        }
+      },
+      "recorded_path_collision": {
+        "kind": "environment_collision",
+        "object": "pill",
+        "link": "right_inner_finger_pad",
+        "distance_m": -3.790849563435053e-05
+      }
+    },
+    {
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L2_multiview_20261120_v2\\round_03\\preview_010\\preview_result.json",
+      "result_sha256": "f637ea84862db5b57a8625787c7ba036567555d6cde8c6e1603a4ba1206e6921",
+      "target": "lotion",
+      "candidate_id": 48,
+      "lift_start_collision": {
+        "kind": "environment_collision",
+        "object": "pill",
+        "link": "left_inner_finger_pad",
+        "distance_m": 0.00024185373939366976
+      },
+      "independent_environment_checks": {
+        "pill": {
+          "kind": "environment_collision",
+          "object": "pill",
+          "link": "left_inner_finger_pad",
+          "distance_m": 0.00024185373939366976
+        }
+      },
+      "recorded_path_collision": {
+        "kind": "environment_collision",
+        "object": "pill",
+        "link": "left_inner_finger_pad",
+        "distance_m": 0.00024185373939366976
+      }
+    },
+    {
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L2_multiview_20261120_v2\\round_03\\preview_011\\preview_result.json",
+      "result_sha256": "743e8c10161ed950e4b50a742ab359de5ed923e212ee5de572e02835089c5b7d",
+      "target": "lotion",
+      "candidate_id": 40,
+      "lift_start_collision": {
+        "kind": "environment_collision",
+        "object": "pill",
+        "link": "left_inner_finger_pad",
+        "distance_m": 0.00034144957344807523
+      },
+      "independent_environment_checks": {
+        "pill": {
+          "kind": "environment_collision",
+          "object": "pill",
+          "link": "left_inner_finger_pad",
+          "distance_m": 0.00034144957344807523
+        }
+      },
+      "recorded_path_collision": {
+        "kind": "environment_collision",
+        "object": "pill",
+        "link": "left_inner_finger_pad",
+        "distance_m": 0.00034144957344807523
+      }
+    },
+    {
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L2_multiview_20261120_v2\\round_03\\preview_012\\preview_result.json",
+      "result_sha256": "3767a9ca0c36067b91729a2249b69b7f30baf6585ad768a4b6080ff5db5df885",
+      "target": "lotion",
+      "candidate_id": 9,
+      "lift_start_collision": {
+        "kind": "environment_collision",
+        "object": "pill",
+        "link": "left_inner_finger_pad",
+        "distance_m": -4.4068620580871385e-05
+      },
+      "independent_environment_checks": {
+        "pill": {
+          "kind": "environment_collision",
+          "object": "pill",
+          "link": "left_inner_finger_pad",
+          "distance_m": -4.4068620580871385e-05
+        }
+      },
+      "recorded_path_collision": {
+        "kind": "environment_collision",
+        "object": "pill",
+        "link": "left_inner_finger_pad",
+        "distance_m": -4.4068620580871385e-05
+      }
+    },
+    {
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L2_multiview_20261120_v2\\round_03\\preview_013\\preview_result.json",
+      "result_sha256": "4d1799964d93da4f08bf2e22e3e107b66359ef559c515185923a4ce957d7498b",
+      "target": "lotion",
+      "candidate_id": 38,
+      "lift_start_collision": {
+        "kind": "environment_collision",
+        "object": "pill",
+        "link": "right_inner_finger_pad",
+        "distance_m": -1.5636974409928475e-05
+      },
+      "independent_environment_checks": {
+        "pill": {
+          "kind": "environment_collision",
+          "object": "pill",
+          "link": "right_inner_finger_pad",
+          "distance_m": -1.5636974409928475e-05
+        }
+      },
+      "recorded_path_collision": {
+        "kind": "environment_collision",
+        "object": "pill",
+        "link": "right_inner_finger_pad",
+        "distance_m": -1.5636974409928475e-05
+      }
+    }
+  ],
+  "failed_lift_count": 14,
+  "invalid_start_count": 14,
+  "scope": "Recorded closed-gripper states in private collision queries. An invalid start cannot be repaired solely by changing the subsequent lift path under the same clearance. This does not prove other grasps impossible."
+}

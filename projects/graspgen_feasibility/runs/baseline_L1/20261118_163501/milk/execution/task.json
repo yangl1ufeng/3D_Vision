@@ -1,0 +1,24 @@
+{
+  "screening_source": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\baseline_L1\\20261118_163501\\milk\\planning\\screening.json",
+  "screening_sha256": "24b15857d4ad0b4a52df23cb404371a337a7cf7b0df86eb38cab6da9642b04d4",
+  "selection": "descending model score among validated candidates; stop on full task success",
+  "candidate_count": 64,
+  "validated_count": 1,
+  "scene_fingerprint": "4efbb95de0ec8678eaa78da3a52d8647a0e4d0a609897c3f48e0b31f5130efda",
+  "target": "milk",
+  "task_success": true,
+  "attempts": [
+    {
+      "candidate_id": 33,
+      "score": 0.397003173828125,
+      "grasp_success": true,
+      "task_success": true,
+      "failure_stage": null,
+      "error": null,
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\baseline_L1\\20261118_163501\\milk\\execution\\candidate_33\\result.json"
+    }
+  ],
+  "selected_candidate_id": 33,
+  "animation": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\baseline_L1\\20261118_163501\\milk\\execution\\candidate_33\\pick_place.gif",
+  "status": "success"
+}

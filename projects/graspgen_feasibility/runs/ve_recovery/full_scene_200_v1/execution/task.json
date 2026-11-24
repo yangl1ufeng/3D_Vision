@@ -1,0 +1,40 @@
+{
+  "screening_source": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\ve_recovery\\full_scene_200_v1\\planning\\screening.json",
+  "screening_sha256": "2bff18cf1f9e63bd05b81c3fc6c4a413332f472bb9dd3a6d4e86fa29197e1b2f",
+  "selection": "descending model score among validated candidates; stop on full task success",
+  "candidate_count": 200,
+  "validated_count": 3,
+  "scene_fingerprint": "21aec4fefc2d0b1a4dea104e5a9516f5a0be2575c37338665faf072460be7924",
+  "target": "VE",
+  "task_success": false,
+  "attempts": [
+    {
+      "candidate_id": 80,
+      "score": 0.6595748066902161,
+      "grasp_success": false,
+      "task_success": false,
+      "failure_stage": "lift",
+      "error": "PlanningError: fine_validation_rejected: {'kind': 'environment_collision', 'object': 'table', 'link': 'left_inner_finger_pad', 'distance_m': 2.2092776691380947e-05}",
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\ve_recovery\\full_scene_200_v1\\execution\\candidate_80\\result.json"
+    },
+    {
+      "candidate_id": 67,
+      "score": 0.4878994822502136,
+      "grasp_success": false,
+      "task_success": false,
+      "failure_stage": "lift",
+      "error": "PlanningError: fine_validation_rejected: {'kind': 'environment_collision', 'object': 'table', 'link': 'left_inner_finger_pad', 'distance_m': 0.0025471830721568046}",
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\ve_recovery\\full_scene_200_v1\\execution\\candidate_67\\result.json"
+    },
+    {
+      "candidate_id": 161,
+      "score": 0.47351622581481934,
+      "grasp_success": false,
+      "task_success": false,
+      "failure_stage": "lift",
+      "error": "PlanningError: fine_validation_rejected: {'kind': 'environment_collision', 'object': 'table', 'link': 'left_inner_finger_pad', 'distance_m': 0.000885599951753498}",
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\ve_recovery\\full_scene_200_v1\\execution\\candidate_161\\result.json"
+    }
+  ],
+  "status": "attempts_exhausted"
+}

@@ -1,0 +1,6 @@
+{
+  "status": "configuration_rejected",
+  "reason": "Requested 256 candidates exceeds smoke_graspgen.py limit 200; stopped before model inference or grasp execution. Superseded by independent 200-candidate experiment.",
+  "steps": [],
+  "grasp_executed": false
+}

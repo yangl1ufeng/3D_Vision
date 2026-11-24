@@ -1,0 +1,22 @@
+{
+  "scene_fingerprint": "edddec0235cd91cb7edb234f730e2868b5f3202b8ad0fb0798a186fd95ef0c48",
+  "source_sha256": {
+    "simulation/automatic_clearing.py": "bb25c8357647dd1b754db64f086ed3a5195e2929f5f1fec6b8af47a1d74dc76b",
+    "simulation/sequential_recovery.py": "4863afe913163af9d1f32c5bab1f744f01f270979020dcb16c635b8bcdaa4fc3",
+    "simulation/planning.py": "59e471b844344c8fdb4f03a63f44c8a4f0b8b02bce4134f8a93d557ee42e6ca0",
+    "simulation/planned_demo.py": "840fdea7b6225b7099f72c4ebfc46b7691e825dab98b1f7cffa906864d56343b"
+  },
+  "ik_position_tolerance_m": 0.002,
+  "ik_orientation_tolerance_deg": 2,
+  "ik_initializations": 33,
+  "planning_clearance_m": 0.004,
+  "validation_joint_step_rad": 0.005,
+  "execution_penetration_limit_m": 0.001,
+  "minimum_hold_lift_m": 0.1,
+  "minimum_dual_contact_fraction": 0.95,
+  "hold_steps": 720,
+  "simulation_hz": 240,
+  "search": "Greedy dependencies, finite candidates, grid slots, and full physics preview budget",
+  "candidate_pose_reuse": "Only if original target translation differs by less than 1 mm and rotation matrix norm differs by less than 0.01",
+  "blocker_edges": "Path-specific witnesses; not proofs of globally unavoidable obstruction"
+}

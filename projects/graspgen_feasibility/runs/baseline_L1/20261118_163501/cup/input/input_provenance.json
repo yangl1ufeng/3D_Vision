@@ -1,0 +1,19 @@
+{
+  "source_ply": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\reconstructed_scenes\\L1\\20261118_preparation_v1\\objects_measured.ply",
+  "source_ply_sha256": "92a99d448253d8240e363b0d14b867321e98cee481a4cf418d85faa1c748a953",
+  "geometry_source": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\reconstructed_scenes\\L1\\20261118_preparation_v1\\geometry.json",
+  "scene_fingerprint": "edddec0235cd91cb7edb234f730e2868b5f3202b8ad0fb0798a186fd95ef0c48",
+  "target": "cup",
+  "scene_snapshot": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\baseline_L1\\20261118_163501\\cup\\input\\scene_snapshot.json",
+  "input_points_sha256": "3802cd7c24a530189f81951a3816a95a1ac628f4c83e1bf05707810186a6c87a",
+  "points": 4730,
+  "virtual_table_translation_m": [
+    0.55,
+    0.0,
+    0.0
+  ],
+  "frame": "virtual robot base, metres",
+  "segmentation": "SAM2 point-prompt masks with measured aligned depth",
+  "target_observation": null,
+  "unseen_surfaces_completed": false
+}

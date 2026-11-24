@@ -1,0 +1,75 @@
+{
+  "views": [
+    "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\gemini_static\\L2-V1",
+    "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\gemini_static\\L2-V2"
+  ],
+  "T_reference_camera": [
+    [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      [
+        0.4872796819928818,
+        0.5244309160970797,
+        -0.6982340050144328,
+        0.29468601109820153
+      ],
+      [
+        -0.37741083932733976,
+        0.847526167972046,
+        0.3731761688008153,
+        -0.14242156942997747
+      ],
+      [
+        0.7874767106874652,
+        0.08167991701880398,
+        0.6109081938234678,
+        0.26996289367801446
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  ],
+  "pair_quality": [
+    {
+      "from_view": 1,
+      "to_view": 0,
+      "rgb_matches": 139,
+      "rgbd_matches": 49,
+      "inliers_25mm": 11,
+      "inlier_fraction": 0.22448979591836735,
+      "inlier_p50_m": 0.004140565944312345,
+      "inlier_p95_m": 0.008205930536012148,
+      "note": "RGB-D feature fit only; does not measure all-surface alignment."
+    }
+  ],
+  "frame": "first camera optical frame, metres",
+  "scope": "Feature-based rigid alignment of static measured surfaces; no completion."
+}

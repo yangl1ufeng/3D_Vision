@@ -1,0 +1,13 @@
+{
+  "scene_source": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\reconstructed_scenes\\L1\\20261118_preparation_v1\\scene.json",
+  "scene_fingerprint": "4efbb95de0ec8678eaa78da3a52d8647a0e4d0a609897c3f48e0b31f5130efda",
+  "target": "milk",
+  "stages_completed": [
+    "prepare",
+    "inference",
+    "planning",
+    "execution"
+  ],
+  "status": "success",
+  "current_stage": "execution"
+}

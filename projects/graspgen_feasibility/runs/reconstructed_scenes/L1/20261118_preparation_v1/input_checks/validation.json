@@ -1,0 +1,38 @@
+{
+  "targets": {
+    "cup": {
+      "points": 4730,
+      "raw_index_identity_passed": true,
+      "ply_and_model_coordinates_passed": true,
+      "provenance_passed": true
+    },
+    "milk": {
+      "points": 1064,
+      "raw_index_identity_passed": true,
+      "ply_and_model_coordinates_passed": true,
+      "provenance_passed": true
+    },
+    "pill": {
+      "points": 2034,
+      "raw_index_identity_passed": true,
+      "ply_and_model_coordinates_passed": true,
+      "provenance_passed": true
+    },
+    "lotion": {
+      "points": 438,
+      "raw_index_identity_passed": true,
+      "ply_and_model_coordinates_passed": true,
+      "provenance_passed": true
+    },
+    "VE": {
+      "points": 1544,
+      "raw_index_identity_passed": true,
+      "ply_and_model_coordinates_passed": true,
+      "provenance_passed": true
+    }
+  },
+  "total_filtered_points": 9810,
+  "passed": true,
+  "coordinate_comparison_tolerance_m": 1e-08,
+  "inference_run": false
+}

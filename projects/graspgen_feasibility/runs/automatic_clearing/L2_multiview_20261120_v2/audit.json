@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "task_complete": false,
+  "run_status": "needs_review",
+  "remaining_goals": [
+    "VE"
+  ],
+  "objects": [
+    "VE",
+    "cup",
+    "lotion",
+    "milk",
+    "pill"
+  ],
+  "executions": [
+    {
+      "target": "cup",
+      "candidate_id": 38,
+      "hold_min_lift_m": 0.1411840730093283,
+      "dual_contact_fraction": 1.0,
+      "placement_xy_error_m": 0.012755936437597867,
+      "preview_attempts_in_round": 1
+    },
+    {
+      "target": "milk",
+      "candidate_id": 33,
+      "hold_min_lift_m": 0.1402597562302651,
+      "dual_contact_fraction": 1.0,
+      "placement_xy_error_m": 0.0018485447624739697,
+      "preview_attempts_in_round": 2
+    }
+  ],
+  "recorded_code_matches_current": {
+    "simulation/automatic_clearing.py": true,
+    "simulation/sequential_recovery.py": true,
+    "simulation/planning.py": true,
+    "simulation/planned_demo.py": true
+  },
+  "all_source_candidates_preserved": true,
+  "continuous_execution_poses_verified": true,
+  "all_neighbors_remain_in_collision_queries": true,
+  "scope": "Passed means recorded successful executions are consistent; task_complete separately reports goal completion. Does not claim real hardware performance or continuous collision detection."
+}

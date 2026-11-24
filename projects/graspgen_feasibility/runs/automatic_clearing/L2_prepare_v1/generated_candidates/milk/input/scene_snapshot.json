@@ -1,0 +1,156 @@
+{
+  "version": 1,
+  "scene_id": "L2_20261119",
+  "geometry_path": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\reconstructed_scenes\\L2\\20261119_preparation_v1\\geometry.json",
+  "pointcloud_path": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\reconstructed_scenes\\L2\\20261119_preparation_v1\\objects_measured.ply",
+  "target": "milk",
+  "table_to_robot_translation_m": [
+    0.55,
+    0,
+    0
+  ],
+  "drop_xy_robot_m": [
+    0.5,
+    0.31
+  ],
+  "table": {
+    "center_robot_m": [
+      0.55,
+      0,
+      -0.04
+    ],
+    "half_extents_m": [
+      0.45,
+      0.45,
+      0.04
+    ]
+  },
+  "pedestal": {
+    "center_robot_m": [
+      0,
+      0,
+      -0.04
+    ],
+    "half_extents_m": [
+      0.14,
+      0.16,
+      0.04
+    ]
+  },
+  "target_physics": {
+    "mass_kg": 0.09,
+    "lateral_friction": 1.2
+  },
+  "reconstruction_assumptions": [
+    "All selected objects upright and touching tabletop.",
+    "Mass and friction are assumed, not measured.",
+    "Unselected background objects are not included in collisions."
+  ],
+  "preprocessing": {
+    "voxel_m": 0.002,
+    "component_radius_m": 0.008,
+    "height_min_m": 0.003,
+    "height_max_m": 0.5,
+    "minimum_points": 100,
+    "keep_largest_component": true
+  },
+  "geometry": {
+    "registration": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\reconstructed_scenes\\L2\\20261119_preparation_v1\\registration.json",
+    "segmentation_path": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\reconstructed_scenes\\L2\\20261119_preparation_v1\\segmentation.json",
+    "segmentation_sha256": "6780a2dbcbc746499219acbeb0e851ae28ae52959308f0452ba46da34693d3f3",
+    "frame": "single-view fitted tabletop, metres, z up",
+    "table": {
+      "shape": "plane",
+      "z_m": 0.0
+    },
+    "objects": {
+      "pill": {
+        "shape": "solid_cylinder_proxy",
+        "center_table_m": [
+          -0.034212689119441794,
+          -0.0482840207969735,
+          0.04908545235920431
+        ],
+        "radius_m": 0.02612629668702366,
+        "height_m": 0.09817090471840861,
+        "visual_label": 1,
+        "collision_note": "Upright solid-cylinder approximation; hidden back, cap steps and interior not measured.",
+        "grasp_points_proxy_crop": false,
+        "support_assumption": "upright and directly resting on tabletop; bottom z=0 is assumed",
+        "mask_path": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\reconstructed_scenes\\L2\\20261119_preparation_v1\\pill_mask.png",
+        "mask_sha256": "ef5505bea693e6eeb48d84debddf60f73ca191bf758b461fc1161b60eb6fe0b0",
+        "measured_surface_points": 2074
+      },
+      "VE": {
+        "shape": "solid_cylinder_proxy",
+        "center_table_m": [
+          0.02712733539034699,
+          -0.049034270205770024,
+          0.02101633285896955
+        ],
+        "radius_m": 0.034402771140120005,
+        "height_m": 0.0420326657179391,
+        "visual_label": 2,
+        "collision_note": "Upright solid-cylinder approximation; hidden back, cap steps and interior not measured.",
+        "grasp_points_proxy_crop": false,
+        "support_assumption": "upright and directly resting on tabletop; bottom z=0 is assumed",
+        "mask_path": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\reconstructed_scenes\\L2\\20261119_preparation_v1\\VE_mask.png",
+        "mask_sha256": "cd626b8d09beffeae60bca10f03ab558dff1ac00ff0a818bbff2a914f34be201",
+        "measured_surface_points": 1641
+      },
+      "milk": {
+        "shape": "solid_cylinder_proxy",
+        "center_table_m": [
+          0.030373548568566926,
+          0.010292175678627733,
+          0.04995514930783383
+        ],
+        "radius_m": 0.01601227575385003,
+        "height_m": 0.09991029861566766,
+        "visual_label": 3,
+        "collision_note": "Upright solid-cylinder approximation; hidden back, cap steps and interior not measured.",
+        "grasp_points_proxy_crop": false,
+        "support_assumption": "upright and directly resting on tabletop; bottom z=0 is assumed",
+        "mask_path": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\reconstructed_scenes\\L2\\20261119_preparation_v1\\milk_mask.png",
+        "mask_sha256": "d1083c2ac8fa5abefbe67de67bc1fd7f28cadb56310e105122841c815b47b519",
+        "measured_surface_points": 872
+      },
+      "lotion": {
+        "shape": "solid_cylinder_proxy",
+        "center_table_m": [
+          -0.025286465416645344,
+          0.05580109107556304,
+          0.03542159557916998
+        ],
+        "radius_m": 0.010839257926486521,
+        "height_m": 0.07084319115833997,
+        "visual_label": 4,
+        "collision_note": "Upright solid-cylinder approximation; hidden back, cap steps and interior not measured.",
+        "grasp_points_proxy_crop": false,
+        "support_assumption": "upright and directly resting on tabletop; bottom z=0 is assumed",
+        "mask_path": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\reconstructed_scenes\\L2\\20261119_preparation_v1\\lotion_mask.png",
+        "mask_sha256": "8267e9bfc41cf7b2ea9e62477be3b876fddc5ac05a99ef56f2b596376eef285b",
+        "measured_surface_points": 124
+      },
+      "cup": {
+        "shape": "solid_cylinder_proxy",
+        "center_table_m": [
+          0.007326704550200028,
+          0.08141432331150154,
+          0.06957446193886757
+        ],
+        "radius_m": 0.04184325088867643,
+        "height_m": 0.13914892387773514,
+        "visual_label": 5,
+        "collision_note": "Upright solid-cylinder approximation; hidden back, cap steps and interior not measured.",
+        "grasp_points_proxy_crop": false,
+        "support_assumption": "upright and directly resting on tabletop; bottom z=0 is assumed",
+        "mask_path": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\reconstructed_scenes\\L2\\20261119_preparation_v1\\cup_mask.png",
+        "mask_sha256": "77a8962bbec94ac396cb9f5ee07271793e81859b78bc2f4741756a4d23d1abe2",
+        "measured_surface_points": 3585
+      }
+    },
+    "limitations": "Only measured visible points; upright collision proxies approximate unseen surfaces; unselected background is not collision modeled."
+  },
+  "pointcloud_sha256": "c0c694fc19671db29e5888f5ddc0e776165e5e8a6b4468bb7b52b20b4a859179"
+}

@@ -1,0 +1,7 @@
+{
+  "status": "inference_environment_error",
+  "goal_targets": ["VE"],
+  "steps": [],
+  "grasp_executed": false,
+  "reason": "MeshCat/ZMQ context initialization denied inside sandbox before cup inference. No physical execution. Retried outside sandbox in L2_multiview_20261120_v2."
+}

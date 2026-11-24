@@ -1,0 +1,26 @@
+{
+  "root": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\baseline_L1\\20261118_163501",
+  "all_objects_prepared_before_motion": true,
+  "objects": {
+    "cup": {
+      "count": 64,
+      "sha256": "68d3070872e5d7fdc18404bef0fcbb269f55859b8d101d01ae995b9c0bf0601e"
+    },
+    "milk": {
+      "count": 64,
+      "sha256": "beda7735985faa999f015a2da3e4e7ba3a7954159c46339d7fce59ab42c6c453"
+    },
+    "pill": {
+      "count": 64,
+      "sha256": "059943991158c1f7ce52cf0cc12954cb3741ba3512976ae26e05dd1e9434e661"
+    },
+    "lotion": {
+      "count": 64,
+      "sha256": "d9bd89a3ce2ceed6e9d7fcb638871851f4f7cb0cf751d5e682f322ce53e6267c"
+    },
+    "VE": {
+      "count": 64,
+      "sha256": "95e3c0f430e38c3138fb548a5bcea07af417286d30a12fd593a67e9593d90927"
+    }
+  }
+}

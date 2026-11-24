@@ -39,12 +39,18 @@ def main():
               'frame': 'virtual robot base, metres',
               'segmentation': ('SAM2 point-prompt mask with measured aligned depth and geometry association'
                                if observation else
+                               'SAM2 named multi-view masks with selectively fused measured depth'
+                               + ('; model input cropped to collision proxy' if spec.geometry['objects'][spec.target].get('grasp_points_proxy_crop') else '; no collision-proxy crop')
+                               if spec.geometry.get('segmentation_views') else
                                'SAM2 point-prompt masks with measured aligned depth'
                                + ('; model input cropped to collision proxy' if spec.geometry['objects'][spec.target].get('grasp_points_proxy_crop') else '')
                                if spec.geometry.get('segmentation_path') else
                                'geometric crop using selected reconstructed object; not automatic segmentation'),
               'target_observation': observation,
               'unseen_surfaces_completed': False}
+    if spec.geometry.get('segmentation_views'):
+        report['segmentation_views'] = spec.geometry['segmentation_views']
+        report['fusion_report_sha256'] = spec.geometry.get('fusion_report_sha256')
     (args.output/'input_provenance.json').write_text(json.dumps(report, indent=2), encoding='utf-8')
     print(path)
 

@@ -1,0 +1,47 @@
+{
+  "passed": true,
+  "robot_execution": false,
+  "seed": 1000,
+  "weight_sha256": {
+    "graspgen_robotiq_2f_140_dis.pth": "52f68d3cd3decb71499e084fdb88808d174419a72cd9ef38f821083a4409895d",
+    "graspgen_robotiq_2f_140_gen.pth": "fe8497108e39d8fc50be06cd7df22a2f680e0495e713d24c3104616f291e00dd"
+  },
+  "input": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L2_multiview_20261120_v2\\generated_candidates\\lotion\\input\\target_robot_points.npy",
+  "input_sha256": "5760c3d07858c16d276686ec2b8fc72da7ea61d397033d48148978390c20a47f",
+  "segmentation_source": "geometric crop using selected reconstructed object; not automatic segmentation",
+  "output_frame": "virtual robot base, metres",
+  "scene_fingerprint": "3bac676e856f60840629da9380d923b3ff902add2e968b0e9ee3cac90a3b35a7",
+  "target": "lotion",
+  "input_provenance": {
+    "source_ply": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\reconstructed_scenes\\L2_multiview_20261120_v1\\objects_measured.ply",
+    "source_ply_sha256": "ec36b1aaf410158e7cbfd4cf804595e9b35e23658a409c8f9d4cbfdb98cf181e",
+    "geometry_source": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\reconstructed_scenes\\L2_multiview_20261120_v1\\geometry.json",
+    "scene_fingerprint": "3bac676e856f60840629da9380d923b3ff902add2e968b0e9ee3cac90a3b35a7",
+    "target": "lotion",
+    "scene_snapshot": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L2_multiview_20261120_v2\\generated_candidates\\lotion\\input\\scene_snapshot.json",
+    "input_points_sha256": "5760c3d07858c16d276686ec2b8fc72da7ea61d397033d48148978390c20a47f",
+    "points": 775,
+    "virtual_table_translation_m": [
+      0.55,
+      0.0,
+      0.0
+    ],
+    "frame": "virtual robot base, metres",
+    "segmentation": "geometric crop using selected reconstructed object; not automatic segmentation",
+    "target_observation": null,
+    "unseen_surfaces_completed": false
+  },
+  "candidate_sha256": "481f249eb22fda55ac85563901d79b5f8074b53adb0f301aa2a505c115ef0dea",
+  "point_count": 775,
+  "candidate_count": 64,
+  "grasp_generator_used": true,
+  "output_unit": "m",
+  "pose_convention": "T_inputframe_graspgen_gripper; column vectors",
+  "inference_seconds": 0.5190717000004952,
+  "torch": "2.11.0+cu128",
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "above_08": 3,
+  "min_score": 0.1779678761959076,
+  "max_score": 0.8512719869613647,
+  "note": "Scores are model rankings, not grasp success; TCP mapping unverified."
+}

@@ -1,0 +1,10 @@
+{
+  "passed": false,
+  "robot_execution": false,
+  "seed": 1000,
+  "weight_sha256": {
+    "graspgen_robotiq_2f_140_dis.pth": "52f68d3cd3decb71499e084fdb88808d174419a72cd9ef38f821083a4409895d",
+    "graspgen_robotiq_2f_140_gen.pth": "fe8497108e39d8fc50be06cd7df22a2f680e0495e713d24c3104616f291e00dd"
+  },
+  "error": "ZMQError: Permission denied"
+}

@@ -1,0 +1,304 @@
+{
+  "capture": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\gemini_static\\L2",
+  "segmentation_source": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\interactive_segmentation\\L2\\20261118_152847_074483",
+  "source_sha256": {
+    "rgb.png": "f8aa3a66c367a7fdc1d71d2eaaf784d3750fb67e92477053e16fdea227b13905",
+    "depth_m.npy": "7140078963718e24b4df408fc0651c9bfb2aba598fc68809b142158606502a3f",
+    "report.json": "4c362cce822f6dc9688030e4ca941e8b3f0a0efbcb6644ea65aa93ac024cdc52"
+  },
+  "scene_id": "L2_20261119",
+  "table_rois": [
+    [
+      390,
+      400,
+      470,
+      475
+    ],
+    [
+      800,
+      410,
+      900,
+      490
+    ],
+    [
+      790,
+      580,
+      880,
+      650
+    ]
+  ],
+  "table_roi_valid_fractions": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "table_fit_p95_error_m": 0.001050234362614805,
+  "table_fit_inlier_fraction": 1.0,
+  "table_plane_camera": {
+    "normal": [
+      0.09372353708712551,
+      -0.8627072917944888,
+      -0.4969426800753752
+    ],
+    "offset_m": 0.30627629328934897
+  },
+  "T_camera_table": [
+    [
+      0.995598261647678,
+      -6.938893903907228e-18,
+      0.09372353708712551,
+      -0.010770627822189016
+    ],
+    [
+      0.08121345925616699,
+      -0.49913976271207383,
+      -0.8627072917944888,
+      0.10031569787017208
+    ],
+    [
+      0.046781144062204086,
+      0.8665214926819382,
+      -0.4969426800753752,
+      0.4401387859983741
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "objects": {
+    "pill": {
+      "mask_pixels": 14684,
+      "raw_valid_points": 14614,
+      "above_table_points": 14418,
+      "voxel_points": 2074,
+      "filtered_points": 2074,
+      "removed_component_points": 0,
+      "component_sizes": [
+        2074
+      ],
+      "component_retained_fraction": 1.0,
+      "visible_height_q02_q98_m": [
+        0.0039005470449867134,
+        0.09817090471840861
+      ],
+      "proxy": {
+        "shape": "solid_cylinder_proxy",
+        "center_table_m": [
+          -0.034212689119441794,
+          -0.0482840207969735,
+          0.04908545235920431
+        ],
+        "radius_m": 0.02612629668702366,
+        "height_m": 0.09817090471840861,
+        "visual_label": 1,
+        "collision_note": "Upright solid-cylinder approximation; hidden back, cap steps and interior not measured.",
+        "grasp_points_proxy_crop": false,
+        "support_assumption": "upright and directly resting on tabletop; bottom z=0 is assumed",
+        "mask_path": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\reconstructed_scenes\\L2\\20261119_preparation_v1\\pill_mask.png",
+        "mask_sha256": "ef5505bea693e6eeb48d84debddf60f73ca191bf758b461fc1161b60eb6fe0b0",
+        "measured_surface_points": 2074
+      },
+      "warnings": [],
+      "raw_points_sha256": "0f0885b2c592eb8b2f0c2714341c5ba6aa25ed84f659707f2883aef7c2f03091",
+      "filtered_points_sha256": "e4fe2a7923b416ff31d1b8e16b18930389500d2381d95d949d665147000f7758"
+    },
+    "VE": {
+      "mask_pixels": 10928,
+      "raw_valid_points": 10897,
+      "above_table_points": 10209,
+      "voxel_points": 1641,
+      "filtered_points": 1641,
+      "removed_component_points": 0,
+      "component_sizes": [
+        1641
+      ],
+      "component_retained_fraction": 1.0,
+      "visible_height_q02_q98_m": [
+        0.0037552333744165544,
+        0.0420326657179391
+      ],
+      "proxy": {
+        "shape": "solid_cylinder_proxy",
+        "center_table_m": [
+          0.02712733539034699,
+          -0.049034270205770024,
+          0.02101633285896955
+        ],
+        "radius_m": 0.034402771140120005,
+        "height_m": 0.0420326657179391,
+        "visual_label": 2,
+        "collision_note": "Upright solid-cylinder approximation; hidden back, cap steps and interior not measured.",
+        "grasp_points_proxy_crop": false,
+        "support_assumption": "upright and directly resting on tabletop; bottom z=0 is assumed",
+        "mask_path": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\reconstructed_scenes\\L2\\20261119_preparation_v1\\VE_mask.png",
+        "mask_sha256": "cd626b8d09beffeae60bca10f03ab558dff1ac00ff0a818bbff2a914f34be201",
+        "measured_surface_points": 1641
+      },
+      "warnings": [],
+      "raw_points_sha256": "43f81d2f3ed65e70dde823762004999bfd068613ee1d5b6ce39a1911a6b5a9fd",
+      "filtered_points_sha256": "ccb9646db7067bc85d89890facb623621def415b349e92d6eedda9f30ad3ae32"
+    },
+    "milk": {
+      "mask_pixels": 5535,
+      "raw_valid_points": 5507,
+      "above_table_points": 5433,
+      "voxel_points": 993,
+      "filtered_points": 872,
+      "removed_component_points": 121,
+      "component_sizes": [
+        872,
+        34,
+        19,
+        11,
+        9,
+        8,
+        8,
+        7,
+        5,
+        4,
+        4,
+        3,
+        3,
+        2,
+        2,
+        1,
+        1
+      ],
+      "component_retained_fraction": 0.878147029204431,
+      "visible_height_q02_q98_m": [
+        0.025749162271995057,
+        0.09991029861566766
+      ],
+      "proxy": {
+        "shape": "solid_cylinder_proxy",
+        "center_table_m": [
+          0.030373548568566926,
+          0.010292175678627733,
+          0.04995514930783383
+        ],
+        "radius_m": 0.01601227575385003,
+        "height_m": 0.09991029861566766,
+        "visual_label": 3,
+        "collision_note": "Upright solid-cylinder approximation; hidden back, cap steps and interior not measured.",
+        "grasp_points_proxy_crop": false,
+        "support_assumption": "upright and directly resting on tabletop; bottom z=0 is assumed",
+        "mask_path": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\reconstructed_scenes\\L2\\20261119_preparation_v1\\milk_mask.png",
+        "mask_sha256": "d1083c2ac8fa5abefbe67de67bc1fd7f28cadb56310e105122841c815b47b519",
+        "measured_surface_points": 872
+      },
+      "warnings": [
+        "More than 5% of voxel points lie outside the largest spatial component; inspect removed points.",
+        "Object bottom is not observed near the table; bottom contact is assumed, not measured."
+      ],
+      "raw_points_sha256": "6b665b3464af731167c0693b1637309f93e534c78bb1d213f553c654a5d63d26",
+      "filtered_points_sha256": "6eca873ba2df2139df58347341a903898e79af35e385775a8ed0003e7a64c921"
+    },
+    "lotion": {
+      "mask_pixels": 1305,
+      "raw_valid_points": 920,
+      "above_table_points": 854,
+      "voxel_points": 209,
+      "filtered_points": 124,
+      "removed_component_points": 85,
+      "component_sizes": [
+        124,
+        50,
+        11,
+        11,
+        9,
+        3,
+        1
+      ],
+      "component_retained_fraction": 0.5933014354066986,
+      "visible_height_q02_q98_m": [
+        0.046588579619092775,
+        0.07084319115833997
+      ],
+      "proxy": {
+        "shape": "solid_cylinder_proxy",
+        "center_table_m": [
+          -0.025286465416645344,
+          0.05580109107556304,
+          0.03542159557916998
+        ],
+        "radius_m": 0.010839257926486521,
+        "height_m": 0.07084319115833997,
+        "visual_label": 4,
+        "collision_note": "Upright solid-cylinder approximation; hidden back, cap steps and interior not measured.",
+        "grasp_points_proxy_crop": false,
+        "support_assumption": "upright and directly resting on tabletop; bottom z=0 is assumed",
+        "mask_path": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\reconstructed_scenes\\L2\\20261119_preparation_v1\\lotion_mask.png",
+        "mask_sha256": "8267e9bfc41cf7b2ea9e62477be3b876fddc5ac05a99ef56f2b596376eef285b",
+        "measured_surface_points": 124
+      },
+      "warnings": [
+        "More than 5% of voxel points lie outside the largest spatial component; inspect removed points.",
+        "Object bottom is not observed near the table; bottom contact is assumed, not measured."
+      ],
+      "raw_points_sha256": "68a1586a34562805afba7fede25aa36e7a64429bfa28a55d975f34837650761c",
+      "filtered_points_sha256": "aaab50db97370a4ef28289c6f48026f4127929eb573449d5472a3d9a13a40cab"
+    },
+    "cup": {
+      "mask_pixels": 18924,
+      "raw_valid_points": 18578,
+      "above_table_points": 18402,
+      "voxel_points": 3695,
+      "filtered_points": 3585,
+      "removed_component_points": 110,
+      "component_sizes": [
+        3585,
+        29,
+        25,
+        18,
+        11,
+        8,
+        7,
+        3,
+        3,
+        2,
+        2,
+        1,
+        1
+      ],
+      "component_retained_fraction": 0.9702300405953992,
+      "visible_height_q02_q98_m": [
+        0.009533470457321494,
+        0.13914892387773514
+      ],
+      "proxy": {
+        "shape": "solid_cylinder_proxy",
+        "center_table_m": [
+          0.007326704550200028,
+          0.08141432331150154,
+          0.06957446193886757
+        ],
+        "radius_m": 0.04184325088867643,
+        "height_m": 0.13914892387773514,
+        "visual_label": 5,
+        "collision_note": "Upright solid-cylinder approximation; hidden back, cap steps and interior not measured.",
+        "grasp_points_proxy_crop": false,
+        "support_assumption": "upright and directly resting on tabletop; bottom z=0 is assumed",
+        "mask_path": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\reconstructed_scenes\\L2\\20261119_preparation_v1\\cup_mask.png",
+        "mask_sha256": "77a8962bbec94ac396cb9f5ee07271793e81859b78bc2f4741756a4d23d1abe2",
+        "measured_surface_points": 3585
+      },
+      "warnings": [],
+      "raw_points_sha256": "59f55c759ad29b09266edcd5087c02f6b80c849d14b35aa52cbcf30a0562fdfd",
+      "filtered_points_sha256": "e9ef65ec2a5e4dc750bdb7fada30548ad9b638819a16ce968683a7aa73bcf738"
+    }
+  },
+  "preprocessing": {
+    "voxel_m": 0.002,
+    "component_radius_m": 0.008,
+    "height_min_m": 0.003,
+    "height_max_m": 0.5,
+    "minimum_points": 100,
+    "keep_largest_component": true
+  },
+  "scope": "scene preparation only; no grasp inference or physical grasp evaluated",
+  "unseen_surfaces_completed_for_model_input": false,
+  "collision_proxy_used_to_crop_model_input": false
+}

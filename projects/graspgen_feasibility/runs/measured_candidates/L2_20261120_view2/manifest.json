@@ -1,0 +1,211 @@
+{
+  "schema": "measured_candidates_only_v1",
+  "execution_eligible": false,
+  "capture": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\gemini_static\\L2-V2",
+  "source_sha256": {
+    "rgb.png": "9e8b1399874d9b58210e08d3e3276cf026cb270b4948d6141483b8320bdc4cbe",
+    "depth_m.npy": "27c8d41d5f2d2d3520294b722078c3b7b97ac5c7957826783882cb58386f51ae",
+    "report.json": "898bbdd6fafd98684d0096346bee97537ac5b8f7c33cc3578206e6ddbee929e8"
+  },
+  "segmentation": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\interactive_segmentation\\L2-V2\\20261120_142743_889622",
+  "segmentation_sha256": "8c5636ef165c5032c2008e149cb15166d32ef52803b65281e65aa7aa2d62c30d",
+  "camera_intrinsic": {
+    "fx": 690.8866577148438,
+    "fy": 690.5953369140625,
+    "cx": 644.2142944335938,
+    "cy": 358.5982360839844,
+    "width": 1280,
+    "height": 720
+  },
+  "table_rois": [
+    [
+      350,
+      270,
+      420,
+      320
+    ],
+    [
+      350,
+      550,
+      420,
+      620
+    ],
+    [
+      690,
+      510,
+      760,
+      570
+    ]
+  ],
+  "table_fit_p95_error_m": 0.003613509949244421,
+  "table_fit_inlier_fraction": 0.9628571428571429,
+  "R_table_to_camera": [
+    [
+      0.9998507283314269,
+      0.0,
+      -0.017277761866495565
+    ],
+    [
+      -0.013451782868843676,
+      -0.6275695596817857,
+      -0.7784442801501331
+    ],
+    [
+      -0.01084299740684337,
+      0.7785604971746315,
+      -0.6274758813264663
+    ]
+  ],
+  "table_origin_camera_m": [
+    -0.048781774966183127,
+    0.07381323449894184,
+    0.4214566320628322
+  ],
+  "table_to_robot_translation_m": [
+    0.55,
+    0.0,
+    0.0
+  ],
+  "preprocessing": {
+    "voxel_m": 0.002,
+    "component_radius_m": 0.008,
+    "height_min_m": 0.003,
+    "height_max_m": 0.5,
+    "minimum_points": 100,
+    "keep_largest_component": true
+  },
+  "object_pose_modified": false,
+  "collision_proxies_created": false,
+  "unseen_surfaces_completed": false,
+  "source_code_sha256": "502a19ed4a8b79e7dae1cbd41c6fc518d109063b60d55d4f240e23c9fd38e7ad",
+  "execution_limitations": [],
+  "objects": {
+    "VE": {
+      "status": "prepared",
+      "raw_points": 4153,
+      "voxel_points": 824,
+      "retained_points": 820,
+      "component_sizes": [
+        820,
+        3,
+        1
+      ],
+      "visible_height_q02_q98_m": [
+        0.00393317780413031,
+        0.06483302336733866
+      ],
+      "observed_major_axis_angle_to_vertical_deg": 74.64698247474227,
+      "pca_note": "Visible point distribution only; not an object pose or contact estimate",
+      "input_points_sha256": "fccdbe969c409c16f483f369511ff9f0a9924a635e58017b2b3403fdc595ccc0",
+      "scene_fingerprint": "716e731f079c5c95eb0a3ec7763c7cc076ee5fb6b114d2e838a84517f833d9ff"
+    },
+    "lotion": {
+      "status": "prepared",
+      "raw_points": 1365,
+      "voxel_points": 254,
+      "retained_points": 105,
+      "component_sizes": [
+        105,
+        90,
+        36,
+        14,
+        4,
+        2,
+        1,
+        1,
+        1
+      ],
+      "visible_height_q02_q98_m": [
+        0.03735730012461587,
+        0.0431770022542527
+      ],
+      "observed_major_axis_angle_to_vertical_deg": 85.40982823529288,
+      "pca_note": "Visible point distribution only; not an object pose or contact estimate",
+      "input_points_sha256": "034992fae43ec8e147f868d79b8cea94f7e07a62ab8f32f573930f82590d5670",
+      "scene_fingerprint": "7d71425d34fdd50a812ebfbee9ad7b35b2d3a04b43b9984feeb73355522ba5ac"
+    },
+    "pill": {
+      "status": "prepared",
+      "raw_points": 10085,
+      "voxel_points": 1244,
+      "retained_points": 1188,
+      "component_sizes": [
+        1188,
+        41,
+        6,
+        3,
+        3,
+        2,
+        1
+      ],
+      "visible_height_q02_q98_m": [
+        0.004433120345768997,
+        0.09283600912267746
+      ],
+      "observed_major_axis_angle_to_vertical_deg": 9.447513701839966,
+      "pca_note": "Visible point distribution only; not an object pose or contact estimate",
+      "input_points_sha256": "a16e28379db0622f604684e1960439af86ca0d5b59df90f92024dad97f91fbb8",
+      "scene_fingerprint": "29441640432df0e2dfafc0adbed55dba9f223ca0717f002f11f27142db87c071"
+    },
+    "milk": {
+      "status": "prepared",
+      "raw_points": 8098,
+      "voxel_points": 1151,
+      "retained_points": 938,
+      "component_sizes": [
+        938,
+        98,
+        88,
+        15,
+        7,
+        4,
+        1
+      ],
+      "visible_height_q02_q98_m": [
+        0.005406819096823452,
+        0.09920270694272446
+      ],
+      "observed_major_axis_angle_to_vertical_deg": 5.444011813631459,
+      "pca_note": "Visible point distribution only; not an object pose or contact estimate",
+      "input_points_sha256": "f094d9a0d49215e5048f226544b970718df54ab948087f293c9bee9c62390a00",
+      "scene_fingerprint": "49fff6b1b5f71a713e4ed292c62be0066f4d3888f6af1b7ffb83fbc00ad207d1"
+    },
+    "cup": {
+      "status": "prepared",
+      "raw_points": 24027,
+      "voxel_points": 4031,
+      "retained_points": 3796,
+      "component_sizes": [
+        3796,
+        74,
+        71,
+        20,
+        16,
+        7,
+        7,
+        7,
+        6,
+        5,
+        4,
+        3,
+        3,
+        3,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "visible_height_q02_q98_m": [
+        0.01163815525883913,
+        0.1367233046954433
+      ],
+      "observed_major_axis_angle_to_vertical_deg": 25.087639433801513,
+      "pca_note": "Visible point distribution only; not an object pose or contact estimate",
+      "input_points_sha256": "5b4d1b63322de2a7dcc3b0b6c86465d06c1fbd692bf9be99f470ae5afa5ceb54",
+      "scene_fingerprint": "c044c846433a462630fde3d2a4044c816804f0ede297f125397bf3ce796d9d18"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "passed": true,
+  "robot_execution": false,
+  "seed": 1000,
+  "weight_sha256": {
+    "graspgen_robotiq_2f_140_dis.pth": "52f68d3cd3decb71499e084fdb88808d174419a72cd9ef38f821083a4409895d",
+    "graspgen_robotiq_2f_140_gen.pth": "fe8497108e39d8fc50be06cd7df22a2f680e0495e713d24c3104616f291e00dd"
+  },
+  "input": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\baseline_L1\\20261118_163501\\pill\\input\\target_robot_points.npy",
+  "input_sha256": "bd39df46b821f7d6ca6ccbb3f7cbb5f8e485c03adb80930c2f30e6e1be544046",
+  "segmentation_source": "SAM2 point-prompt masks with measured aligned depth",
+  "output_frame": "virtual robot base, metres",
+  "scene_fingerprint": "28b6b6a0bc4aa19de9ea4b645e8e2133987d59dffa3594a873e0054e77eacdc2",
+  "target": "pill",
+  "input_provenance": {
+    "source_ply": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\reconstructed_scenes\\L1\\20261118_preparation_v1\\objects_measured.ply",
+    "source_ply_sha256": "92a99d448253d8240e363b0d14b867321e98cee481a4cf418d85faa1c748a953",
+    "geometry_source": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\reconstructed_scenes\\L1\\20261118_preparation_v1\\geometry.json",
+    "scene_fingerprint": "28b6b6a0bc4aa19de9ea4b645e8e2133987d59dffa3594a873e0054e77eacdc2",
+    "target": "pill",
+    "scene_snapshot": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\baseline_L1\\20261118_163501\\pill\\input\\scene_snapshot.json",
+    "input_points_sha256": "bd39df46b821f7d6ca6ccbb3f7cbb5f8e485c03adb80930c2f30e6e1be544046",
+    "points": 2034,
+    "virtual_table_translation_m": [
+      0.55,
+      0.0,
+      0.0
+    ],
+    "frame": "virtual robot base, metres",
+    "segmentation": "SAM2 point-prompt masks with measured aligned depth",
+    "target_observation": null,
+    "unseen_surfaces_completed": false
+  },
+  "candidate_sha256": "059943991158c1f7ce52cf0cc12954cb3741ba3512976ae26e05dd1e9434e661",
+  "point_count": 2034,
+  "candidate_count": 64,
+  "grasp_generator_used": true,
+  "output_unit": "m",
+  "pose_convention": "T_inputframe_graspgen_gripper; column vectors",
+  "inference_seconds": 0.5074874000001728,
+  "torch": "2.11.0+cu128",
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "above_08": 9,
+  "min_score": 0.1669456511735916,
+  "max_score": 0.8927475810050964,
+  "note": "Scores are model rankings, not grasp success; TCP mapping unverified."
+}

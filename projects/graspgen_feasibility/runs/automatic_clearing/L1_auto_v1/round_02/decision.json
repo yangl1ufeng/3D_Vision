@@ -1,0 +1,481 @@
+{
+  "round": 2,
+  "ranked_actions": [
+    {
+      "target": "milk",
+      "reason": "clear_blocker",
+      "unlocks": [
+        {
+          "target": "VE",
+          "candidate_id": 55,
+          "blockers": [
+            "milk"
+          ]
+        },
+        {
+          "target": "VE",
+          "candidate_id": 9,
+          "blockers": [
+            "milk",
+            "pill"
+          ]
+        }
+      ]
+    },
+    {
+      "target": "pill",
+      "reason": "clear_blocker",
+      "unlocks": [
+        {
+          "target": "VE",
+          "candidate_id": 9,
+          "blockers": [
+            "milk",
+            "pill"
+          ]
+        }
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "target": "milk",
+      "candidate_id": 48,
+      "drop_xy_robot_m": [
+        0.65,
+        0.25
+      ],
+      "task_success": false,
+      "failure_stage": "lift",
+      "error": "PlanningError: fine_validation_rejected: {'kind': 'environment_collision', 'object': 'VE', 'link': 'right_inner_finger_pad', 'distance_m': -0.00014987466753486021}",
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L1_auto_v1\\round_02\\preview_001\\preview_result.json"
+    },
+    {
+      "target": "milk",
+      "candidate_id": 36,
+      "drop_xy_robot_m": [
+        0.65,
+        0.25
+      ],
+      "task_success": false,
+      "failure_stage": "placement_verification",
+      "error": "PlanningError: placement_verification_failed",
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L1_auto_v1\\round_02\\preview_002\\preview_result.json"
+    },
+    {
+      "target": "milk",
+      "candidate_id": 36,
+      "drop_xy_robot_m": [
+        0.8,
+        0.25
+      ],
+      "task_success": false,
+      "failure_stage": "transfer",
+      "error": "PlanningError: ik_unreachable: position_error=0.2179, angle_error=0.0428",
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L1_auto_v1\\round_02\\preview_003\\preview_result.json"
+    },
+    {
+      "target": "milk",
+      "candidate_id": 36,
+      "drop_xy_robot_m": [
+        0.2,
+        0.25
+      ],
+      "task_success": false,
+      "failure_stage": "placement_verification",
+      "error": "PlanningError: placement_verification_failed",
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L1_auto_v1\\round_02\\preview_004\\preview_result.json"
+    },
+    {
+      "target": "milk",
+      "candidate_id": 36,
+      "drop_xy_robot_m": [
+        0.35,
+        0.25
+      ],
+      "task_success": false,
+      "failure_stage": "placement_verification",
+      "error": "PlanningError: placement_verification_failed",
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L1_auto_v1\\round_02\\preview_005\\preview_result.json"
+    },
+    {
+      "target": "milk",
+      "candidate_id": 36,
+      "drop_xy_robot_m": [
+        0.5,
+        -0.35
+      ],
+      "task_success": false,
+      "failure_stage": "placement_verification",
+      "error": "PlanningError: placement_verification_failed",
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L1_auto_v1\\round_02\\preview_006\\preview_result.json"
+    },
+    {
+      "target": "milk",
+      "candidate_id": 36,
+      "drop_xy_robot_m": [
+        0.8,
+        0.1
+      ],
+      "task_success": false,
+      "failure_stage": "transfer",
+      "error": "PlanningError: ik_unreachable: position_error=0.1702, angle_error=0.0351",
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L1_auto_v1\\round_02\\preview_007\\preview_result.json"
+    },
+    {
+      "target": "milk",
+      "candidate_id": 36,
+      "drop_xy_robot_m": [
+        0.65,
+        -0.35
+      ],
+      "task_success": false,
+      "failure_stage": "placement_verification",
+      "error": "PlanningError: placement_verification_failed",
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L1_auto_v1\\round_02\\preview_008\\preview_result.json"
+    },
+    {
+      "target": "milk",
+      "candidate_id": 36,
+      "drop_xy_robot_m": [
+        0.5,
+        -0.2
+      ],
+      "task_success": false,
+      "failure_stage": "placement_verification",
+      "error": "PlanningError: placement_verification_failed",
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L1_auto_v1\\round_02\\preview_009\\preview_result.json"
+    },
+    {
+      "target": "milk",
+      "candidate_id": 36,
+      "drop_xy_robot_m": [
+        0.8,
+        -0.35
+      ],
+      "task_success": false,
+      "failure_stage": "transfer",
+      "error": "PlanningError: ik_unreachable: position_error=0.1638, angle_error=0.0416",
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L1_auto_v1\\round_02\\preview_010\\preview_result.json"
+    },
+    {
+      "target": "milk",
+      "candidate_id": 36,
+      "drop_xy_robot_m": [
+        0.2,
+        0.1
+      ],
+      "task_success": false,
+      "failure_stage": "placement_verification",
+      "error": "PlanningError: placement_verification_failed",
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L1_auto_v1\\round_02\\preview_011\\preview_result.json"
+    },
+    {
+      "target": "milk",
+      "candidate_id": 36,
+      "drop_xy_robot_m": [
+        0.8,
+        -0.05
+      ],
+      "task_success": false,
+      "failure_stage": "transfer",
+      "error": "PlanningError: ik_unreachable: position_error=0.1447, angle_error=0.0318",
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L1_auto_v1\\round_02\\preview_012\\preview_result.json"
+    },
+    {
+      "target": "milk",
+      "candidate_id": 36,
+      "drop_xy_robot_m": [
+        0.2,
+        -0.05
+      ],
+      "task_success": false,
+      "failure_stage": "placement_verification",
+      "error": "PlanningError: placement_verification_failed",
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L1_auto_v1\\round_02\\preview_013\\preview_result.json"
+    },
+    {
+      "target": "milk",
+      "candidate_id": 36,
+      "drop_xy_robot_m": [
+        0.35,
+        -0.2
+      ],
+      "task_success": false,
+      "failure_stage": "placement_verification",
+      "error": "PlanningError: placement_verification_failed",
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L1_auto_v1\\round_02\\preview_014\\preview_result.json"
+    },
+    {
+      "target": "milk",
+      "candidate_id": 36,
+      "drop_xy_robot_m": [
+        0.8,
+        -0.2
+      ],
+      "task_success": false,
+      "failure_stage": "placement_verification",
+      "error": "PlanningError: placement_verification_failed",
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L1_auto_v1\\round_02\\preview_015\\preview_result.json"
+    },
+    {
+      "target": "milk",
+      "candidate_id": 36,
+      "drop_xy_robot_m": [
+        0.65,
+        -0.2
+      ],
+      "task_success": false,
+      "failure_stage": "placement_verification",
+      "error": "PlanningError: placement_verification_failed",
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L1_auto_v1\\round_02\\preview_016\\preview_result.json"
+    },
+    {
+      "target": "milk",
+      "candidate_id": 36,
+      "drop_xy_robot_m": [
+        0.35,
+        0.1
+      ],
+      "task_success": false,
+      "failure_stage": "placement_verification",
+      "error": "PlanningError: placement_verification_failed",
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L1_auto_v1\\round_02\\preview_017\\preview_result.json"
+    },
+    {
+      "target": "milk",
+      "candidate_id": 36,
+      "drop_xy_robot_m": [
+        0.35,
+        -0.05
+      ],
+      "task_success": false,
+      "failure_stage": "placement_verification",
+      "error": "PlanningError: placement_verification_failed",
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L1_auto_v1\\round_02\\preview_018\\preview_result.json"
+    },
+    {
+      "target": "milk",
+      "candidate_id": 36,
+      "drop_xy_robot_m": [
+        0.35,
+        -0.35
+      ],
+      "task_success": false,
+      "failure_stage": "placement_verification",
+      "error": "PlanningError: placement_verification_failed",
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L1_auto_v1\\round_02\\preview_019\\preview_result.json"
+    },
+    {
+      "target": "milk",
+      "candidate_id": 36,
+      "drop_xy_robot_m": [
+        0.2,
+        -0.2
+      ],
+      "task_success": false,
+      "failure_stage": "placement_verification",
+      "error": "PlanningError: placement_verification_failed",
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L1_auto_v1\\round_02\\preview_020\\preview_result.json"
+    },
+    {
+      "target": "milk",
+      "candidate_id": 33,
+      "drop_xy_robot_m": [
+        0.65,
+        0.25
+      ],
+      "task_success": true,
+      "failure_stage": null,
+      "error": null,
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L1_auto_v1\\round_02\\preview_021\\preview_result.json"
+    }
+  ],
+  "parking_candidates": {
+    "milk": [
+      {
+        "xy": [
+          0.65,
+          0.25
+        ],
+        "score": 0.10803065661734246,
+        "minimum_gap_m": 0.24884844587629365
+      },
+      {
+        "xy": [
+          0.8,
+          0.25
+        ],
+        "score": 0.08640065278859468,
+        "minimum_gap_m": 0.3194996158520723
+      },
+      {
+        "xy": [
+          0.2,
+          0.25
+        ],
+        "score": 0.03912179540186831,
+        "minimum_gap_m": 0.29864603747354174
+      },
+      {
+        "xy": [
+          0.35,
+          0.25
+        ],
+        "score": 0.0377038772168545,
+        "minimum_gap_m": 0.2003488200015907
+      },
+      {
+        "xy": [
+          0.5,
+          -0.35
+        ],
+        "score": 0.019093717309584465,
+        "minimum_gap_m": 0.2398888630451392
+      },
+      {
+        "xy": [
+          0.8,
+          0.1
+        ],
+        "score": 0.0008851201760278066,
+        "minimum_gap_m": 0.20574042378049473
+      },
+      {
+        "xy": [
+          0.65,
+          -0.35
+        ],
+        "score": -0.024971263583597303,
+        "minimum_gap_m": 0.2442410767343408
+      },
+      {
+        "xy": [
+          0.5,
+          -0.2
+        ],
+        "score": -0.0314910171046823,
+        "minimum_gap_m": 0.11306075754203762
+      },
+      {
+        "xy": [
+          0.8,
+          -0.35
+        ],
+        "score": -0.038617448415546915,
+        "minimum_gap_m": 0.30113281056772706
+      },
+      {
+        "xy": [
+          0.2,
+          0.1
+        ],
+        "score": -0.061045411033055476,
+        "minimum_gap_m": 0.2334533248570869
+      },
+      {
+        "xy": [
+          0.8,
+          -0.05
+        ],
+        "score": -0.06853998209089782,
+        "minimum_gap_m": 0.14859813486951817
+      },
+      {
+        "xy": [
+          0.2,
+          -0.05
+        ],
+        "score": -0.07286352135601672,
+        "minimum_gap_m": 0.24345580789368695
+      },
+      {
+        "xy": [
+          0.35,
+          -0.2
+        ],
+        "score": -0.0732870263521698,
+        "minimum_gap_m": 0.15376074282239935
+      },
+      {
+        "xy": [
+          0.8,
+          -0.2
+        ],
+        "score": -0.07570605654897496,
+        "minimum_gap_m": 0.19243204316613638
+      },
+      {
+        "xy": [
+          0.65,
+          -0.2
+        ],
+        "score": -0.08861969437096634,
+        "minimum_gap_m": 0.09814850325756018
+      },
+      {
+        "xy": [
+          0.35,
+          0.1
+        ],
+        "score": -0.09505115892766286,
+        "minimum_gap_m": 0.0905587360209
+      },
+      {
+        "xy": [
+          0.35,
+          -0.05
+        ],
+        "score": -0.10273730702634076,
+        "minimum_gap_m": 0.10605455241316486
+      },
+      {
+        "xy": [
+          0.35,
+          -0.35
+        ],
+        "score": -0.1491958951395781,
+        "minimum_gap_m": 0.08989351114452968
+      },
+      {
+        "xy": [
+          0.2,
+          -0.2
+        ],
+        "score": -0.22244091886113473,
+        "minimum_gap_m": 0.09346179721082942
+      }
+    ]
+  },
+  "selected": {
+    "setting": {
+      "target": "milk",
+      "drop_xy_robot_m": [
+        0.65,
+        0.25
+      ]
+    },
+    "candidate_id": 33,
+    "reason": {
+      "target": "milk",
+      "reason": "clear_blocker",
+      "unlocks": [
+        {
+          "target": "VE",
+          "candidate_id": 55,
+          "blockers": [
+            "milk"
+          ]
+        },
+        {
+          "target": "VE",
+          "candidate_id": 9,
+          "blockers": [
+            "milk",
+            "pill"
+          ]
+        }
+      ]
+    }
+  }
+}

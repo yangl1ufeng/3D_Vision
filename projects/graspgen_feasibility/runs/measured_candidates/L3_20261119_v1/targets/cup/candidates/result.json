@@ -1,0 +1,127 @@
+{
+  "passed": true,
+  "robot_execution": false,
+  "seed": 1000,
+  "weight_sha256": {
+    "graspgen_robotiq_2f_140_dis.pth": "52f68d3cd3decb71499e084fdb88808d174419a72cd9ef38f821083a4409895d",
+    "graspgen_robotiq_2f_140_gen.pth": "fe8497108e39d8fc50be06cd7df22a2f680e0495e713d24c3104616f291e00dd"
+  },
+  "input": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\measured_candidates\\L3_20261119_v1\\targets\\cup\\input\\target_robot_points.npy",
+  "input_sha256": "27767ade96cddca3a1f8bdc1ea0c6082a57c84c7f48225ad070107579a8e62c8",
+  "segmentation_source": "Named SAM2 mask and measured aligned depth; no shape proxy or object pose correction",
+  "output_frame": "virtual robot base, metres",
+  "scene_fingerprint": "1dbcac3fdc1270b10018c8cfbdbe879e036160b407549ee221ab324242f125af",
+  "target": "cup",
+  "input_provenance": {
+    "scene_fingerprint": "1dbcac3fdc1270b10018c8cfbdbe879e036160b407549ee221ab324242f125af",
+    "target": "cup",
+    "execution_eligible": false,
+    "input_points_sha256": "27767ade96cddca3a1f8bdc1ea0c6082a57c84c7f48225ad070107579a8e62c8",
+    "segmentation": "Named SAM2 mask and measured aligned depth; no shape proxy or object pose correction",
+    "frame": "virtual robot base, metres",
+    "source_manifest": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\measured_candidates\\L3_20261119_v1\\manifest.json",
+    "source_binding": {
+      "schema": "measured_candidates_only_v1",
+      "execution_eligible": false,
+      "capture": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\gemini_static\\L3",
+      "source_sha256": {
+        "rgb.png": "023ee599d65eaeb3d10c79faf9e4abf7cab26903d70b999037a7b7b059323980",
+        "depth_m.npy": "4c1251730955803d9d386ea13940e488acb3410841ddb054ad35046387fb21fb",
+        "report.json": "157bb6a1d16acfcd2992e97a716dd348daa33f2a490e8b4e17e5de9797b097f1"
+      },
+      "segmentation": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\interactive_segmentation\\L3\\20261118_153028_400772",
+      "segmentation_sha256": "cbeb27883006bcd8484975e388cde37310e39c9a47d71a868de0e0418d637c19",
+      "camera_intrinsic": {
+        "fx": 690.8866577148438,
+        "fy": 690.5953369140625,
+        "cx": 644.2142944335938,
+        "cy": 358.5982360839844,
+        "width": 1280,
+        "height": 720
+      },
+      "table_rois": [
+        [
+          350,
+          430,
+          420,
+          500
+        ],
+        [
+          790,
+          430,
+          880,
+          500
+        ],
+        [
+          780,
+          590,
+          870,
+          650
+        ]
+      ],
+      "table_fit_p95_error_m": 0.0010543862504871458,
+      "table_fit_inlier_fraction": 1.0,
+      "R_table_to_camera": [
+        [
+          0.9981027491614202,
+          -3.469446951953614e-18,
+          0.061570302227740965
+        ],
+        [
+          0.05459101511695268,
+          -0.46245024209133584,
+          -0.8849630470579919
+        ],
+        [
+          0.028473201170855528,
+          0.8866452354745189,
+          -0.46157285798172654
+        ]
+      ],
+      "table_origin_camera_m": [
+        -0.026806861954554572,
+        0.11556406115858825,
+        0.43430322864495624
+      ],
+      "table_to_robot_translation_m": [
+        0.55,
+        0.0,
+        0.0
+      ],
+      "preprocessing": {
+        "voxel_m": 0.002,
+        "component_radius_m": 0.008,
+        "height_min_m": 0.003,
+        "height_max_m": 0.5,
+        "minimum_points": 100,
+        "keep_largest_component": true
+      },
+      "object_pose_modified": false,
+      "collision_proxies_created": false,
+      "unseen_surfaces_completed": false,
+      "source_code_sha256": "502a19ed4a8b79e7dae1cbd41c6fc518d109063b60d55d4f240e23c9fd38e7ad",
+      "execution_limitations": [
+        "Visual inspection of the original RGB: pill is tilted and appears supported by VE.",
+        "Visual inspection of the original RGB: milk is tilted beside cup; exact supporting contacts are unverified.",
+        "Existing execution only initializes upright/yaw objects and freezes non-active objects; support changes are not modeled."
+      ],
+      "target": "cup",
+      "mask_sha256": "27e40bd598cffe4d55801ea597cbd3613d67e2972f9f43a2366ae1ba094857d3",
+      "measured_points_sha256": "976a7db9f40f67e3084cf30666b4a799d557091a1293b57085330ff06ab064b4"
+    },
+    "retained_raw_indices": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\measured_candidates\\L3_20261119_v1\\objects\\cup\\retained_raw_indices.npy"
+  },
+  "candidate_sha256": "97e6076acb80cf8d27971533589739200fc48fec4734472390f8938aaaaaddf7",
+  "point_count": 4061,
+  "candidate_count": 64,
+  "grasp_generator_used": true,
+  "output_unit": "m",
+  "pose_convention": "T_inputframe_graspgen_gripper; column vectors",
+  "inference_seconds": 0.4838639999998122,
+  "torch": "2.11.0+cu128",
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "above_08": 21,
+  "min_score": 0.12710028886795044,
+  "max_score": 0.9175200462341309,
+  "note": "Scores are model rankings, not grasp success; TCP mapping unverified."
+}

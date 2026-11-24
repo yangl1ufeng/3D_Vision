@@ -7,6 +7,7 @@
 /envs/
 /miniconda3/
 **/.venv/
+**/.venv-*/
 **/venv/
 **/envs/
 **/node_modules/
@@ -65,6 +66,7 @@ Thumbs.db
 
 # Local upload verification records
 /.github-upload-local/
+/projects/graspgen_feasibility/Log/
 
 # Retired experiment retained locally
 /projects/goldilocs_reproduction/

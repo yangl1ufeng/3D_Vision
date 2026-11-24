@@ -1,0 +1,76 @@
+{
+  "repository": "https://github.com/ElectronicElephant/pybullet_ur5_robotiq",
+  "commit": "37f7d66d3196490618bf89ffe2b49dcb7e07aec3",
+  "files_sha256": {
+    "LICENSE": "dbd0875b4856541e3243d3df705dd91e795bedc93912a2a352acb8fe99674d25",
+    "meshes/robotiq_140/collision/robotiq_arg2f_140_inner_finger.stl": "043901d9c22b38d09b30d11326108ab3ef1445b4bd655ef313f94199f25f57ed",
+    "meshes/robotiq_140/collision/robotiq_arg2f_140_inner_knuckle.stl": "d341d986aa8aca7262565c039c04fb6b4c0f2f5c93443519eb7ca9bfc67ba17c",
+    "meshes/robotiq_140/collision/robotiq_arg2f_140_outer_finger.stl": "bd7da1b31b73f1aa1d61b26a582cea10f16f17396d54b8937890fa51547d26b0",
+    "meshes/robotiq_140/collision/robotiq_arg2f_140_outer_knuckle.stl": "37c1779f71fb5504a5898048a36f9f4bfce0f5e7039ff1dce53808b95c229777",
+    "meshes/robotiq_140/collision/robotiq_arg2f_base_link.stl": "111e37f13a664989dd54226f80f521b32ea0b71c975282a16696b14be7cc9249",
+    "meshes/robotiq_140/visual/robotiq_arg2f_140_inner_finger.stl": "be21c5e18c901d4747cbc8fa1a2af15dad7173ff701482a8517e33278432bb21",
+    "meshes/robotiq_140/visual/robotiq_arg2f_140_inner_knuckle.stl": "d61e9c5304d8015333856e4a26d99e32b695b6ada993253986b1afe8e396ab11",
+    "meshes/robotiq_140/visual/robotiq_arg2f_140_outer_finger.stl": "666a92ee075f6f320ffb13b39995a5b374657cee90ded4c52c23ede20a812f34",
+    "meshes/robotiq_140/visual/robotiq_arg2f_140_outer_knuckle.stl": "f042edc44ede9773e7cad00f7d7354d0b7c1c6a6353fe897b2ca2e6ac71107fc",
+    "meshes/robotiq_140/visual/robotiq_arg2f_base_link.stl": "74a62de75ae10cf77c60f2c49749b5d11f4c265f8624bbe7697a941fa86f6b3b",
+    "meshes/ur5/collision/base.stl": "c7af57d109de6a73f57943613bb000346518df06bb5ae119a2e80cf00bcbebde",
+    "meshes/ur5/collision/forearm.stl": "8e79aa80a532494ba5320c30b40363ff63d228e3d59e2904703dca341dcba2ac",
+    "meshes/ur5/collision/shoulder.stl": "1d62e23a8c3ff9e6334fb157c805e6202037bcfca65bc6a36c5c9ae866751b3b",
+    "meshes/ur5/collision/upperarm.stl": "55c11ac0ad1e144f230849b2033532e8b140b2e818ea497296d08dfb88757440",
+    "meshes/ur5/collision/wrist1.stl": "0a1fd12150140efdee91650dcb4c2d0443065551a9207a2d2dbde58ff1fb4eb7",
+    "meshes/ur5/collision/wrist2.stl": "c1d9f7843366068cb331f3f5c43fa716d3eceeb8c80216eccbbc878905dab123",
+    "meshes/ur5/collision/wrist3.stl": "cf7220397b56f1d3047be9465eea1181d471b40fc82728052e31c97588585b4b",
+    "meshes/ur5/visual/base.obj": "6b0506adb4b199d89900cecf62ac85e48273ff6d10716e134a2dbcb13d219f83",
+    "meshes/ur5/visual/forearm.obj": "d4c96ae747a353181578a40d0b010ebc14fdab5ae92bd49105ce59e1e254933c",
+    "meshes/ur5/visual/shoulder.obj": "4d031bad883657a2426ec3b4ef17ba9bcb490f9966b8e7c3da12c16edad73a51",
+    "meshes/ur5/visual/upperarm.obj": "9aecfe5c10021bb7e1750bc75d55ceae91903fcefd37feb743bdee34a434a913",
+    "meshes/ur5/visual/wrist1.obj": "73ac8ae4849e9b10393f0fdacd2073b2b73a8389b3457899399c73cecfeabc98",
+    "meshes/ur5/visual/wrist2.obj": "fc23c090f7561a5c1a338e261e49156a7c9129695492ca34835e08bf58897279",
+    "meshes/ur5/visual/wrist3.obj": "f9e0c8495ddcf3cec40f6065ab8e7b78aef42d7adf96409e42444437940a97ed",
+    "README.md": "36e5391becd419bd4880cc5349c49186a4d7b17b8713c84f4aa57670b962a395",
+    "urdf/ur5_robotiq_140.urdf": "fbd79acdfa19463217712aaea975257b848f36b147e599b1ed73175916f5876f"
+  },
+  "derived_urdf_sha256": "ae4c26fcc3d8584b64c1a61de5026fb3f05aceadbdb5a07a29ac674905b59346",
+  "changes": [
+    "added pads: 0.01 kg each with positive diagonal box inertia",
+    "ee_link coordinate marker: zero mass instead of Bullet default 1 kg",
+    "fixed project_grasp_tcp at gripper-base (0, 0, 0.2) m"
+  ],
+  "T_gripper_base_tcp": [
+    [
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0.2
+    ],
+    [
+      0,
+      0,
+      0,
+      1
+    ]
+  ],
+  "graspgen_frame_mapping_verified": false,
+  "measured_opening_m": 0.128534588664977,
+  "closed_gap_m": -0.00017615810015971824,
+  "motor_torque_limit_nm": 2.0,
+  "mimic_joint_names": {
+    "left_inner_knuckle_joint": -1.0,
+    "left_inner_finger_joint": 1.0,
+    "right_outer_knuckle_joint": -1.0,
+    "right_inner_knuckle_joint": -1.0,
+    "right_inner_finger_joint": 1.0
+  }
+}

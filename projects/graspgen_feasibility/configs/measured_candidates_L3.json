@@ -1,0 +1,12 @@
+{
+  "scene_id": "L3_20261119",
+  "table_rois": [[350, 430, 420, 500], [790, 430, 880, 500], [780, 590, 870, 650]],
+  "keep_largest_component": true,
+  "table_to_robot_translation_m": [0.55, 0, 0],
+  "objects_upright_on_table": false,
+  "execution_limitations": [
+    "Visual inspection of the original RGB: pill is tilted and appears supported by VE.",
+    "Visual inspection of the original RGB: milk is tilted beside cup; exact supporting contacts are unverified.",
+    "Existing execution only initializes upright/yaw objects and freezes non-active objects; support changes are not modeled."
+  ]
+}

@@ -1,0 +1,353 @@
+{
+  "version": 1,
+  "capture": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\gemini_static\\L2",
+  "source_sha256": {
+    "rgb.png": "f8aa3a66c367a7fdc1d71d2eaaf784d3750fb67e92477053e16fdea227b13905",
+    "depth_m.npy": "7140078963718e24b4df408fc0651c9bfb2aba598fc68809b142158606502a3f",
+    "report.json": "4c362cce822f6dc9688030e4ca941e8b3f0a0efbcb6644ea65aa93ac024cdc52"
+  },
+  "objects": [
+    {
+      "name": "pill",
+      "clicks": [
+        [
+          "positive",
+          543.764458464774,
+          432.0
+        ],
+        [
+          "positive",
+          600.2944269190326,
+          433.3457943925234
+        ],
+        [
+          "positive",
+          530.3049421661409,
+          483.14018691588785
+        ],
+        [
+          "positive",
+          613.7539432176657,
+          483.14018691588785
+        ],
+        [
+          "positive",
+          526.267087276551,
+          545.0467289719626
+        ],
+        [
+          "positive",
+          604.3322818086225,
+          546.392523364486
+        ]
+      ],
+      "mask": "pill_mask.png",
+      "report": {
+        "sam2_quality": 0.94921875,
+        "mask_index": 2,
+        "model": "SAM2.1 Hiera Tiny",
+        "weights_sha256": "7402e0d864fa82708a20fbd15bc84245c2f26dff0eb43a4b5b93452deb34be69",
+        "positive_points_xy": [
+          [
+            543.764458464774,
+            432.0
+          ],
+          [
+            600.2944269190326,
+            433.3457943925234
+          ],
+          [
+            530.3049421661409,
+            483.14018691588785
+          ],
+          [
+            613.7539432176657,
+            483.14018691588785
+          ],
+          [
+            526.267087276551,
+            545.0467289719626
+          ],
+          [
+            604.3322818086225,
+            546.392523364486
+          ]
+        ],
+        "negative_points_xy": [],
+        "source_commit": "2b90b9f5ceec907a1c18123530e92e794ad901a4",
+        "mask_pixels": 14684,
+        "valid_depth_pixels": 14614,
+        "valid_depth_fraction": 0.9952329065649687,
+        "mask_sha256": "ef5505bea693e6eeb48d84debddf60f73ca191bf758b461fc1161b60eb6fe0b0",
+        "overlay_color_rgb": [
+          35,
+          210,
+          110
+        ]
+      }
+    },
+    {
+      "name": "VE",
+      "clicks": [
+        [
+          "positive",
+          643.3648790746582,
+          507.3644859813084
+        ],
+        [
+          "positive",
+          720.0841219768664,
+          514.0934579439253
+        ],
+        [
+          "positive",
+          628.5594111461619,
+          582.7289719626168
+        ],
+        [
+          "positive",
+          713.35436382755,
+          596.1869158878504
+        ]
+      ],
+      "mask": "VE_mask.png",
+      "report": {
+        "sam2_quality": 0.97265625,
+        "mask_index": 2,
+        "model": "SAM2.1 Hiera Tiny",
+        "weights_sha256": "7402e0d864fa82708a20fbd15bc84245c2f26dff0eb43a4b5b93452deb34be69",
+        "positive_points_xy": [
+          [
+            643.3648790746582,
+            507.3644859813084
+          ],
+          [
+            720.0841219768664,
+            514.0934579439253
+          ],
+          [
+            628.5594111461619,
+            582.7289719626168
+          ],
+          [
+            713.35436382755,
+            596.1869158878504
+          ]
+        ],
+        "negative_points_xy": [],
+        "source_commit": "2b90b9f5ceec907a1c18123530e92e794ad901a4",
+        "mask_pixels": 10928,
+        "valid_depth_pixels": 10897,
+        "valid_depth_fraction": 0.9971632503660323,
+        "mask_sha256": "cd626b8d09beffeae60bca10f03ab558dff1ac00ff0a818bbff2a914f34be201",
+        "overlay_color_rgb": [
+          60,
+          160,
+          255
+        ]
+      }
+    },
+    {
+      "name": "milk",
+      "clicks": [
+        [
+          "positive",
+          674.3217665615142,
+          384.89719626168227
+        ],
+        [
+          "positive",
+          707.9705573080968,
+          388.93457943925233
+        ],
+        [
+          "positive",
+          670.2839116719243,
+          440.0747663551402
+        ],
+        [
+          "positive",
+          694.5110410094637,
+          446.803738317757
+        ],
+        [
+          "positive",
+          664.900105152471,
+          483.14018691588785
+        ],
+        [
+          "positive",
+          695.856992639327,
+          484.4859813084112
+        ]
+      ],
+      "mask": "milk_mask.png",
+      "report": {
+        "sam2_quality": 0.94140625,
+        "mask_index": 2,
+        "model": "SAM2.1 Hiera Tiny",
+        "weights_sha256": "7402e0d864fa82708a20fbd15bc84245c2f26dff0eb43a4b5b93452deb34be69",
+        "positive_points_xy": [
+          [
+            674.3217665615142,
+            384.89719626168227
+          ],
+          [
+            707.9705573080968,
+            388.93457943925233
+          ],
+          [
+            670.2839116719243,
+            440.0747663551402
+          ],
+          [
+            694.5110410094637,
+            446.803738317757
+          ],
+          [
+            664.900105152471,
+            483.14018691588785
+          ],
+          [
+            695.856992639327,
+            484.4859813084112
+          ]
+        ],
+        "negative_points_xy": [],
+        "source_commit": "2b90b9f5ceec907a1c18123530e92e794ad901a4",
+        "mask_pixels": 5535,
+        "valid_depth_pixels": 5507,
+        "valid_depth_fraction": 0.9949412827461608,
+        "mask_sha256": "d1083c2ac8fa5abefbe67de67bc1fd7f28cadb56310e105122841c815b47b519",
+        "overlay_color_rgb": [
+          255,
+          180,
+          40
+        ]
+      }
+    },
+    {
+      "name": "lotion",
+      "clicks": [
+        [
+          "positive",
+          585.4889589905363,
+          387.58878504672896
+        ],
+        [
+          "positive",
+          602.9863301787592,
+          410.4672897196262
+        ]
+      ],
+      "mask": "lotion_mask.png",
+      "report": {
+        "sam2_quality": 0.94140625,
+        "mask_index": 2,
+        "model": "SAM2.1 Hiera Tiny",
+        "weights_sha256": "7402e0d864fa82708a20fbd15bc84245c2f26dff0eb43a4b5b93452deb34be69",
+        "positive_points_xy": [
+          [
+            585.4889589905363,
+            387.58878504672896
+          ],
+          [
+            602.9863301787592,
+            410.4672897196262
+          ]
+        ],
+        "negative_points_xy": [],
+        "source_commit": "2b90b9f5ceec907a1c18123530e92e794ad901a4",
+        "mask_pixels": 1305,
+        "valid_depth_pixels": 920,
+        "valid_depth_fraction": 0.7049808429118773,
+        "mask_sha256": "8267e9bfc41cf7b2ea9e62477be3b876fddc5ac05a99ef56f2b596376eef285b",
+        "overlay_color_rgb": [
+          210,
+          90,
+          230
+        ]
+      }
+    },
+    {
+      "name": "cup",
+      "clicks": [
+        [
+          "positive",
+          613.7539432176657,
+          277.23364485981307
+        ],
+        [
+          "positive",
+          698.5488958990536,
+          285.30841121495325
+        ],
+        [
+          "positive",
+          608.3701366982124,
+          341.8317757009346
+        ],
+        [
+          "positive",
+          693.1650893796004,
+          347.21495327102804
+        ],
+        [
+          "positive",
+          617.7917981072555,
+          413.1588785046729
+        ],
+        [
+          "positive",
+          648.7486855941114,
+          450.8411214953271
+        ]
+      ],
+      "mask": "cup_mask.png",
+      "report": {
+        "sam2_quality": 0.94921875,
+        "mask_index": 2,
+        "model": "SAM2.1 Hiera Tiny",
+        "weights_sha256": "7402e0d864fa82708a20fbd15bc84245c2f26dff0eb43a4b5b93452deb34be69",
+        "positive_points_xy": [
+          [
+            613.7539432176657,
+            277.23364485981307
+          ],
+          [
+            698.5488958990536,
+            285.30841121495325
+          ],
+          [
+            608.3701366982124,
+            341.8317757009346
+          ],
+          [
+            693.1650893796004,
+            347.21495327102804
+          ],
+          [
+            617.7917981072555,
+            413.1588785046729
+          ],
+          [
+            648.7486855941114,
+            450.8411214953271
+          ]
+        ],
+        "negative_points_xy": [],
+        "source_commit": "2b90b9f5ceec907a1c18123530e92e794ad901a4",
+        "manual_overlap_removed_pixels": 9,
+        "mask_pixels": 18924,
+        "valid_depth_pixels": 18578,
+        "valid_depth_fraction": 0.981716339040372,
+        "mask_sha256": "77a8962bbec94ac396cb9f5ee07271793e81859b78bc2f4741756a4d23d1abe2",
+        "overlay_color_rgb": [
+          30,
+          220,
+          220
+        ]
+      }
+    }
+  ]
+}

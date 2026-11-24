@@ -1,0 +1,85 @@
+{
+  "scene_id": "L2_multiview_20261120",
+  "objects_upright_on_table": true,
+  "views": [
+    {
+      "segmentation": "runs/interactive_segmentation/L2-V1/20261120_142521_481035",
+      "table_rois": [
+        [
+          410,
+          420,
+          480,
+          490
+        ],
+        [
+          800,
+          440,
+          900,
+          510
+        ],
+        [
+          770,
+          560,
+          850,
+          620
+        ]
+      ]
+    },
+    {
+      "segmentation": "runs/interactive_segmentation/L2-V2/20261120_142743_889622",
+      "table_rois": [
+        [
+          350,
+          270,
+          420,
+          320
+        ],
+        [
+          350,
+          550,
+          420,
+          620
+        ],
+        [
+          690,
+          510,
+          760,
+          570
+        ]
+      ]
+    }
+  ],
+  "feature_registration": "runs/gemini_multiview/20261120_143133_169835/registration.json",
+  "objects": {
+    "cup": {
+      "shape": "solid_cylinder_proxy"
+    },
+    "milk": {
+      "shape": "solid_cylinder_proxy"
+    },
+    "pill": {
+      "shape": "solid_cylinder_proxy"
+    },
+    "lotion": {
+      "shape": "solid_cylinder_proxy"
+    },
+    "VE": {
+      "shape": "solid_cylinder_proxy"
+    }
+  },
+  "target": "VE",
+  "keep_largest_component": true,
+  "table_to_robot_translation_m": [
+    0.55,
+    0,
+    0
+  ],
+  "drop_xy_robot_m": [
+    0.5,
+    0.31
+  ],
+  "target_physics": {
+    "mass_kg": 0.09,
+    "lateral_friction": 1.2
+  }
+}

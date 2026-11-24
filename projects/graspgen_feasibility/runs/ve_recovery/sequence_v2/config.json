@@ -1,0 +1,38 @@
+{
+  "scene": "runs/reconstructed_scenes/L1/20261118_preparation_v1/scene.json",
+  "baseline": "runs/baseline_L1/20261118_163501",
+  "steps": [
+    {
+      "target": "cup",
+      "candidate_id": 33,
+      "drop_xy_robot_m": [
+        0.3,
+        0.32
+      ]
+    },
+    {
+      "target": "milk",
+      "candidate_id": 33,
+      "drop_xy_robot_m": [
+        0.75,
+        0.32
+      ]
+    },
+    {
+      "target": "pill",
+      "candidate_id": 33,
+      "drop_xy_robot_m": [
+        0.5,
+        0.15
+      ]
+    },
+    {
+      "target": "VE",
+      "candidate_id": 55,
+      "drop_xy_robot_m": [
+        0.5,
+        0.31
+      ]
+    }
+  ]
+}

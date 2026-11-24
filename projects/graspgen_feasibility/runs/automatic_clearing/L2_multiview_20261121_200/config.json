@@ -1,0 +1,13 @@
+{
+  "scene": "runs/reconstructed_scenes/L2_multiview_20261120_v1/scene.json",
+  "goal_targets": [
+    "VE"
+  ],
+  "candidate_count": 200,
+  "parking_grid_m": 0.15,
+  "parking_clearance_m": 0.05,
+  "max_parking_positions": 20,
+  "max_previews_per_round": 60,
+  "preview_timeout_seconds": 180,
+  "max_moves": 5
+}

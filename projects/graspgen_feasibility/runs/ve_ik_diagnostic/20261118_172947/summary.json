@@ -1,0 +1,104 @@
+{
+  "baseline_replay_identical": true,
+  "baseline_files_unchanged": true,
+  "original_ik_rejected_count": 49,
+  "candidate_count": 64,
+  "grasp_executed": false,
+  "conditions": {
+    "single_full": {
+      "condition": "single_full",
+      "elapsed_seconds": 0.4299537999995664,
+      "validated_ids": [],
+      "original_49_validated_ids": [],
+      "original_49_pregrasp_ik_recovered_ids": [],
+      "trial_failure_counts": {
+        "ik_unreachable": 40,
+        "ik_branch_discontinuity": 9,
+        "pregrasp_collision": 12,
+        "approach_collision": 3
+      }
+    },
+    "single_without_neighbors": {
+      "condition": "single_without_neighbors",
+      "elapsed_seconds": 2.2428865999991103,
+      "validated_ids": [
+        9
+      ],
+      "original_49_validated_ids": [],
+      "original_49_pregrasp_ik_recovered_ids": [],
+      "trial_failure_counts": {
+        "ik_unreachable": 40,
+        "ik_branch_discontinuity": 9,
+        "pregrasp_collision": 9,
+        "approach_collision": 5
+      }
+    },
+    "multi_full": {
+      "condition": "multi_full",
+      "elapsed_seconds": 8.811411200000293,
+      "validated_ids": [],
+      "original_49_validated_ids": [],
+      "original_49_pregrasp_ik_recovered_ids": [
+        27,
+        44,
+        59,
+        50,
+        37,
+        23,
+        12,
+        45,
+        25,
+        62,
+        20,
+        57,
+        35,
+        55,
+        14,
+        46,
+        43
+      ],
+      "trial_failure_counts": {
+        "ik_unreachable": 1261,
+        "ik_branch_discontinuity": 640,
+        "pregrasp_collision": 164,
+        "approach_collision": 47
+      }
+    },
+    "multi_without_neighbors": {
+      "condition": "multi_without_neighbors",
+      "elapsed_seconds": 18.818937400001232,
+      "validated_ids": [
+        9,
+        55
+      ],
+      "original_49_validated_ids": [
+        55
+      ],
+      "original_49_pregrasp_ik_recovered_ids": [
+        27,
+        44,
+        59,
+        50,
+        37,
+        23,
+        12,
+        45,
+        25,
+        62,
+        20,
+        57,
+        35,
+        55,
+        14,
+        46,
+        43
+      ],
+      "trial_failure_counts": {
+        "ik_unreachable": 1244,
+        "ik_branch_discontinuity": 622,
+        "pregrasp_collision": 118,
+        "approach_collision": 74
+      }
+    }
+  }
+}

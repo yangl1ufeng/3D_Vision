@@ -1,0 +1,26 @@
+{
+  "root": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L2_prepare_v1\\generated_candidates",
+  "all_objects_prepared_before_motion": true,
+  "objects": {
+    "pill": {
+      "count": 64,
+      "sha256": "a7b33f524084299d963816a8f22f8820a1cd553716598e77b8369c1da97cc34b"
+    },
+    "VE": {
+      "count": 64,
+      "sha256": "43264012f68250cb7871a15213c5959b780f148172c71ee63d84cc079d6a6d57"
+    },
+    "milk": {
+      "count": 64,
+      "sha256": "0c87b806e21bcdb5ad5aaca5c90b4be94ebbd1a161abc3baf122693f1ce02d0d"
+    },
+    "lotion": {
+      "count": 64,
+      "sha256": "dec4f489204215a41ff46a6d2e3a94ebeded40a819239c273056e88070302c1c"
+    },
+    "cup": {
+      "count": 64,
+      "sha256": "d80801d9cac0d0c4ab61ddda2ae6341d1061988122c820d373b79fe3974f8df8"
+    }
+  }
+}

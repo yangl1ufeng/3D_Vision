@@ -1,0 +1,364 @@
+{
+  "scene_id": "L2_multiview_20261120",
+  "feature_registration": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\gemini_multiview\\20261120_143133_169835\\registration.json",
+  "feature_sha256": "d867c9a23c4b40741596274acb7f016769f361e6469d5b7d7eaa9e84183ef979",
+  "prepared_views": [
+    "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\measured_candidates\\L2_20261120_view1",
+    "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\measured_candidates\\L2_20261120_view2"
+  ],
+  "prepared_manifest_sha256": [
+    "a5659ddae4d06446394ccd91490e82d2cdc381f3259434de850dad1d226b432a",
+    "ceeb16466ceec36612ec258f6621da3f2a549f90269bf5620e54e624c65c4688"
+  ],
+  "source_capture_sha256": [
+    {
+      "rgb.png": "12a3580337f941b5e06ea5c37ef3b10e006a82af9c8ae8181fc2fecf209eae2b",
+      "depth_m.npy": "a94f7c2eb63f879f5157c0ded9f2e152a110f690839b7adf420a1cd6e5444591",
+      "report.json": "5fb814955ac918cf12c28308a6cbe6a3ce04c0df3dd1daac2c9045e1bf4a8bf6"
+    },
+    {
+      "rgb.png": "9e8b1399874d9b58210e08d3e3276cf026cb270b4948d6141483b8320bdc4cbe",
+      "depth_m.npy": "27c8d41d5f2d2d3520294b722078c3b7b97ac5c7957826783882cb58386f51ae",
+      "report.json": "898bbdd6fafd98684d0096346bee97537ac5b8f7c33cc3578206e6ddbee929e8"
+    }
+  ],
+  "source_code_sha256": "3bcb223104289431776ae3984c010a36b52801baf13cf6533a7769a57ad5818b",
+  "initial_T_table1_table2": [
+    [
+      0.487584601894306,
+      -0.8730602409937349,
+      0.005203036760749957,
+      0.012862932324040288
+    ],
+    [
+      0.872986306418898,
+      0.48744069692900005,
+      -0.0172184721291144,
+      0.01851687000374827
+    ],
+    [
+      0.012496591561782079,
+      0.012937641722231441,
+      0.9998382132255235,
+      -0.0018102319473295991
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "correction_table1": [
+    [
+      0.9969563565119892,
+      0.07795538302925402,
+      -0.0009906902150076627,
+      -0.004975279339648438
+    ],
+    [
+      -0.0779317912294581,
+      0.9968455335800271,
+      0.015020589113636587,
+      -0.0014065535487364823
+    ],
+    [
+      0.002158500893670408,
+      -0.014897665532385732,
+      0.9998866937986411,
+      0.0025025599657504303
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "final_T_table1_table2": [
+    [
+      0.5541421698410939,
+      -0.832417147838506,
+      0.002854398047358301,
+      0.009293785876909277
+    ],
+    [
+      0.8324218651958484,
+      0.5541365610510826,
+      -0.002551480030604675,
+      0.01602228350362499
+    ],
+    [
+      0.0005421694120095223,
+      0.003789946027059031,
+      0.9999926711538656,
+      0.00044443964382051646
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "refinement": {
+    "iterations": 30,
+    "correction_angle_deg": 4.553027929773841,
+    "objects": {
+      "cup": {
+        "withheld_overlap_count": 451,
+        "withheld_overlap_plane_p95_m": 0.003914242356818001,
+        "second_to_first_surface_p50_p90_m": [
+          0.0036337938837538142,
+          0.02245181663296708
+        ],
+        "within_12mm_fraction": 0.7966280295047419
+      },
+      "milk": {
+        "withheld_overlap_count": 50,
+        "withheld_overlap_plane_p95_m": 0.004499886113481953,
+        "second_to_first_surface_p50_p90_m": [
+          0.0031747639100624422,
+          0.011527707463930456
+        ],
+        "within_12mm_fraction": 0.908315565031983
+      },
+      "pill": {
+        "withheld_overlap_count": 79,
+        "withheld_overlap_plane_p95_m": 0.0038631891419557036,
+        "second_to_first_surface_p50_p90_m": [
+          0.004596271429951171,
+          0.015283817141916897
+        ],
+        "within_12mm_fraction": 0.797979797979798
+      },
+      "VE": {
+        "withheld_overlap_count": 130,
+        "withheld_overlap_plane_p95_m": 0.003232682473841435,
+        "second_to_first_surface_p50_p90_m": [
+          0.0025127381762201657,
+          0.02314571483822609
+        ],
+        "within_12mm_fraction": 0.75
+      }
+    },
+    "scope": "Withheld samples on matched patches; not complete-surface accuracy or independent ground truth"
+  },
+  "withheld_table_p95_m": 0.0038234787489954763,
+  "table_plane_inlier_fraction": 0.9628571428571429,
+  "table_normal_angle_deg": 0.21935912115088102,
+  "objects": {
+    "cup": {
+      "reference_view_used": true,
+      "incoming_view_used": true,
+      "initial_second_to_first_median_m": 0.003782626872786389,
+      "initial_fraction_within_30mm": 0.91622760800843,
+      "reason": "overlap supported",
+      "first_points": 3626,
+      "second_points": 3796,
+      "fused_points": 5522,
+      "proxy": {
+        "shape": "solid_cylinder_proxy",
+        "center_table_m": [
+          -0.012010456116183755,
+          0.07380846715443717,
+          0.06961538081352248
+        ],
+        "radius_m": 0.040698997623419074,
+        "height_m": 0.13923076162704495,
+        "visual_label": 1,
+        "grasp_points_proxy_crop": false,
+        "measured_surface_points": 5522,
+        "support_assumption": "upright and directly resting on tabletop",
+        "collision_note": "Robust lateral cylinder; unseen surface, lid steps and interior are approximated",
+        "fit": {
+          "lateral_points": 2538,
+          "lateral_support_within_5mm": 0.9897557131599685,
+          "lateral_arc_deg": 210.86941744805708,
+          "radial_error_p50_p95_m": [
+            0.0005976677344197365,
+            0.002825785095969663
+          ]
+        },
+        "mask_paths": [
+          "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\interactive_segmentation\\L2-V1\\20261120_142521_481035\\cup_mask.png",
+          "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\interactive_segmentation\\L2-V2\\20261120_142743_889622\\cup_mask.png"
+        ],
+        "mask_sha256s": [
+          "2f69453d9924fd797513d445fdf157c53497e67a4de22b03159e3fee9798545c",
+          "08509e9eb65489c0cc75e24b268269c2ea451c4d566c942541434e2250686f0f"
+        ]
+      }
+    },
+    "lotion": {
+      "reference_view_used": true,
+      "incoming_view_used": false,
+      "initial_second_to_first_median_m": 0.04912239330581064,
+      "initial_fraction_within_30mm": 0.0,
+      "reason": "Incoming observation disjoint; retain separately, use reference only",
+      "first_points": 775,
+      "second_points": 105,
+      "fused_points": 775,
+      "proxy": {
+        "shape": "solid_cylinder_proxy",
+        "center_table_m": [
+          -0.013192236142256241,
+          -0.01606176896285342,
+          0.044595336476188914
+        ],
+        "radius_m": 0.01548604121309888,
+        "height_m": 0.08919067295237783,
+        "visual_label": 2,
+        "grasp_points_proxy_crop": false,
+        "measured_surface_points": 775,
+        "support_assumption": "upright and directly resting on tabletop",
+        "collision_note": "Robust lateral cylinder; unseen surface, lid steps and interior are approximated",
+        "fit": {
+          "lateral_points": 451,
+          "lateral_support_within_5mm": 0.9046563192904656,
+          "lateral_arc_deg": 177.10614142402474,
+          "radial_error_p50_p95_m": [
+            0.001034792121463032,
+            0.005547301754066528
+          ]
+        },
+        "mask_paths": [
+          "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\interactive_segmentation\\L2-V1\\20261120_142521_481035\\lotion_mask.png",
+          "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\interactive_segmentation\\L2-V2\\20261120_142743_889622\\lotion_mask.png"
+        ],
+        "mask_sha256s": [
+          "ca2873ef9e5363460ff070d4777570fd643ffe4295105ed7d2f253da25090753",
+          "a0b2a8d8799dd89b7af62fed5c0de36ad1765987a55a22904bbb31e8f79250ad"
+        ]
+      }
+    },
+    "milk": {
+      "reference_view_used": true,
+      "incoming_view_used": true,
+      "initial_second_to_first_median_m": 0.006068526348726889,
+      "initial_fraction_within_30mm": 1.0,
+      "reason": "overlap supported",
+      "first_points": 801,
+      "second_points": 938,
+      "fused_points": 1290,
+      "proxy": {
+        "shape": "solid_cylinder_proxy",
+        "center_table_m": [
+          0.05140067985755406,
+          0.0335791635871472,
+          0.05081210959141768
+        ],
+        "radius_m": 0.014920048700436762,
+        "height_m": 0.10162421918283536,
+        "visual_label": 3,
+        "grasp_points_proxy_crop": false,
+        "measured_surface_points": 1290,
+        "support_assumption": "upright and directly resting on tabletop",
+        "collision_note": "Robust lateral cylinder; unseen surface, lid steps and interior are approximated",
+        "fit": {
+          "lateral_points": 611,
+          "lateral_support_within_5mm": 1.0,
+          "lateral_arc_deg": 175.34300370353492,
+          "radial_error_p50_p95_m": [
+            0.0007038311823664208,
+            0.002082201193167191
+          ]
+        },
+        "mask_paths": [
+          "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\interactive_segmentation\\L2-V1\\20261120_142521_481035\\milk_mask.png",
+          "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\interactive_segmentation\\L2-V2\\20261120_142743_889622\\milk_mask.png"
+        ],
+        "mask_sha256s": [
+          "f7fb436f6dfe29f682959bf6c7386fc21bb0886ea2bbc1f3fabb3422219b51c3",
+          "ef73b18fa932f8f5deb3f315c9254df717987ea48bc2f58afa4a67e07776b973"
+        ]
+      }
+    },
+    "pill": {
+      "reference_view_used": true,
+      "incoming_view_used": true,
+      "initial_second_to_first_median_m": 0.008004479406393507,
+      "initial_fraction_within_30mm": 1.0,
+      "reason": "overlap supported",
+      "first_points": 1394,
+      "second_points": 1188,
+      "fused_points": 2059,
+      "proxy": {
+        "shape": "solid_cylinder_proxy",
+        "center_table_m": [
+          0.02532160769375573,
+          -0.025161987323112634,
+          0.046887979013838434
+        ],
+        "radius_m": 0.017699432747363904,
+        "height_m": 0.09377595802767687,
+        "visual_label": 4,
+        "grasp_points_proxy_crop": false,
+        "measured_surface_points": 2059,
+        "support_assumption": "upright and directly resting on tabletop",
+        "collision_note": "Robust lateral cylinder; unseen surface, lid steps and interior are approximated",
+        "fit": {
+          "lateral_points": 824,
+          "lateral_support_within_5mm": 0.9733009708737864,
+          "lateral_arc_deg": 251.70469781763435,
+          "radial_error_p50_p95_m": [
+            0.001265343134381907,
+            0.004651302509801628
+          ]
+        },
+        "mask_paths": [
+          "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\interactive_segmentation\\L2-V1\\20261120_142521_481035\\pill_mask.png",
+          "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\interactive_segmentation\\L2-V2\\20261120_142743_889622\\pill_mask.png"
+        ],
+        "mask_sha256s": [
+          "0c82195159b94722450fc6d292ccff2371506f3e79318bddbb3a2fc15117069f",
+          "b2252a41920d81a1d04c0b308ae9d9ffe70a48a2d69de7fa58515dfaeb16d936"
+        ]
+      }
+    },
+    "VE": {
+      "reference_view_used": true,
+      "incoming_view_used": true,
+      "initial_second_to_first_median_m": 0.0034584060081202204,
+      "initial_fraction_within_30mm": 0.9463414634146341,
+      "reason": "overlap supported",
+      "first_points": 1586,
+      "second_points": 820,
+      "fused_points": 2011,
+      "proxy": {
+        "shape": "solid_cylinder_proxy",
+        "center_table_m": [
+          -0.05720530047618471,
+          0.011643444634845164,
+          0.02481645510087948
+        ],
+        "radius_m": 0.030022554245718588,
+        "height_m": 0.04963291020175896,
+        "visual_label": 5,
+        "grasp_points_proxy_crop": false,
+        "measured_surface_points": 2011,
+        "support_assumption": "upright and directly resting on tabletop",
+        "collision_note": "Robust lateral cylinder; unseen surface, lid steps and interior are approximated",
+        "fit": {
+          "lateral_points": 571,
+          "lateral_support_within_5mm": 0.9019264448336253,
+          "lateral_arc_deg": 233.6407743984453,
+          "radial_error_p50_p95_m": [
+            0.001652733102918899,
+            0.013948812971688929
+          ]
+        },
+        "mask_paths": [
+          "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\interactive_segmentation\\L2-V1\\20261120_142521_481035\\VE_mask.png",
+          "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\interactive_segmentation\\L2-V2\\20261120_142743_889622\\VE_mask.png"
+        ],
+        "mask_sha256s": [
+          "c53c182d4803a7829edb0a066ba7b66eed9c1046164caad3cb42af97730297b9",
+          "0e67ff50b38ccc27e8481e895c3c959d57cde543867b9d040738718ddebc38a3"
+        ]
+      }
+    }
+  },
+  "grasp_executed": false,
+  "scope": "Selective measured fusion and approximate upright scene; initial collision check still required"
+}

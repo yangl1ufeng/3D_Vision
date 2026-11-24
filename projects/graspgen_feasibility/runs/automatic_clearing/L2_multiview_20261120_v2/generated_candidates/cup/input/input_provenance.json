@@ -1,0 +1,19 @@
+{
+  "source_ply": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\reconstructed_scenes\\L2_multiview_20261120_v1\\objects_measured.ply",
+  "source_ply_sha256": "ec36b1aaf410158e7cbfd4cf804595e9b35e23658a409c8f9d4cbfdb98cf181e",
+  "geometry_source": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\reconstructed_scenes\\L2_multiview_20261120_v1\\geometry.json",
+  "scene_fingerprint": "eacce9ee5cdb91207f24b1e69993c2f47bc5defc83e1fa9abd13d5ddb6b4e04f",
+  "target": "cup",
+  "scene_snapshot": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L2_multiview_20261120_v2\\generated_candidates\\cup\\input\\scene_snapshot.json",
+  "input_points_sha256": "c49852d3d06001797a3d9131aaf4cdd76a6088002b7a25b24a8bafea67036b8d",
+  "points": 5522,
+  "virtual_table_translation_m": [
+    0.55,
+    0.0,
+    0.0
+  ],
+  "frame": "virtual robot base, metres",
+  "segmentation": "geometric crop using selected reconstructed object; not automatic segmentation",
+  "target_observation": null,
+  "unseen_surfaces_completed": false
+}

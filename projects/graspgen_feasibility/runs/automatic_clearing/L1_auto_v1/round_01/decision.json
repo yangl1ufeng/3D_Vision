@@ -1,0 +1,277 @@
+{
+  "round": 1,
+  "ranked_actions": [
+    {
+      "target": "cup",
+      "reason": "clear_blocker",
+      "unlocks": [
+        {
+          "target": "VE",
+          "candidate_id": 55,
+          "blockers": [
+            "cup",
+            "milk"
+          ]
+        },
+        {
+          "target": "VE",
+          "candidate_id": 9,
+          "blockers": [
+            "cup",
+            "milk",
+            "pill"
+          ]
+        }
+      ]
+    },
+    {
+      "target": "milk",
+      "reason": "clear_blocker",
+      "unlocks": [
+        {
+          "target": "VE",
+          "candidate_id": 55,
+          "blockers": [
+            "cup",
+            "milk"
+          ]
+        },
+        {
+          "target": "VE",
+          "candidate_id": 9,
+          "blockers": [
+            "cup",
+            "milk",
+            "pill"
+          ]
+        }
+      ]
+    },
+    {
+      "target": "pill",
+      "reason": "clear_blocker",
+      "unlocks": [
+        {
+          "target": "VE",
+          "candidate_id": 9,
+          "blockers": [
+            "cup",
+            "milk",
+            "pill"
+          ]
+        }
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "target": "cup",
+      "candidate_id": 33,
+      "drop_xy_robot_m": [
+        0.2,
+        -0.35
+      ],
+      "task_success": true,
+      "failure_stage": null,
+      "error": null,
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L1_auto_v1\\round_01\\preview_001\\preview_result.json"
+    }
+  ],
+  "parking_candidates": {
+    "cup": [
+      {
+        "xy": [
+          0.2,
+          -0.35
+        ],
+        "score": 0.05050967768559518,
+        "minimum_gap_m": 0.35953238716236646
+      },
+      {
+        "xy": [
+          0.65,
+          0.25
+        ],
+        "score": 0.044328764123260256,
+        "minimum_gap_m": 0.17386281636404943
+      },
+      {
+        "xy": [
+          0.2,
+          0.25
+        ],
+        "score": 0.03614971111092747,
+        "minimum_gap_m": 0.2735497641883982
+      },
+      {
+        "xy": [
+          0.35,
+          0.25
+        ],
+        "score": 0.03579672430265428,
+        "minimum_gap_m": 0.17525254671644722
+      },
+      {
+        "xy": [
+          0.35,
+          -0.35
+        ],
+        "score": 0.02758792895747221,
+        "minimum_gap_m": 0.2721132017793781
+      },
+      {
+        "xy": [
+          0.5,
+          -0.35
+        ],
+        "score": 0.00027708016500649357,
+        "minimum_gap_m": 0.2332348081703534
+      },
+      {
+        "xy": [
+          0.8,
+          0.25
+        ],
+        "score": -0.003903410232356151,
+        "minimum_gap_m": 0.22958246865674867
+      },
+      {
+        "xy": [
+          0.2,
+          -0.2
+        ],
+        "score": -0.04189712043261061,
+        "minimum_gap_m": 0.2689624224434021
+      },
+      {
+        "xy": [
+          0.5,
+          -0.2
+        ],
+        "score": -0.0660311872542034,
+        "minimum_gap_m": 0.08796448425689413
+      },
+      {
+        "xy": [
+          0.2,
+          0.1
+        ],
+        "score": -0.0678165622623488,
+        "minimum_gap_m": 0.2083570515719434
+      },
+      {
+        "xy": [
+          0.65,
+          -0.35
+        ],
+        "score": -0.06857064626048207,
+        "minimum_gap_m": 0.2191448034491973
+      },
+      {
+        "xy": [
+          0.35,
+          -0.2
+        ],
+        "score": -0.0799000517105148,
+        "minimum_gap_m": 0.1474294846624332
+      },
+      {
+        "xy": [
+          0.2,
+          -0.05
+        ],
+        "score": -0.08450438413031158,
+        "minimum_gap_m": 0.22000174056187916
+      },
+      {
+        "xy": [
+          0.8,
+          0.1
+        ],
+        "score": -0.0853951448350672,
+        "minimum_gap_m": 0.13153766163828837
+      },
+      {
+        "xy": [
+          0.8,
+          -0.35
+        ],
+        "score": -0.085873756209277,
+        "minimum_gap_m": 0.27603653728258354
+      },
+      {
+        "xy": [
+          0.35,
+          0.1
+        ],
+        "score": -0.10088841201176063,
+        "minimum_gap_m": 0.06546246273575651
+      },
+      {
+        "xy": [
+          0.8,
+          -0.05
+        ],
+        "score": -0.11570783727617047,
+        "minimum_gap_m": 0.12350186158437469
+      },
+      {
+        "xy": [
+          0.35,
+          -0.05
+        ],
+        "score": -0.119024425255529,
+        "minimum_gap_m": 0.08095827912802137
+      },
+      {
+        "xy": [
+          0.8,
+          -0.2
+        ],
+        "score": -0.12399512292266753,
+        "minimum_gap_m": 0.1673357698809929
+      },
+      {
+        "xy": [
+          0.65,
+          -0.2
+        ],
+        "score": -0.13321848297361252,
+        "minimum_gap_m": 0.07305222997241669
+      }
+    ]
+  },
+  "selected": {
+    "setting": {
+      "target": "cup",
+      "drop_xy_robot_m": [
+        0.2,
+        -0.35
+      ]
+    },
+    "candidate_id": 33,
+    "reason": {
+      "target": "cup",
+      "reason": "clear_blocker",
+      "unlocks": [
+        {
+          "target": "VE",
+          "candidate_id": 55,
+          "blockers": [
+            "cup",
+            "milk"
+          ]
+        },
+        {
+          "target": "VE",
+          "candidate_id": 9,
+          "blockers": [
+            "cup",
+            "milk",
+            "pill"
+          ]
+        }
+      ]
+    }
+  }
+}

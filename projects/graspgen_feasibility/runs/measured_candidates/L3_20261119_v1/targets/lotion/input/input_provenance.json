@@ -1,0 +1,99 @@
+{
+  "scene_fingerprint": "feb06ab947db9b88890db0f91e19448c779e6734ab8b49c0955b888c381821c4",
+  "target": "lotion",
+  "execution_eligible": false,
+  "input_points_sha256": "083fd6b60ec6a8f1e18c87ef9137e7546303afec1de713a01d8b988d21034048",
+  "segmentation": "Named SAM2 mask and measured aligned depth; no shape proxy or object pose correction",
+  "frame": "virtual robot base, metres",
+  "source_manifest": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\measured_candidates\\L3_20261119_v1\\manifest.json",
+  "source_binding": {
+    "schema": "measured_candidates_only_v1",
+    "execution_eligible": false,
+    "capture": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\gemini_static\\L3",
+    "source_sha256": {
+      "rgb.png": "023ee599d65eaeb3d10c79faf9e4abf7cab26903d70b999037a7b7b059323980",
+      "depth_m.npy": "4c1251730955803d9d386ea13940e488acb3410841ddb054ad35046387fb21fb",
+      "report.json": "157bb6a1d16acfcd2992e97a716dd348daa33f2a490e8b4e17e5de9797b097f1"
+    },
+    "segmentation": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\interactive_segmentation\\L3\\20261118_153028_400772",
+    "segmentation_sha256": "cbeb27883006bcd8484975e388cde37310e39c9a47d71a868de0e0418d637c19",
+    "camera_intrinsic": {
+      "fx": 690.8866577148438,
+      "fy": 690.5953369140625,
+      "cx": 644.2142944335938,
+      "cy": 358.5982360839844,
+      "width": 1280,
+      "height": 720
+    },
+    "table_rois": [
+      [
+        350,
+        430,
+        420,
+        500
+      ],
+      [
+        790,
+        430,
+        880,
+        500
+      ],
+      [
+        780,
+        590,
+        870,
+        650
+      ]
+    ],
+    "table_fit_p95_error_m": 0.0010543862504871458,
+    "table_fit_inlier_fraction": 1.0,
+    "R_table_to_camera": [
+      [
+        0.9981027491614202,
+        -3.469446951953614e-18,
+        0.061570302227740965
+      ],
+      [
+        0.05459101511695268,
+        -0.46245024209133584,
+        -0.8849630470579919
+      ],
+      [
+        0.028473201170855528,
+        0.8866452354745189,
+        -0.46157285798172654
+      ]
+    ],
+    "table_origin_camera_m": [
+      -0.026806861954554572,
+      0.11556406115858825,
+      0.43430322864495624
+    ],
+    "table_to_robot_translation_m": [
+      0.55,
+      0.0,
+      0.0
+    ],
+    "preprocessing": {
+      "voxel_m": 0.002,
+      "component_radius_m": 0.008,
+      "height_min_m": 0.003,
+      "height_max_m": 0.5,
+      "minimum_points": 100,
+      "keep_largest_component": true
+    },
+    "object_pose_modified": false,
+    "collision_proxies_created": false,
+    "unseen_surfaces_completed": false,
+    "source_code_sha256": "502a19ed4a8b79e7dae1cbd41c6fc518d109063b60d55d4f240e23c9fd38e7ad",
+    "execution_limitations": [
+      "Visual inspection of the original RGB: pill is tilted and appears supported by VE.",
+      "Visual inspection of the original RGB: milk is tilted beside cup; exact supporting contacts are unverified.",
+      "Existing execution only initializes upright/yaw objects and freezes non-active objects; support changes are not modeled."
+    ],
+    "target": "lotion",
+    "mask_sha256": "538a1e49e8727a8f44616ec71e373bb1804035a30e07b797320894c6e92afae0",
+    "measured_points_sha256": "3546f342e8f6cae393f5f674bbb4ecf2bd3b45ca83284de8cd3160049c350b0a"
+  },
+  "retained_raw_indices": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\measured_candidates\\L3_20261119_v1\\objects\\lotion\\retained_raw_indices.npy"
+}

@@ -1,0 +1,56 @@
+{
+  "scene_id": "L1_20261118",
+  "objects_upright_on_table": true,
+  "table_rois": [
+    [
+      355,
+      390,
+      440,
+      470
+    ],
+    [
+      825,
+      410,
+      915,
+      490
+    ],
+    [
+      590,
+      550,
+      650,
+      620
+    ]
+  ],
+  "objects": {
+    "cup": {
+      "shape": "solid_cylinder_proxy"
+    },
+    "milk": {
+      "shape": "solid_cylinder_proxy"
+    },
+    "pill": {
+      "shape": "solid_cylinder_proxy"
+    },
+    "lotion": {
+      "shape": "solid_cylinder_proxy"
+    },
+    "VE": {
+      "shape": "solid_cylinder_proxy"
+    }
+  },
+  "target": "cup",
+  "keep_largest_component": true,
+  "table_to_robot_translation_m": [
+    0.55,
+    0,
+    0
+  ],
+  "drop_xy_robot_m": [
+    0.5,
+    0.31
+  ],
+  "target_physics": {
+    "mass_kg": 0.09,
+    "lateral_friction": 1.2
+  }
+}

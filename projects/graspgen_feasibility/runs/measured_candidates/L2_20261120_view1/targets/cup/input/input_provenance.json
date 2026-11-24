@@ -1,0 +1,95 @@
+{
+  "scene_fingerprint": "359d8d63338312a1256d8c50e8ee81863af669186b7e7398ab8a20e498053db4",
+  "target": "cup",
+  "execution_eligible": false,
+  "input_points_sha256": "e5a38e7c064e2d88e9dce7881783fed5189b7be8519f3c56eebf525662106ce5",
+  "segmentation": "Named SAM2 mask and measured aligned depth; no shape proxy or object pose correction",
+  "frame": "virtual robot base, metres",
+  "source_manifest": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\measured_candidates\\L2_20261120_view1\\manifest.json",
+  "source_binding": {
+    "schema": "measured_candidates_only_v1",
+    "execution_eligible": false,
+    "capture": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\gemini_static\\L2-V1",
+    "source_sha256": {
+      "rgb.png": "12a3580337f941b5e06ea5c37ef3b10e006a82af9c8ae8181fc2fecf209eae2b",
+      "depth_m.npy": "a94f7c2eb63f879f5157c0ded9f2e152a110f690839b7adf420a1cd6e5444591",
+      "report.json": "5fb814955ac918cf12c28308a6cbe6a3ce04c0df3dd1daac2c9045e1bf4a8bf6"
+    },
+    "segmentation": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\interactive_segmentation\\L2-V1\\20261120_142521_481035",
+    "segmentation_sha256": "67ea3e97594e661aa91c1fde43ee5bff5f3e5ff61ff0a3fd921cf385b7e262d8",
+    "camera_intrinsic": {
+      "fx": 690.8866577148438,
+      "fy": 690.5953369140625,
+      "cx": 644.2142944335938,
+      "cy": 358.5982360839844,
+      "width": 1280,
+      "height": 720
+    },
+    "table_rois": [
+      [
+        410,
+        420,
+        480,
+        490
+      ],
+      [
+        800,
+        440,
+        900,
+        510
+      ],
+      [
+        770,
+        560,
+        850,
+        620
+      ]
+    ],
+    "table_fit_p95_error_m": 0.001175947962733198,
+    "table_fit_inlier_fraction": 1.0,
+    "R_table_to_camera": [
+      [
+        0.9998677009830849,
+        0.0,
+        0.016265931599524493
+      ],
+      [
+        0.014564451557102568,
+        -0.4452705264415782,
+        -0.8952776301423379
+      ],
+      [
+        0.007242739926382973,
+        0.8953960901648164,
+        -0.4452116175886687
+      ]
+    ],
+    "table_origin_camera_m": [
+      0.0025184478871699534,
+      0.10226243498539025,
+      0.47756971855289676
+    ],
+    "table_to_robot_translation_m": [
+      0.55,
+      0.0,
+      0.0
+    ],
+    "preprocessing": {
+      "voxel_m": 0.002,
+      "component_radius_m": 0.008,
+      "height_min_m": 0.003,
+      "height_max_m": 0.5,
+      "minimum_points": 100,
+      "keep_largest_component": true
+    },
+    "object_pose_modified": false,
+    "collision_proxies_created": false,
+    "unseen_surfaces_completed": false,
+    "source_code_sha256": "502a19ed4a8b79e7dae1cbd41c6fc518d109063b60d55d4f240e23c9fd38e7ad",
+    "execution_limitations": [],
+    "target": "cup",
+    "mask_sha256": "2f69453d9924fd797513d445fdf157c53497e67a4de22b03159e3fee9798545c",
+    "measured_points_sha256": "aef5d67838aad31e801645fdb1bd096854ca9126e681e8186c32ff42214f7d67"
+  },
+  "retained_raw_indices": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\measured_candidates\\L2_20261120_view1\\objects\\cup\\retained_raw_indices.npy"
+}

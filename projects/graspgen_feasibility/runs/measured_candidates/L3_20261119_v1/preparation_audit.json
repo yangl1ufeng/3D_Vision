@@ -1,0 +1,39 @@
+{
+  "passed": true,
+  "source_capture_and_masks_unchanged": true,
+  "object_tilt_preserved": true,
+  "grasp_executed": false,
+  "physical_feasibility_verified": false,
+  "objects": {
+    "cup": {
+      "measured_point_identity": true,
+      "input_and_candidate_hashes": true,
+      "valid_candidate_poses": 64,
+      "point_count": 4061
+    },
+    "lotion": {
+      "measured_point_identity": true,
+      "input_and_candidate_hashes": true,
+      "valid_candidate_poses": 64,
+      "point_count": 523
+    },
+    "pill": {
+      "measured_point_identity": true,
+      "input_and_candidate_hashes": true,
+      "valid_candidate_poses": 64,
+      "point_count": 1815
+    },
+    "VE": {
+      "measured_point_identity": true,
+      "input_and_candidate_hashes": true,
+      "valid_candidate_poses": 64,
+      "point_count": 1415
+    },
+    "milk": {
+      "measured_point_identity": true,
+      "input_and_candidate_hashes": true,
+      "valid_candidate_poses": 64,
+      "point_count": 1230
+    }
+  }
+}

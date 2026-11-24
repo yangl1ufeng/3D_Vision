@@ -102,7 +102,9 @@ class PointSegmenter:
                           'model': 'SAM2.1 Hiera Tiny', 'weights_sha256': self.weight_hash,
                           'positive_points_xy': [list(p) for p in positive],
                           'negative_points_xy': [list(p) for p in negative],
-                          'source_commit': subprocess.check_output(['git','-C',str(SAM_REPO),'rev-parse','HEAD'],text=True).strip()}
+                          'source_commit': subprocess.check_output(
+                              ['git', '-c', f'safe.directory={SAM_REPO.resolve().as_posix()}',
+                               '-C', str(SAM_REPO), 'rev-parse', 'HEAD'], text=True).strip()}
         raise ValueError('No mask agrees with the clicks; refine the selection')
 
 

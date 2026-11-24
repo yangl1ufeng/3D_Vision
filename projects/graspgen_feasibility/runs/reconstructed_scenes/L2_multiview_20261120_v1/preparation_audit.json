@@ -1,0 +1,134 @@
+{
+  "passed": true,
+  "source_capture_and_masks_unchanged": true,
+  "objects": {
+    "cup": {
+      "point_count": 5522,
+      "view_counts": [
+        3626,
+        1896
+      ],
+      "measured_identity_passed": true
+    },
+    "lotion": {
+      "point_count": 775,
+      "view_counts": [
+        775,
+        0
+      ],
+      "measured_identity_passed": true
+    },
+    "milk": {
+      "point_count": 1290,
+      "view_counts": [
+        801,
+        489
+      ],
+      "measured_identity_passed": true
+    },
+    "pill": {
+      "point_count": 2059,
+      "view_counts": [
+        1394,
+        665
+      ],
+      "measured_identity_passed": true
+    },
+    "VE": {
+      "point_count": 2011,
+      "view_counts": [
+        1586,
+        425
+      ],
+      "measured_identity_passed": true
+    }
+  },
+  "reprojection": {
+    "1": {
+      "cup": {
+        "visible_mask_iou": 0.8321299638989169,
+        "shared_valid_pixels": 14582,
+        "depth_abs_error_p50_p95_m": [
+          0.001040903448818492,
+          0.0366299751686864
+        ]
+      },
+      "lotion": {
+        "visible_mask_iou": 0.7163323782234957,
+        "shared_valid_pixels": 4662,
+        "depth_abs_error_p50_p95_m": [
+          0.002425307785954095,
+          0.060206708387539346
+        ]
+      },
+      "milk": {
+        "visible_mask_iou": 0.8396035143050237,
+        "shared_valid_pixels": 3660,
+        "depth_abs_error_p50_p95_m": [
+          0.0015042736065062623,
+          0.007170152548896788
+        ]
+      },
+      "pill": {
+        "visible_mask_iou": 0.8748729531338227,
+        "shared_valid_pixels": 7208,
+        "depth_abs_error_p50_p95_m": [
+          0.0027203840023544423,
+          0.00802530982339766
+        ]
+      },
+      "VE": {
+        "visible_mask_iou": 0.7943599860740397,
+        "shared_valid_pixels": 6810,
+        "depth_abs_error_p50_p95_m": [
+          0.0063451115226599575,
+          0.016638268125559696
+        ]
+      }
+    },
+    "2": {
+      "VE": {
+        "visible_mask_iou": 0.6358404445326453,
+        "shared_valid_pixels": 3201,
+        "depth_abs_error_p50_p95_m": [
+          0.01204862981867072,
+          0.08692255952698352
+        ]
+      },
+      "lotion": {
+        "visible_mask_iou": 0.4888888888888889,
+        "shared_valid_pixels": 1144,
+        "depth_abs_error_p50_p95_m": [
+          0.007782825329824911,
+          0.15291904456252997
+        ]
+      },
+      "pill": {
+        "visible_mask_iou": 0.7866644903288991,
+        "shared_valid_pixels": 9121,
+        "depth_abs_error_p50_p95_m": [
+          0.0033476330340777016,
+          0.016939939016089867
+        ]
+      },
+      "milk": {
+        "visible_mask_iou": 0.8547318948942534,
+        "shared_valid_pixels": 8002,
+        "depth_abs_error_p50_p95_m": [
+          0.002015210302157039,
+          0.05838578502802238
+        ]
+      },
+      "cup": {
+        "visible_mask_iou": 0.8391666666666666,
+        "shared_valid_pixels": 23273,
+        "depth_abs_error_p50_p95_m": [
+          0.0031516495794258748,
+          0.049936624474704185
+        ]
+      }
+    }
+  },
+  "scope": "Sample provenance verified; reprojection is a diagnostic, not certified complete geometry",
+  "note": "Cylinder radii fit lateral surfaces; lid steps, bottom shape and unseen geometry remain approximate"
+}

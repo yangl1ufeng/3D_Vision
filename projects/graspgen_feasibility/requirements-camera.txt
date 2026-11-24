@@ -1,0 +1,10 @@
+# Tested in isolated .venv-camera on Windows / Python 3.12.6.
+# Keep camera SDK's NumPy 2 dependencies separate from GraspGen's NumPy 1.
+pyorbbecsdk2==2.1.3
+numpy==2.5.4
+opencv-python==5.0.0.93
+Pillow==11.3.0
+av==12.3.0
+pygame==2.6.1
+pynput==1.8.2
+six==1.17.0

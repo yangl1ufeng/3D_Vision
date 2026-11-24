@@ -4,11 +4,15 @@
 
 ## 常用入口
 
+- [自定义物品分割](projects/graspgen_feasibility/launchers/start_object_segmentation.cmd)
+- [新 L2 双视角自动抓取](projects/graspgen_feasibility/launchers/start_automatic_clearing_L2_multiview.cmd)
+- [复现新 L2 已验证的清障与 VE 抓取](projects/graspgen_feasibility/launchers/start_ve_recovery_L2_multiview.cmd)
 - [两视角场景点选](projects/graspgen_feasibility/launchers/start_two_view_selection.cmd)
 - [相机实时预览](projects/graspgen_feasibility/launchers/start_gemini2_viewer.cmd)
 - [固定机位采集20帧](projects/graspgen_feasibility/launchers/start_gemini2_static.cmd)
 - [项目导航](projects/graspgen_feasibility/README.md)
-- [最新结果与限制](projects/graspgen_feasibility/docs/current/TWO_VIEW_DESK.md)
+- [最新 L2 双视角融合、抓取结果与限制](projects/graspgen_feasibility/docs/current/L2_MULTIVIEW_20261120.md)
+- [早期两视角实验](projects/graspgen_feasibility/docs/current/TWO_VIEW_DESK.md)
 
 ## 目录
 

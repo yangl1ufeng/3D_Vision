@@ -1,0 +1,55 @@
+{
+  "passed": true,
+  "all_five_objects_retained": true,
+  "physical_body_ids_unchanged": true,
+  "all_non_targets_in_collision_checks": true,
+  "handoff_poses_identical": true,
+  "non_target_poses_unchanged": true,
+  "original_candidate_positions_verified": true,
+  "collision_violations": 0,
+  "steps": [
+    {
+      "target": "cup",
+      "candidate_id": 33,
+      "hold_min_lift_m": 0.1394684471944776,
+      "hold_contact_fraction": 1.0,
+      "placement_xy_error_m": 0.015971451837303904,
+      "return_home_joint_error_rad": 5.693722879840379e-07,
+      "result_sha256": "4be66d805fa9397104f8fc58afd4feea9479bd779f9e4d76c2751ef09d683029"
+    },
+    {
+      "target": "milk",
+      "candidate_id": 33,
+      "hold_min_lift_m": 0.1407064309528451,
+      "hold_contact_fraction": 1.0,
+      "placement_xy_error_m": 0.0032946572887840465,
+      "return_home_joint_error_rad": 5.679297503391467e-07,
+      "result_sha256": "4160627f76aa58723f22e9ce68d198e729e0fbde695daac238bb475b67f4e847"
+    },
+    {
+      "target": "pill",
+      "candidate_id": 33,
+      "hold_min_lift_m": 0.13991522347653712,
+      "hold_contact_fraction": 1.0,
+      "placement_xy_error_m": 0.0020281719188561076,
+      "return_home_joint_error_rad": 5.682324331068855e-07,
+      "result_sha256": "6ff2a14317cdaf237a6dffed40ccbbea20a0458ac4bc906f9114e6c625561552"
+    },
+    {
+      "target": "VE",
+      "candidate_id": 55,
+      "hold_min_lift_m": 0.1398525310710491,
+      "hold_contact_fraction": 1.0,
+      "placement_xy_error_m": 0.0011397489072975345,
+      "return_home_joint_error_rad": 5.676309253743739e-07,
+      "result_sha256": "a66db678206392714b610ed4d56f0adae1f2feb2f99b56d8ca50da3c82988c9d"
+    }
+  ],
+  "source_sha256": {
+    "simulation/sequential_recovery.py": "bca2f84a154ce7c857b4f91fa541eaae51cbb1653619b81dd1cff0c251078f60",
+    "simulation/planning.py": "59e471b844344c8fdb4f03a63f44c8a4f0b8b02bce4134f8a93d557ee42e6ca0",
+    "simulation/planned_demo.py": "840fdea7b6225b7099f72c4ebfc46b7691e825dab98b1f7cffa906864d56343b",
+    "simulation/reconstructed_animation.py": "ae75a91364c04a966cb3da7210bde6f27b1fa397c3e0d32acc20d869267192d2",
+    "simulation/ur5_robotiq.py": "cef78da0ed8b4d6f154183c636b83945cb9ea1ca86f3c2ef9d929a8f6ab957b6"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "scene_id": "L1_20261118",
+  "geometry_path": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\reconstructed_scenes\\L1\\20261118_preparation_v1\\geometry.json",
+  "pointcloud_path": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\reconstructed_scenes\\L1\\20261118_preparation_v1\\objects_measured.ply",
+  "target": "VE",
+  "table_to_robot_translation_m": [
+    0.55,
+    0,
+    0
+  ],
+  "drop_xy_robot_m": [
+    0.5,
+    0.31
+  ],
+  "table": {
+    "center_robot_m": [
+      0.55,
+      0,
+      -0.04
+    ],
+    "half_extents_m": [
+      0.45,
+      0.45,
+      0.04
+    ]
+  },
+  "pedestal": {
+    "center_robot_m": [
+      0,
+      0,
+      -0.04
+    ],
+    "half_extents_m": [
+      0.14,
+      0.16,
+      0.04
+    ]
+  },
+  "target_physics": {
+    "mass_kg": 0.09,
+    "lateral_friction": 1.2
+  },
+  "reconstruction_assumptions": [
+    "All selected objects upright and touching tabletop.",
+    "Mass and friction are assumed, not measured.",
+    "Unselected background objects are not included in collisions."
+  ],
+  "preprocessing": {
+    "voxel_m": 0.002,
+    "component_radius_m": 0.008,
+    "height_min_m": 0.003,
+    "height_max_m": 0.5,
+    "minimum_points": 100,
+    "keep_largest_component": true
+  },
+  "geometry": {
+    "registration": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\reconstructed_scenes\\L1\\20261118_preparation_v1\\registration.json",
+    "segmentation_path": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\reconstructed_scenes\\L1\\20261118_preparation_v1\\segmentation.json",
+    "segmentation_sha256": "4550898bcbfdb73907f36dd93fe200d01f6b288f731af8ced64376b94da12319",
+    "frame": "single-view fitted tabletop, metres, z up",
+    "table": {
+      "shape": "plane",
+      "z_m": 0.0
+    },
+    "objects": {
+      "lotion": {
+        "shape": "solid_cylinder_proxy",
+        "center_table_m": [
+          -0.09129463303771196,
+          0.04596895839782021,
+          0.04525998351810278
+        ],
+        "radius_m": 0.014280037928496001,
+        "height_m": 0.09051996703620556,
+        "visual_label": 4,
+        "collision_note": "Upright solid-cylinder approximation; hidden back, cap steps and interior not measured.",
+        "grasp_points_proxy_crop": false,
+        "support_assumption": "upright and directly resting on tabletop; bottom z=0 is assumed",
+        "mask_path": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\reconstructed_scenes\\L1\\20261118_preparation_v1\\lotion_mask.png",
+        "mask_sha256": "fd2071c3977a928d3bf8ba4ba37fa4869e7a95b472876b56f6c683ea1a0b58d2",
+        "measured_surface_points": 438
+      },
+      "VE": {
+        "shape": "solid_cylinder_proxy",
+        "center_table_m": [
+          0.05316405802547729,
+          -0.06098519596918724,
+          0.021225112537618947
+        ],
+        "radius_m": 0.03199008525934037,
+        "height_m": 0.04245022507523789,
+        "visual_label": 5,
+        "collision_note": "Upright solid-cylinder approximation; hidden back, cap steps and interior not measured.",
+        "grasp_points_proxy_crop": false,
+        "support_assumption": "upright and directly resting on tabletop; bottom z=0 is assumed",
+        "mask_path": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\reconstructed_scenes\\L1\\20261118_preparation_v1\\VE_mask.png",
+        "mask_sha256": "c93c3972a71f1c0939243d13dbbec00a393b7ab9ffaa5a7b750b4633a92f081c",
+        "measured_surface_points": 1544
+      }
+    },
+    "limitations": "Only measured visible points; upright collision proxies approximate unseen surfaces; unselected background is not collision modeled."
+  },
+  "pointcloud_sha256": "92a99d448253d8240e363b0d14b867321e98cee481a4cf418d85faa1c748a953",
+  "diagnostic_removed_objects": [
+    "cup",
+    "milk",
+    "pill"
+  ]
+}

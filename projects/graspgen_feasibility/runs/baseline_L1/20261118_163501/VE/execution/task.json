@@ -1,0 +1,12 @@
+{
+  "screening_source": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\baseline_L1\\20261118_163501\\VE\\planning\\screening.json",
+  "screening_sha256": "ba228657612c6513c6a6898a5000c7872922651122a01470a72ad7e878699f1b",
+  "selection": "descending model score among validated candidates; stop on full task success",
+  "candidate_count": 64,
+  "validated_count": 0,
+  "scene_fingerprint": "21aec4fefc2d0b1a4dea104e5a9516f5a0be2575c37338665faf072460be7924",
+  "target": "VE",
+  "task_success": false,
+  "attempts": [],
+  "status": "no_valid_candidate"
+}

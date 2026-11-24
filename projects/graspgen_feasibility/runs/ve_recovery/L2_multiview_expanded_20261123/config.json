@@ -1,0 +1,36 @@
+{
+  "scene": "runs/reconstructed_scenes/L2_multiview_20261120_v1/scene.json",
+  "baseline": "runs/automatic_clearing/L2_multiview_20261120_v2/generated_candidates",
+  "selection_evidence": {
+    "clearing": "runs/automatic_clearing/L2_multiview_20261120_v2/summary.json",
+    "expanded_goal_previews": "runs/automatic_clearing/L2_checkpoint_candidates_20261123/summary.json",
+    "scope": "Continuous replay from original layout of automatically found clearing steps and the first passing expanded goal preview. Not a completed 200-candidate automatic search."
+  },
+  "steps": [
+    {
+      "target": "cup",
+      "candidate_id": 38,
+      "drop_xy_robot_m": [
+        0.2,
+        -0.35
+      ]
+    },
+    {
+      "target": "milk",
+      "candidate_id": 33,
+      "drop_xy_robot_m": [
+        0.65,
+        0.25
+      ]
+    },
+    {
+      "target": "VE",
+      "candidate_id": 190,
+      "drop_xy_robot_m": [
+        0.5,
+        0.31
+      ],
+      "candidate_root": "runs/automatic_clearing/L2_multiview_20261121_200/generated_candidates"
+    }
+  ]
+}

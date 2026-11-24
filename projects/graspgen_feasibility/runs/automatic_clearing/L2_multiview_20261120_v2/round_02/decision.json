@@ -1,0 +1,393 @@
+{
+  "round": 2,
+  "ranked_actions": [
+    {
+      "target": "VE",
+      "reason": "direct_goal",
+      "unlocks": []
+    },
+    {
+      "target": "milk",
+      "reason": "clear_blocker",
+      "unlocks": [
+        {
+          "target": "VE",
+          "candidate_id": 11,
+          "blockers": [
+            "milk"
+          ]
+        },
+        {
+          "target": "VE",
+          "candidate_id": 38,
+          "blockers": [
+            "milk"
+          ]
+        }
+      ]
+    },
+    {
+      "target": "pill",
+      "reason": "clear_blocker",
+      "unlocks": [
+        {
+          "target": "VE",
+          "candidate_id": 33,
+          "blockers": [
+            "pill"
+          ]
+        }
+      ]
+    },
+    {
+      "target": "lotion",
+      "reason": "clear_blocker",
+      "unlocks": [
+        {
+          "target": "VE",
+          "candidate_id": 9,
+          "blockers": [
+            "lotion"
+          ]
+        }
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "target": "VE",
+      "candidate_id": 9,
+      "drop_xy_robot_m": [
+        0.5,
+        0.31
+      ],
+      "task_success": false,
+      "failure_stage": "lift",
+      "error": "PlanningError: fine_validation_rejected: {'kind': 'payload_collision', 'object': 'lotion', 'distance_m': -0.00028494082801057614}",
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L2_multiview_20261120_v2\\round_02\\preview_001\\preview_result.json"
+    },
+    {
+      "target": "milk",
+      "candidate_id": 33,
+      "drop_xy_robot_m": [
+        0.65,
+        0.25
+      ],
+      "task_success": true,
+      "failure_stage": null,
+      "error": null,
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L2_multiview_20261120_v2\\round_02\\preview_002\\preview_result.json"
+    }
+  ],
+  "parking_candidates": {
+    "VE": [
+      {
+        "xy": [
+          0.5,
+          0.31
+        ],
+        "score": 0,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {}
+      }
+    ],
+    "milk": [
+      {
+        "xy": [
+          0.65,
+          0.25
+        ],
+        "score": 0.10233373214674621,
+        "minimum_gap_m": 0.24058734991930086,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      },
+      {
+        "xy": [
+          0.8,
+          0.25
+        ],
+        "score": 0.0880333993477089,
+        "minimum_gap_m": 0.3226191696544174,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      },
+      {
+        "xy": [
+          0.2,
+          0.25
+        ],
+        "score": 0.08077011554016697,
+        "minimum_gap_m": 0.33260551790042414,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      },
+      {
+        "xy": [
+          0.35,
+          0.25
+        ],
+        "score": 0.07779625161733165,
+        "minimum_gap_m": 0.23291378747457764,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      },
+      {
+        "xy": [
+          0.65,
+          -0.35
+        ],
+        "score": 0.027209575154476154,
+        "minimum_gap_m": 0.30069207964379263,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      },
+      {
+        "xy": [
+          0.8,
+          -0.35
+        ],
+        "score": 0.016330895109186574,
+        "minimum_gap_m": 0.3623490165988008,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      },
+      {
+        "xy": [
+          0.8,
+          0.1
+        ],
+        "score": 0.014796147628324721,
+        "minimum_gap_m": 0.22456897676910617,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      },
+      {
+        "xy": [
+          0.5,
+          -0.2
+        ],
+        "score": 0.012425475829619406,
+        "minimum_gap_m": 0.15717878239039548,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      },
+      {
+        "xy": [
+          0.5,
+          -0.35
+        ],
+        "score": 0.010490281014382749,
+        "minimum_gap_m": 0.23281031427470397,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      },
+      {
+        "xy": [
+          0.8,
+          -0.2
+        ],
+        "score": -0.023180174103507825,
+        "minimum_gap_m": 0.25207107098786063,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      },
+      {
+        "xy": [
+          0.2,
+          0.1
+        ],
+        "score": -0.026308198835412307,
+        "minimum_gap_m": 0.2608933284700812,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      },
+      {
+        "xy": [
+          0.8,
+          -0.05
+        ],
+        "score": -0.03135639570591828,
+        "minimum_gap_m": 0.19342765267040896,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      },
+      {
+        "xy": [
+          0.65,
+          -0.2
+        ],
+        "score": -0.03391557157195608,
+        "minimum_gap_m": 0.1574994101812238,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      },
+      {
+        "xy": [
+          0.35,
+          0.1
+        ],
+        "score": -0.055137373131216944,
+        "minimum_gap_m": 0.12297763731121317,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      },
+      {
+        "xy": [
+          0.2,
+          -0.05
+        ],
+        "score": -0.07097994160895195,
+        "minimum_gap_m": 0.23935262658419418,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      },
+      {
+        "xy": [
+          0.35,
+          -0.2
+        ],
+        "score": -0.07965551915529895,
+        "minimum_gap_m": 0.1446305277998708,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      },
+      {
+        "xy": [
+          0.35,
+          -0.05
+        ],
+        "score": -0.09272156662429815,
+        "minimum_gap_m": 0.11058951746164308,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      },
+      {
+        "xy": [
+          0.35,
+          -0.35
+        ],
+        "score": -0.1553283131789584,
+        "minimum_gap_m": 0.08286222572548729,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      },
+      {
+        "xy": [
+          0.2,
+          -0.2
+        ],
+        "score": -0.22213137447083853,
+        "minimum_gap_m": 0.08958928191472684,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      }
+    ]
+  },
+  "selected": {
+    "setting": {
+      "target": "milk",
+      "drop_xy_robot_m": [
+        0.65,
+        0.25
+      ]
+    },
+    "candidate_id": 33,
+    "reason": {
+      "target": "milk",
+      "reason": "clear_blocker",
+      "unlocks": [
+        {
+          "target": "VE",
+          "candidate_id": 11,
+          "blockers": [
+            "milk"
+          ]
+        },
+        {
+          "target": "VE",
+          "candidate_id": 38,
+          "blockers": [
+            "milk"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "status": "feasible_preview_found",
+  "source_checkpoint": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L2_multiview_20261120_v2",
+  "checkpoint_sha256": "826562b30b950f5f1ebf4022953f757378e0932a154ba046f6afe122362d4758",
+  "candidate_source": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L2_multiview_20261121_200\\generated_candidates\\VE\\candidates\\candidates.npz",
+  "candidate_sha256": "ee5406106a80298df1c00c3608f673e7047ad3638349f8600e9d2d234005f8bf",
+  "scope": "Independent disposable previews restored from the completed 64-candidate run. No new execution and no claim of continuous execution with the old process.",
+  "grasp_executed": false,
+  "attempts": [
+    {
+      "candidate_id": 67,
+      "task_success": false,
+      "failure_stage": "lift",
+      "error": "PlanningError: fine_validation_rejected: {'kind': 'environment_collision', 'object': 'table', 'link': 'left_inner_finger_pad', 'distance_m': 0.00193041206480986}",
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L2_checkpoint_candidates_20261123\\preview_067\\preview_result.json"
+    },
+    {
+      "candidate_id": 184,
+      "task_success": false,
+      "failure_stage": "lift",
+      "error": "PlanningError: fine_validation_rejected: {'kind': 'payload_collision', 'object': 'lotion', 'distance_m': -2.413882662096996e-05}",
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L2_checkpoint_candidates_20261123\\preview_184\\preview_result.json"
+    },
+    {
+      "candidate_id": 80,
+      "task_success": false,
+      "failure_stage": "lift",
+      "error": "PlanningError: fine_validation_rejected: {'kind': 'environment_collision', 'object': 'lotion', 'link': 'right_inner_finger_pad', 'distance_m': 0.0006888486050837545}",
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L2_checkpoint_candidates_20261123\\preview_080\\preview_result.json"
+    },
+    {
+      "candidate_id": 190,
+      "task_success": true,
+      "failure_stage": null,
+      "error": null,
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L2_checkpoint_candidates_20261123\\preview_190\\preview_result.json"
+    }
+  ],
+  "selected_candidate": 190
+}

@@ -1,0 +1,11 @@
+{
+  "scene": "runs/reconstructed_scenes/L1/20261118_preparation_v1/scene.json",
+  "candidate_root": "runs/baseline_L1/20261118_163501",
+  "goal_targets": ["VE"],
+  "parking_grid_m": 0.15,
+  "parking_clearance_m": 0.05,
+  "max_parking_positions": 20,
+  "max_previews_per_round": 60,
+  "preview_timeout_seconds": 180,
+  "max_moves": 5
+}

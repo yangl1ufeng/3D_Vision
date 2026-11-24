@@ -1,0 +1,440 @@
+{
+  "version": 1,
+  "capture": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\gemini_static\\L2-V2",
+  "source_sha256": {
+    "rgb.png": "9e8b1399874d9b58210e08d3e3276cf026cb270b4948d6141483b8320bdc4cbe",
+    "depth_m.npy": "27c8d41d5f2d2d3520294b722078c3b7b97ac5c7957826783882cb58386f51ae",
+    "report.json": "898bbdd6fafd98684d0096346bee97537ac5b8f7c33cc3578206e6ddbee929e8"
+  },
+  "objects": [
+    {
+      "name": "VE",
+      "clicks": [
+        [
+          "positive",
+          515.4994742376446,
+          359.32710280373834
+        ],
+        [
+          "positive",
+          547.8023133543638,
+          403.7383177570093
+        ],
+        [
+          "negative",
+          554.5320715036803,
+          438.7289719626168
+        ]
+      ],
+      "mask": "VE_mask.png",
+      "report": {
+        "sam2_quality": 0.875,
+        "mask_index": 2,
+        "model": "SAM2.1 Hiera Tiny",
+        "weights_sha256": "7402e0d864fa82708a20fbd15bc84245c2f26dff0eb43a4b5b93452deb34be69",
+        "positive_points_xy": [
+          [
+            515.4994742376446,
+            359.32710280373834
+          ],
+          [
+            547.8023133543638,
+            403.7383177570093
+          ]
+        ],
+        "negative_points_xy": [
+          [
+            554.5320715036803,
+            438.7289719626168
+          ]
+        ],
+        "source_commit": "2b90b9f5ceec907a1c18123530e92e794ad901a4",
+        "automatic_overlap_history": [
+          {
+            "method": "nearest_positive_prompt_v1",
+            "scope": "2D visible-mask overlap only; no hidden-surface completion",
+            "tie_break": "casefolded object name",
+            "competing_objects": [
+              "lotion",
+              "VE"
+            ],
+            "overlap_pixels_in_scene": 15,
+            "removed_pixels": 1,
+            "mask_pixels_before": 4180,
+            "mask_pixels_after": 4179
+          },
+          {
+            "method": "nearest_positive_prompt_v1",
+            "scope": "2D visible-mask overlap only; no hidden-surface completion",
+            "tie_break": "casefolded object name",
+            "competing_objects": [
+              "lotion",
+              "pill",
+              "VE"
+            ],
+            "overlap_pixels_in_scene": 51,
+            "removed_pixels": 0,
+            "mask_pixels_before": 4179,
+            "mask_pixels_after": 4179
+          },
+          {
+            "method": "nearest_positive_prompt_v1",
+            "scope": "2D visible-mask overlap only; no hidden-surface completion",
+            "tie_break": "casefolded object name",
+            "competing_objects": [
+              "lotion",
+              "pill",
+              "VE"
+            ],
+            "overlap_pixels_in_scene": 51,
+            "removed_pixels": 0,
+            "mask_pixels_before": 4179,
+            "mask_pixels_after": 4179
+          },
+          {
+            "method": "nearest_positive_prompt_v1",
+            "scope": "2D visible-mask overlap only; no hidden-surface completion",
+            "tie_break": "casefolded object name",
+            "competing_objects": [
+              "cup",
+              "lotion",
+              "milk",
+              "pill",
+              "VE"
+            ],
+            "overlap_pixels_in_scene": 38,
+            "removed_pixels": 0,
+            "mask_pixels_before": 4179,
+            "mask_pixels_after": 4179
+          }
+        ],
+        "mask_pixels": 4179,
+        "valid_depth_pixels": 4153,
+        "valid_depth_fraction": 0.9937784158889686,
+        "mask_sha256": "0e67ff50b38ccc27e8481e895c3c959d57cde543867b9d040738718ddebc38a3",
+        "overlay_color_rgb": [
+          35,
+          210,
+          110
+        ]
+      }
+    },
+    {
+      "name": "lotion",
+      "clicks": [
+        [
+          "positive",
+          469.7371188222923,
+          366.05607476635515
+        ]
+      ],
+      "mask": "lotion_mask.png",
+      "report": {
+        "sam2_quality": 0.859375,
+        "mask_index": 2,
+        "model": "SAM2.1 Hiera Tiny",
+        "weights_sha256": "7402e0d864fa82708a20fbd15bc84245c2f26dff0eb43a4b5b93452deb34be69",
+        "positive_points_xy": [
+          [
+            469.7371188222923,
+            366.05607476635515
+          ]
+        ],
+        "negative_points_xy": [],
+        "source_commit": "2b90b9f5ceec907a1c18123530e92e794ad901a4",
+        "automatic_overlap_history": [
+          {
+            "method": "nearest_positive_prompt_v1",
+            "scope": "2D visible-mask overlap only; no hidden-surface completion",
+            "tie_break": "casefolded object name",
+            "competing_objects": [
+              "lotion",
+              "VE"
+            ],
+            "overlap_pixels_in_scene": 15,
+            "removed_pixels": 14,
+            "mask_pixels_before": 1379,
+            "mask_pixels_after": 1365
+          },
+          {
+            "method": "nearest_positive_prompt_v1",
+            "scope": "2D visible-mask overlap only; no hidden-surface completion",
+            "tie_break": "casefolded object name",
+            "competing_objects": [
+              "lotion",
+              "pill",
+              "VE"
+            ],
+            "overlap_pixels_in_scene": 51,
+            "removed_pixels": 0,
+            "mask_pixels_before": 1365,
+            "mask_pixels_after": 1365
+          },
+          {
+            "method": "nearest_positive_prompt_v1",
+            "scope": "2D visible-mask overlap only; no hidden-surface completion",
+            "tie_break": "casefolded object name",
+            "competing_objects": [
+              "lotion",
+              "pill",
+              "VE"
+            ],
+            "overlap_pixels_in_scene": 51,
+            "removed_pixels": 0,
+            "mask_pixels_before": 1365,
+            "mask_pixels_after": 1365
+          },
+          {
+            "method": "nearest_positive_prompt_v1",
+            "scope": "2D visible-mask overlap only; no hidden-surface completion",
+            "tie_break": "casefolded object name",
+            "competing_objects": [
+              "cup",
+              "lotion",
+              "milk",
+              "pill",
+              "VE"
+            ],
+            "overlap_pixels_in_scene": 38,
+            "removed_pixels": 0,
+            "mask_pixels_before": 1365,
+            "mask_pixels_after": 1365
+          }
+        ],
+        "mask_pixels": 1365,
+        "valid_depth_pixels": 1365,
+        "valid_depth_fraction": 1.0,
+        "mask_sha256": "a0b2a8d8799dd89b7af62fed5c0de36ad1765987a55a22904bbb31e8f79250ad",
+        "overlay_color_rgb": [
+          60,
+          160,
+          255
+        ]
+      }
+    },
+    {
+      "name": "pill",
+      "clicks": [
+        [
+          "positive",
+          499.348054679285,
+          425.2710280373832
+        ],
+        [
+          "positive",
+          483.19663512092535,
+          481.7943925233645
+        ],
+        [
+          "positive",
+          537.0347003154574,
+          531.588785046729
+        ]
+      ],
+      "mask": "pill_mask.png",
+      "report": {
+        "sam2_quality": 0.9296875,
+        "mask_index": 0,
+        "model": "SAM2.1 Hiera Tiny",
+        "weights_sha256": "7402e0d864fa82708a20fbd15bc84245c2f26dff0eb43a4b5b93452deb34be69",
+        "positive_points_xy": [
+          [
+            499.348054679285,
+            425.2710280373832
+          ],
+          [
+            483.19663512092535,
+            481.7943925233645
+          ],
+          [
+            537.0347003154574,
+            531.588785046729
+          ]
+        ],
+        "negative_points_xy": [],
+        "source_commit": "2b90b9f5ceec907a1c18123530e92e794ad901a4",
+        "automatic_overlap_history": [
+          {
+            "method": "nearest_positive_prompt_v1",
+            "scope": "2D visible-mask overlap only; no hidden-surface completion",
+            "tie_break": "casefolded object name",
+            "competing_objects": [
+              "lotion",
+              "pill",
+              "VE"
+            ],
+            "overlap_pixels_in_scene": 51,
+            "removed_pixels": 51,
+            "mask_pixels_before": 10689,
+            "mask_pixels_after": 10638
+          },
+          {
+            "method": "nearest_positive_prompt_v1",
+            "scope": "2D visible-mask overlap only; no hidden-surface completion",
+            "tie_break": "casefolded object name",
+            "competing_objects": [
+              "cup",
+              "lotion",
+              "milk",
+              "pill",
+              "VE"
+            ],
+            "overlap_pixels_in_scene": 38,
+            "removed_pixels": 0,
+            "mask_pixels_before": 10638,
+            "mask_pixels_after": 10638
+          }
+        ],
+        "mask_pixels": 10638,
+        "valid_depth_pixels": 10085,
+        "valid_depth_fraction": 0.948016544463245,
+        "mask_sha256": "b2252a41920d81a1d04c0b308ae9d9ffe70a48a2d69de7fa58515dfaeb16d936",
+        "overlay_color_rgb": [
+          255,
+          180,
+          40
+        ]
+      }
+    },
+    {
+      "name": "milk",
+      "clicks": [
+        [
+          "positive",
+          608.3701366982124,
+          386.2429906542056
+        ],
+        [
+          "positive",
+          623.1756046267087,
+          464.29906542056074
+        ],
+        [
+          "positive",
+          631.2513144058886,
+          506.01869158878503
+        ]
+      ],
+      "mask": "milk_mask.png",
+      "report": {
+        "sam2_quality": 0.96875,
+        "mask_index": 2,
+        "model": "SAM2.1 Hiera Tiny",
+        "weights_sha256": "7402e0d864fa82708a20fbd15bc84245c2f26dff0eb43a4b5b93452deb34be69",
+        "positive_points_xy": [
+          [
+            608.3701366982124,
+            386.2429906542056
+          ],
+          [
+            623.1756046267087,
+            464.29906542056074
+          ],
+          [
+            631.2513144058886,
+            506.01869158878503
+          ]
+        ],
+        "negative_points_xy": [],
+        "source_commit": "2b90b9f5ceec907a1c18123530e92e794ad901a4",
+        "automatic_overlap_history": [
+          {
+            "method": "nearest_positive_prompt_v1",
+            "scope": "2D visible-mask overlap only; no hidden-surface completion",
+            "tie_break": "casefolded object name",
+            "competing_objects": [
+              "cup",
+              "lotion",
+              "milk",
+              "pill",
+              "VE"
+            ],
+            "overlap_pixels_in_scene": 38,
+            "removed_pixels": 19,
+            "mask_pixels_before": 8117,
+            "mask_pixels_after": 8098
+          }
+        ],
+        "mask_pixels": 8098,
+        "valid_depth_pixels": 8098,
+        "valid_depth_fraction": 1.0,
+        "mask_sha256": "ef73b18fa932f8f5deb3f315c9254df717987ea48bc2f58afa4a67e07776b973",
+        "overlay_color_rgb": [
+          210,
+          90,
+          230
+        ]
+      }
+    },
+    {
+      "name": "cup",
+      "clicks": [
+        [
+          "positive",
+          593.564668769716,
+          317.60747663551405
+        ],
+        [
+          "positive",
+          663.5541535226077,
+          405.0841121495327
+        ],
+        [
+          "positive",
+          664.900105152471,
+          248.97196261682242
+        ]
+      ],
+      "mask": "cup_mask.png",
+      "report": {
+        "sam2_quality": 0.94140625,
+        "mask_index": 2,
+        "model": "SAM2.1 Hiera Tiny",
+        "weights_sha256": "7402e0d864fa82708a20fbd15bc84245c2f26dff0eb43a4b5b93452deb34be69",
+        "positive_points_xy": [
+          [
+            593.564668769716,
+            317.60747663551405
+          ],
+          [
+            663.5541535226077,
+            405.0841121495327
+          ],
+          [
+            664.900105152471,
+            248.97196261682242
+          ]
+        ],
+        "negative_points_xy": [],
+        "source_commit": "2b90b9f5ceec907a1c18123530e92e794ad901a4",
+        "automatic_overlap_history": [
+          {
+            "method": "nearest_positive_prompt_v1",
+            "scope": "2D visible-mask overlap only; no hidden-surface completion",
+            "tie_break": "casefolded object name",
+            "competing_objects": [
+              "cup",
+              "lotion",
+              "milk",
+              "pill",
+              "VE"
+            ],
+            "overlap_pixels_in_scene": 38,
+            "removed_pixels": 19,
+            "mask_pixels_before": 24948,
+            "mask_pixels_after": 24929
+          }
+        ],
+        "mask_pixels": 24929,
+        "valid_depth_pixels": 24027,
+        "valid_depth_fraction": 0.9638172409643387,
+        "mask_sha256": "08509e9eb65489c0cc75e24b268269c2ea451c4d566c942541434e2250686f0f",
+        "overlay_color_rgb": [
+          30,
+          220,
+          220
+        ]
+      }
+    }
+  ]
+}

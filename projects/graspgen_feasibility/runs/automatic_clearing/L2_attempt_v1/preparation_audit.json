@@ -1,0 +1,45 @@
+{
+  "passed": true,
+  "records": {
+    "pill": {
+      "input_points": 2074,
+      "candidates": 64,
+      "raw_source_and_mask_unchanged": true,
+      "model_input_contains_only_retained_measured_samples": true,
+      "source_binding_passed": true
+    },
+    "VE": {
+      "input_points": 1641,
+      "candidates": 64,
+      "raw_source_and_mask_unchanged": true,
+      "model_input_contains_only_retained_measured_samples": true,
+      "source_binding_passed": true
+    },
+    "milk": {
+      "input_points": 872,
+      "candidates": 64,
+      "raw_source_and_mask_unchanged": true,
+      "model_input_contains_only_retained_measured_samples": true,
+      "source_binding_passed": true
+    },
+    "lotion": {
+      "input_points": 124,
+      "candidates": 64,
+      "raw_source_and_mask_unchanged": true,
+      "model_input_contains_only_retained_measured_samples": true,
+      "source_binding_passed": true
+    },
+    "cup": {
+      "input_points": 3585,
+      "candidates": 64,
+      "raw_source_and_mask_unchanged": true,
+      "model_input_contains_only_retained_measured_samples": true,
+      "source_binding_passed": true
+    }
+  },
+  "total_candidates": 320,
+  "physical_grasp_executed": false,
+  "L1_initial_scene_still_passes": true,
+  "L1_historical_record_audit_still_passes": true,
+  "L1_historical_audit_file_unchanged": true
+}

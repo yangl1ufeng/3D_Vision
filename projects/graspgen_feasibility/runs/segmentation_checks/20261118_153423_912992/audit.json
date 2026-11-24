@@ -1,0 +1,664 @@
+{
+  "scope": "Saved segmentation integrity and measured depth audit; not ground-truth segmentation accuracy or grasp validation",
+  "scenes": [
+    {
+      "scene": "L1",
+      "folder": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\interactive_segmentation\\L1\\20261118_152638_430709",
+      "capture": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\gemini_static\\L1",
+      "restore_checks_passed": true,
+      "source_hashes_match": true,
+      "config_capture_matches": true,
+      "config_names_match": true,
+      "quality": {
+        "frames_used": 20,
+        "valid_fraction": 0.9643326822916667,
+        "stable_pixel_fraction": 0.9041786024305556,
+        "per_frame_fraction_over_5cm": [
+          0.00953467169855182,
+          0.007528677350206768,
+          0.011832381072558268,
+          0.012900761044237591,
+          0.011156326558278704,
+          0.012328971265112863,
+          0.010112680350259985,
+          0.005821573496456908,
+          0.003432454204756401,
+          0.0025291932833571545,
+          0.0030307927579369866,
+          0.0030764774393666006,
+          0.0033411712446828543,
+          0.004092323000086942,
+          0.00302116990702422,
+          0.0028402029888491267,
+          0.0032286235048139466,
+          0.0032887236350168238,
+          0.005837053855081795,
+          0.007204823709957737
+        ],
+        "stationarity_warning": false,
+        "note": "Depth-change metric is a warning, not a camera-pose measurement."
+      },
+      "objects": [
+        {
+          "name": "cup",
+          "mask_pixels": 26252,
+          "valid_depth_pixels": 25880,
+          "valid_depth_percent": 98.58,
+          "invalid_or_zero_percent": 1.42,
+          "out_of_range_positive_percent": 0.0,
+          "depth_quantiles_m": [
+            0.387,
+            0.417,
+            0.449
+          ],
+          "bbox_xyxy": [
+            599,
+            261,
+            728,
+            501
+          ],
+          "mask_touches_image_edge": false,
+          "connected_components": 1,
+          "largest_component_fraction": 1.0,
+          "mask_hash_matches": true,
+          "saved_stats_match": true,
+          "prompts_match_config": true,
+          "preview_exists": true,
+          "automatic_overlap_history": []
+        },
+        {
+          "name": "milk",
+          "mask_pixels": 7612,
+          "valid_depth_pixels": 7450,
+          "valid_depth_percent": 97.87,
+          "invalid_or_zero_percent": 2.13,
+          "out_of_range_positive_percent": 0.0,
+          "depth_quantiles_m": [
+            0.372,
+            0.3885,
+            0.42
+          ],
+          "bbox_xyxy": [
+            739,
+            394,
+            809,
+            554
+          ],
+          "mask_touches_image_edge": false,
+          "connected_components": 1,
+          "largest_component_fraction": 1.0,
+          "mask_hash_matches": true,
+          "saved_stats_match": true,
+          "prompts_match_config": true,
+          "preview_exists": true,
+          "automatic_overlap_history": []
+        },
+        {
+          "name": "pill",
+          "mask_pixels": 17674,
+          "valid_depth_pixels": 17361,
+          "valid_depth_percent": 98.23,
+          "invalid_or_zero_percent": 1.77,
+          "out_of_range_positive_percent": 0.0,
+          "depth_quantiles_m": [
+            0.3115,
+            0.325,
+            0.351
+          ],
+          "bbox_xyxy": [
+            473,
+            444,
+            579,
+            645
+          ],
+          "mask_touches_image_edge": false,
+          "connected_components": 1,
+          "largest_component_fraction": 1.0,
+          "mask_hash_matches": true,
+          "saved_stats_match": true,
+          "prompts_match_config": true,
+          "preview_exists": true,
+          "automatic_overlap_history": []
+        },
+        {
+          "name": "lotion",
+          "mask_pixels": 3670,
+          "valid_depth_pixels": 2815,
+          "valid_depth_percent": 76.7,
+          "invalid_or_zero_percent": 23.3,
+          "out_of_range_positive_percent": 0.0,
+          "depth_quantiles_m": [
+            0.332,
+            0.408,
+            0.417
+          ],
+          "bbox_xyxy": [
+            465,
+            368,
+            508,
+            506
+          ],
+          "mask_touches_image_edge": false,
+          "connected_components": 1,
+          "largest_component_fraction": 1.0,
+          "mask_hash_matches": true,
+          "saved_stats_match": true,
+          "prompts_match_config": true,
+          "preview_exists": true,
+          "automatic_overlap_history": []
+        },
+        {
+          "name": "VE",
+          "mask_pixels": 14590,
+          "valid_depth_pixels": 14207,
+          "valid_depth_percent": 97.37,
+          "invalid_or_zero_percent": 2.63,
+          "out_of_range_positive_percent": 0.0,
+          "depth_quantiles_m": [
+            0.316,
+            0.332,
+            0.354
+          ],
+          "bbox_xyxy": [
+            679,
+            552,
+            804,
+            695
+          ],
+          "mask_touches_image_edge": false,
+          "connected_components": 1,
+          "largest_component_fraction": 1.0,
+          "mask_hash_matches": true,
+          "saved_stats_match": true,
+          "prompts_match_config": true,
+          "preview_exists": true,
+          "automatic_overlap_history": []
+        }
+      ],
+      "overlap_pixels": 0,
+      "combined_preview_exists": true
+    },
+    {
+      "scene": "L2",
+      "folder": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\interactive_segmentation\\L2\\20261118_152847_074483",
+      "capture": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\gemini_static\\L2",
+      "restore_checks_passed": true,
+      "source_hashes_match": true,
+      "config_capture_matches": true,
+      "config_names_match": true,
+      "quality": {
+        "frames_used": 20,
+        "valid_fraction": 0.970302734375,
+        "stable_pixel_fraction": 0.9191851128472223,
+        "per_frame_fraction_over_5cm": [
+          0.018949010197960407,
+          0.01637491253356618,
+          0.009672360122608725,
+          0.009033954509587029,
+          0.00929019484660708,
+          0.0056205341294366835,
+          0.0052595488549945476,
+          0.0037556765982127258,
+          0.0035297670282428916,
+          0.0017842313806439368,
+          0.0022257430822622292,
+          0.0024937981304818772,
+          0.0019090581188955227,
+          0.003129866288786289,
+          0.005456675142130675,
+          0.005106488090007196,
+          0.004533498706242115,
+          0.0037000258942422133,
+          0.0028777610710069433,
+          0.0028303778068012103
+        ],
+        "stationarity_warning": false,
+        "note": "Depth-change metric is a warning, not a camera-pose measurement."
+      },
+      "objects": [
+        {
+          "name": "pill",
+          "mask_pixels": 14684,
+          "valid_depth_pixels": 14614,
+          "valid_depth_percent": 99.52,
+          "invalid_or_zero_percent": 0.48,
+          "out_of_range_positive_percent": 0.0,
+          "depth_quantiles_m": [
+            0.343,
+            0.3565,
+            0.38
+          ],
+          "bbox_xyxy": [
+            524,
+            407,
+            619,
+            595
+          ],
+          "mask_touches_image_edge": false,
+          "connected_components": 1,
+          "largest_component_fraction": 1.0,
+          "mask_hash_matches": true,
+          "saved_stats_match": true,
+          "prompts_match_config": true,
+          "preview_exists": true,
+          "automatic_overlap_history": []
+        },
+        {
+          "name": "VE",
+          "mask_pixels": 10928,
+          "valid_depth_pixels": 10897,
+          "valid_depth_percent": 99.72,
+          "invalid_or_zero_percent": 0.28,
+          "out_of_range_positive_percent": 0.0,
+          "depth_quantiles_m": [
+            0.361,
+            0.374,
+            0.399
+          ],
+          "bbox_xyxy": [
+            621,
+            491,
+            733,
+            612
+          ],
+          "mask_touches_image_edge": false,
+          "connected_components": 1,
+          "largest_component_fraction": 1.0,
+          "mask_hash_matches": true,
+          "saved_stats_match": true,
+          "prompts_match_config": true,
+          "preview_exists": true,
+          "automatic_overlap_history": []
+        },
+        {
+          "name": "milk",
+          "mask_pixels": 5535,
+          "valid_depth_pixels": 5507,
+          "valid_depth_percent": 99.49,
+          "invalid_or_zero_percent": 0.51,
+          "out_of_range_positive_percent": 0.0,
+          "depth_quantiles_m": [
+            0.4,
+            0.4115,
+            0.432
+          ],
+          "bbox_xyxy": [
+            656,
+            367,
+            718,
+            494
+          ],
+          "mask_touches_image_edge": false,
+          "connected_components": 1,
+          "largest_component_fraction": 1.0,
+          "mask_hash_matches": true,
+          "saved_stats_match": true,
+          "prompts_match_config": true,
+          "preview_exists": true,
+          "automatic_overlap_history": []
+        },
+        {
+          "name": "lotion",
+          "mask_pixels": 1305,
+          "valid_depth_pixels": 920,
+          "valid_depth_percent": 70.5,
+          "invalid_or_zero_percent": 29.5,
+          "out_of_range_positive_percent": 0.0,
+          "depth_quantiles_m": [
+            0.364,
+            0.454,
+            0.597
+          ],
+          "bbox_xyxy": [
+            576,
+            366,
+            608,
+            415
+          ],
+          "mask_touches_image_edge": false,
+          "connected_components": 1,
+          "largest_component_fraction": 1.0,
+          "mask_hash_matches": true,
+          "saved_stats_match": true,
+          "prompts_match_config": true,
+          "preview_exists": true,
+          "automatic_overlap_history": []
+        },
+        {
+          "name": "cup",
+          "mask_pixels": 18924,
+          "valid_depth_pixels": 18578,
+          "valid_depth_percent": 98.17,
+          "invalid_or_zero_percent": 1.83,
+          "out_of_range_positive_percent": 0.0,
+          "depth_quantiles_m": [
+            0.418,
+            0.443,
+            0.475
+          ],
+          "bbox_xyxy": [
+            596,
+            245,
+            722,
+            472
+          ],
+          "mask_touches_image_edge": false,
+          "connected_components": 1,
+          "largest_component_fraction": 1.0,
+          "mask_hash_matches": true,
+          "saved_stats_match": true,
+          "prompts_match_config": true,
+          "preview_exists": true,
+          "automatic_overlap_history": []
+        }
+      ],
+      "overlap_pixels": 0,
+      "combined_preview_exists": true
+    },
+    {
+      "scene": "L3",
+      "folder": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\interactive_segmentation\\L3\\20261118_153028_400772",
+      "capture": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\gemini_static\\L3",
+      "restore_checks_passed": true,
+      "source_hashes_match": true,
+      "config_capture_matches": true,
+      "config_names_match": true,
+      "quality": {
+        "frames_used": 20,
+        "valid_fraction": 0.9861154513888889,
+        "stable_pixel_fraction": 0.9243901909722222,
+        "per_frame_fraction_over_5cm": [
+          0.04012972140737925,
+          0.0385262471626222,
+          0.032715803721859074,
+          0.026805791859510524,
+          0.025513101177445333,
+          0.017094748960269635,
+          0.00903467670810185,
+          0.005157238225966997,
+          0.005722767398113181,
+          0.004148817036102174,
+          0.0031015741907420846,
+          0.0038834836610971463,
+          0.007491075155527018,
+          0.004153042943551963,
+          0.0025240529483916254,
+          0.003915709571891861,
+          0.007279950970068552,
+          0.010091586105914709,
+          0.00920196184923424,
+          0.010288051166827157
+        ],
+        "stationarity_warning": false,
+        "note": "Depth-change metric is a warning, not a camera-pose measurement."
+      },
+      "objects": [
+        {
+          "name": "cup",
+          "mask_pixels": 21895,
+          "valid_depth_pixels": 21238,
+          "valid_depth_percent": 97.0,
+          "invalid_or_zero_percent": 3.0,
+          "out_of_range_positive_percent": 0.0,
+          "depth_quantiles_m": [
+            0.407,
+            0.432,
+            0.464
+          ],
+          "bbox_xyxy": [
+            563,
+            276,
+            686,
+            493
+          ],
+          "mask_touches_image_edge": false,
+          "connected_components": 1,
+          "largest_component_fraction": 1.0,
+          "mask_hash_matches": true,
+          "saved_stats_match": true,
+          "prompts_match_config": true,
+          "preview_exists": true,
+          "automatic_overlap_history": [
+            {
+              "method": "nearest_positive_prompt_v1",
+              "scope": "2D visible-mask overlap only; no hidden-surface completion",
+              "tie_break": "casefolded object name",
+              "competing_objects": [
+                "cup",
+                "lotion",
+                "pill"
+              ],
+              "overlap_pixels_in_scene": 30,
+              "removed_pixels": 25,
+              "mask_pixels_before": 21925,
+              "mask_pixels_after": 21900
+            },
+            {
+              "method": "nearest_positive_prompt_v1",
+              "scope": "2D visible-mask overlap only; no hidden-surface completion",
+              "tie_break": "casefolded object name",
+              "competing_objects": [
+                "cup",
+                "lotion",
+                "milk",
+                "pill",
+                "VE"
+              ],
+              "overlap_pixels_in_scene": 9,
+              "removed_pixels": 5,
+              "mask_pixels_before": 21900,
+              "mask_pixels_after": 21895
+            }
+          ]
+        },
+        {
+          "name": "lotion",
+          "mask_pixels": 3835,
+          "valid_depth_pixels": 3603,
+          "valid_depth_percent": 93.95,
+          "invalid_or_zero_percent": 6.05,
+          "out_of_range_positive_percent": 0.0,
+          "depth_quantiles_m": [
+            0.4135,
+            0.429,
+            0.5299
+          ],
+          "bbox_xyxy": [
+            490,
+            383,
+            531,
+            497
+          ],
+          "mask_touches_image_edge": false,
+          "connected_components": 1,
+          "largest_component_fraction": 1.0,
+          "mask_hash_matches": true,
+          "saved_stats_match": true,
+          "prompts_match_config": true,
+          "preview_exists": true,
+          "automatic_overlap_history": [
+            {
+              "method": "nearest_positive_prompt_v1",
+              "scope": "2D visible-mask overlap only; no hidden-surface completion",
+              "tie_break": "casefolded object name",
+              "competing_objects": [
+                "cup",
+                "lotion",
+                "pill"
+              ],
+              "overlap_pixels_in_scene": 30,
+              "removed_pixels": 3,
+              "mask_pixels_before": 3838,
+              "mask_pixels_after": 3835
+            },
+            {
+              "method": "nearest_positive_prompt_v1",
+              "scope": "2D visible-mask overlap only; no hidden-surface completion",
+              "tie_break": "casefolded object name",
+              "competing_objects": [
+                "cup",
+                "lotion",
+                "milk",
+                "pill",
+                "VE"
+              ],
+              "overlap_pixels_in_scene": 9,
+              "removed_pixels": 0,
+              "mask_pixels_before": 3835,
+              "mask_pixels_after": 3835
+            }
+          ]
+        },
+        {
+          "name": "pill",
+          "mask_pixels": 16275,
+          "valid_depth_pixels": 16199,
+          "valid_depth_percent": 99.53,
+          "invalid_or_zero_percent": 0.47,
+          "out_of_range_positive_percent": 0.0,
+          "depth_quantiles_m": [
+            0.358,
+            0.362,
+            0.373
+          ],
+          "bbox_xyxy": [
+            436,
+            460,
+            630,
+            602
+          ],
+          "mask_touches_image_edge": false,
+          "connected_components": 1,
+          "largest_component_fraction": 1.0,
+          "mask_hash_matches": true,
+          "saved_stats_match": true,
+          "prompts_match_config": true,
+          "preview_exists": true,
+          "automatic_overlap_history": [
+            {
+              "method": "nearest_positive_prompt_v1",
+              "scope": "2D visible-mask overlap only; no hidden-surface completion",
+              "tie_break": "casefolded object name",
+              "competing_objects": [
+                "cup",
+                "lotion",
+                "pill"
+              ],
+              "overlap_pixels_in_scene": 30,
+              "removed_pixels": 2,
+              "mask_pixels_before": 16279,
+              "mask_pixels_after": 16277
+            },
+            {
+              "method": "nearest_positive_prompt_v1",
+              "scope": "2D visible-mask overlap only; no hidden-surface completion",
+              "tie_break": "casefolded object name",
+              "competing_objects": [
+                "cup",
+                "lotion",
+                "milk",
+                "pill",
+                "VE"
+              ],
+              "overlap_pixels_in_scene": 9,
+              "removed_pixels": 2,
+              "mask_pixels_before": 16277,
+              "mask_pixels_after": 16275
+            }
+          ]
+        },
+        {
+          "name": "VE",
+          "mask_pixels": 8871,
+          "valid_depth_pixels": 8871,
+          "valid_depth_percent": 100.0,
+          "invalid_or_zero_percent": 0.0,
+          "out_of_range_positive_percent": 0.0,
+          "depth_quantiles_m": [
+            0.374,
+            0.386,
+            0.413
+          ],
+          "bbox_xyxy": [
+            588,
+            490,
+            693,
+            605
+          ],
+          "mask_touches_image_edge": false,
+          "connected_components": 1,
+          "largest_component_fraction": 1.0,
+          "mask_hash_matches": true,
+          "saved_stats_match": true,
+          "prompts_match_config": true,
+          "preview_exists": true,
+          "automatic_overlap_history": [
+            {
+              "method": "nearest_positive_prompt_v1",
+              "scope": "2D visible-mask overlap only; no hidden-surface completion",
+              "tie_break": "casefolded object name",
+              "competing_objects": [
+                "cup",
+                "lotion",
+                "milk",
+                "pill",
+                "VE"
+              ],
+              "overlap_pixels_in_scene": 9,
+              "removed_pixels": 2,
+              "mask_pixels_before": 8873,
+              "mask_pixels_after": 8871
+            }
+          ]
+        },
+        {
+          "name": "milk",
+          "mask_pixels": 7144,
+          "valid_depth_pixels": 7141,
+          "valid_depth_percent": 99.96,
+          "invalid_or_zero_percent": 0.04,
+          "out_of_range_positive_percent": 0.0,
+          "depth_quantiles_m": [
+            0.4195,
+            0.429,
+            0.455
+          ],
+          "bbox_xyxy": [
+            667,
+            379,
+            751,
+            538
+          ],
+          "mask_touches_image_edge": false,
+          "connected_components": 1,
+          "largest_component_fraction": 1.0,
+          "mask_hash_matches": true,
+          "saved_stats_match": true,
+          "prompts_match_config": true,
+          "preview_exists": true,
+          "automatic_overlap_history": [
+            {
+              "method": "nearest_positive_prompt_v1",
+              "scope": "2D visible-mask overlap only; no hidden-surface completion",
+              "tie_break": "casefolded object name",
+              "competing_objects": [
+                "cup",
+                "lotion",
+                "milk",
+                "pill",
+                "VE"
+              ],
+              "overlap_pixels_in_scene": 9,
+              "removed_pixels": 0,
+              "mask_pixels_before": 7144,
+              "mask_pixels_after": 7144
+            }
+          ]
+        }
+      ],
+      "overlap_pixels": 0,
+      "combined_preview_exists": true
+    }
+  ],
+  "consistent_names": true
+}

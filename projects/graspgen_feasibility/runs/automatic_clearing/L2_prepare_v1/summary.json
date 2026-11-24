@@ -1,0 +1,18 @@
+{
+  "status": "prepared_scene_invalid",
+  "steps": [],
+  "goal_targets": [
+    "VE"
+  ],
+  "grasp_executed": false,
+  "candidate_root": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L2_prepare_v1\\generated_candidates",
+  "candidate_counts": {
+    "pill": 64,
+    "VE": 64,
+    "milk": 64,
+    "lotion": 64,
+    "cup": 64
+  },
+  "initial_modeled_scene_passed": false,
+  "scene_validation": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L2_prepare_v1\\scene_validation\\validation.json"
+}

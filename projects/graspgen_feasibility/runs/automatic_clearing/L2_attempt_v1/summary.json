@@ -1,0 +1,10 @@
+{
+  "status": "needs_scene_reconstruction",
+  "steps": [],
+  "goal_targets": [
+    "VE"
+  ],
+  "grasp_executed": false,
+  "reason": "Initial modeled scene failed validation",
+  "scene_validation": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L2_attempt_v1\\scene_validation\\validation.json"
+}

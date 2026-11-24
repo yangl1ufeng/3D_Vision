@@ -1,0 +1,10 @@
+{
+  "scene_source": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\reconstructed_scenes\\L1\\20261118_preparation_v1\\scene.json",
+  "scene_fingerprint": "edddec0235cd91cb7edb234f730e2868b5f3202b8ad0fb0798a186fd95ef0c48",
+  "target": "cup",
+  "stages_completed": [
+    "prepare"
+  ],
+  "status": "prepared",
+  "current_stage": "prepare"
+}

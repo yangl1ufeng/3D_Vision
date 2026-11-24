@@ -1,0 +1,24 @@
+{
+  "screening_source": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\baseline_L1\\20261118_163501\\cup\\planning\\screening.json",
+  "screening_sha256": "f46909daf851127417ef1da23db9fda319b592845b11772bab2d392fb35d0651",
+  "selection": "descending model score among validated candidates; stop on full task success",
+  "candidate_count": 64,
+  "validated_count": 2,
+  "scene_fingerprint": "edddec0235cd91cb7edb234f730e2868b5f3202b8ad0fb0798a186fd95ef0c48",
+  "target": "cup",
+  "task_success": true,
+  "attempts": [
+    {
+      "candidate_id": 33,
+      "score": 0.6501016020774841,
+      "grasp_success": true,
+      "task_success": true,
+      "failure_stage": null,
+      "error": null,
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\baseline_L1\\20261118_163501\\cup\\execution\\candidate_33\\result.json"
+    }
+  ],
+  "selected_candidate_id": 33,
+  "animation": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\baseline_L1\\20261118_163501\\cup\\execution\\candidate_33\\pick_place.gif",
+  "status": "success"
+}

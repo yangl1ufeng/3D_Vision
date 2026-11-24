@@ -1,0 +1,65 @@
+{
+  "round": 3,
+  "ranked_actions": [
+    {
+      "target": "VE",
+      "reason": "direct_goal",
+      "unlocks": []
+    },
+    {
+      "target": "pill",
+      "reason": "clear_blocker",
+      "unlocks": [
+        {
+          "target": "VE",
+          "candidate_id": 9,
+          "blockers": [
+            "pill"
+          ]
+        }
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "target": "VE",
+      "candidate_id": 55,
+      "drop_xy_robot_m": [
+        0.5,
+        0.31
+      ],
+      "task_success": true,
+      "failure_stage": null,
+      "error": null,
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L1_auto_v3\\round_03\\preview_001\\preview_result.json"
+    }
+  ],
+  "parking_candidates": {
+    "VE": [
+      {
+        "xy": [
+          0.5,
+          0.31
+        ],
+        "score": 0,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {}
+      }
+    ]
+  },
+  "selected": {
+    "setting": {
+      "target": "VE",
+      "drop_xy_robot_m": [
+        0.5,
+        0.31
+      ]
+    },
+    "candidate_id": 55,
+    "reason": {
+      "target": "VE",
+      "reason": "direct_goal",
+      "unlocks": []
+    }
+  }
+}

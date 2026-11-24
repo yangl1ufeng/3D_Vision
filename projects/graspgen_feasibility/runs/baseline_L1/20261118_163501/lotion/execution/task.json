@@ -1,0 +1,49 @@
+{
+  "screening_source": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\baseline_L1\\20261118_163501\\lotion\\planning\\screening.json",
+  "screening_sha256": "3c2cfe8936a8ace40537adfb4b193b707f0d2d515f8f0066e098c2d959ab26e2",
+  "selection": "descending model score among validated candidates; stop on full task success",
+  "candidate_count": 64,
+  "validated_count": 4,
+  "scene_fingerprint": "f2d67281e3fe3b2ef2d9c55dd301235558da3dd963fe48b235626e82901494a0",
+  "target": "lotion",
+  "task_success": false,
+  "attempts": [
+    {
+      "candidate_id": 40,
+      "score": 0.7995085716247559,
+      "grasp_success": true,
+      "task_success": false,
+      "failure_stage": "placement_verification",
+      "error": null,
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\baseline_L1\\20261118_163501\\lotion\\execution\\candidate_40\\result.json"
+    },
+    {
+      "candidate_id": 36,
+      "score": 0.7817091345787048,
+      "grasp_success": true,
+      "task_success": false,
+      "failure_stage": "placement_verification",
+      "error": null,
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\baseline_L1\\20261118_163501\\lotion\\execution\\candidate_36\\result.json"
+    },
+    {
+      "candidate_id": 55,
+      "score": 0.69579017162323,
+      "grasp_success": true,
+      "task_success": false,
+      "failure_stage": "retreat",
+      "error": "PlanningError: ik_unreachable: position_error=0.0084, angle_error=0.0021",
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\baseline_L1\\20261118_163501\\lotion\\execution\\candidate_55\\result.json"
+    },
+    {
+      "candidate_id": 17,
+      "score": 0.511990487575531,
+      "grasp_success": true,
+      "task_success": false,
+      "failure_stage": "placement_verification",
+      "error": null,
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\baseline_L1\\20261118_163501\\lotion\\execution\\candidate_17\\result.json"
+    }
+  ],
+  "status": "attempts_exhausted"
+}

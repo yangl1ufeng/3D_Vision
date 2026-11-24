@@ -1,0 +1,401 @@
+{
+  "protocol": {
+    "scene_source": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\reconstructed_scenes\\L1\\20261118_preparation_v1\\scene.json",
+    "target_names": [
+      "cup",
+      "milk",
+      "pill",
+      "lotion",
+      "VE"
+    ],
+    "trials_per_target": 1,
+    "inference_seed": 1000,
+    "planner_seed": 7,
+    "candidates_per_target": 64,
+    "candidate_policy": "descending model score among pregrasp/approach-validated candidates; stop on full task success or exhaustion",
+    "attempt_limit": null,
+    "top3_metric": "Post-hoc prefix of actually executed feasible attempts; not a configured attempt cap or raw-score top3.",
+    "reset_policy": "Each target and each candidate attempt restarts the original scene; other objects remain static obstacles.",
+    "preprocessing": {
+      "voxel_m": 0.002,
+      "component_radius_m": 0.008,
+      "height_min_m": 0.003,
+      "height_max_m": 0.5,
+      "minimum_points": 100,
+      "keep_largest_component": true
+    },
+    "target_physics": {
+      "mass_kg": 0.09,
+      "lateral_friction": 1.2
+    },
+    "collision_margin_m": 0.004,
+    "validation_joint_step_rad": 0.005,
+    "grasp_acceptance": {
+      "minimum_lift_m": 0.1,
+      "hold_steps": 720,
+      "minimum_both_pad_contact_fraction": 0.95
+    },
+    "placement_acceptance": {
+      "xy_error_lt_m": 0.05,
+      "height_error_lt_m": 0.01,
+      "linear_speed_lt_m_s": 0.01,
+      "angular_speed_lt_rad_s": 0.1
+    },
+    "geometry": "upright solid-cylinder proxies; single-view measured input; unselected background not modeled",
+    "source_sha256": {
+      "run_measured_grasp.py": "89c0f560076d6bb5456388afafc5e95fa2f75823722997169d16e8e6d20fd20e",
+      "smoke_graspgen.py": "990fc2d99e1b7dbccbe5e87b209630791db863589031b87202509987d53e9441",
+      "prepare_measured_grasps.py": "5f3232728c8571e236993c4cdc4098b5215833be09c6631afd942849f8d3fa1f",
+      "reconstruct_segmented_scene.py": "d7755b856a5fddb21a613615b6545e252fd3b6d99520be4dcf93a3f3af174ba2",
+      "simulation/graspgen_bridge.py": "86b4505f1b509474a369c5bca91cbcd90a2cc65d4d98149877cbd912e9ae7ecd",
+      "simulation/graspgen_task.py": "9a52e5b0790d78c23dcb04855806f21cce516199da64527c33a260252758e0ef",
+      "simulation/reconstructed_animation.py": "ae75a91364c04a966cb3da7210bde6f27b1fa397c3e0d32acc20d869267192d2",
+      "simulation/planned_demo.py": "840fdea7b6225b7099f72c4ebfc46b7691e825dab98b1f7cffa906864d56343b",
+      "simulation/planning.py": "59e471b844344c8fdb4f03a63f44c8a4f0b8b02bce4134f8a93d557ee42e6ca0",
+      "simulation/pick_place.py": "3d06e88c754b8e5b03106dcdba569710c1d522dc3231405dbc33e431e4a5b289",
+      "simulation/ur5_robotiq.py": "cef78da0ed8b4d6f154183c636b83945cb9ea1ca86f3c2ef9d929a8f6ab957b6",
+      "simulation/measured_visuals.py": "0a9d35bc1c7bff9f03e3378b19a9bf81ede7a962eb2652862608a22c684db46c",
+      "simulation/scene_spec.py": "f27c641138f145b8f0e60e32e4a0aae273250bb7cedc22e67f32448defa8f555",
+      "checkpoints/graspgen_robotiq_2f_140.yml": "93804f423ec02def08add164d83379212204ddc33779cd273ffffdacf94f67f3",
+      "data/model_files.json": "a177acd9c5ad8237824cf681e7077a55b956b88cc2c5088ec7121b5f0437b754"
+    },
+    "scene_file_sha256": "6c403d095023fc56a43fda697163d69234fe85e811eac862eeb30db7da9487ea",
+    "weight_sha256": {
+      "graspgen_robotiq_2f_140_dis.pth": "52f68d3cd3decb71499e084fdb88808d174419a72cd9ef38f821083a4409895d",
+      "graspgen_robotiq_2f_140_gen.pth": "fe8497108e39d8fc50be06cd7df22a2f680e0495e713d24c3104616f291e00dd"
+    },
+    "recording_note": "Protocol consolidated after execution from unchanged source and saved per-target records; not a preregistration."
+  },
+  "targets": [
+    {
+      "target": "cup",
+      "input_points": 4730,
+      "candidate_count": 64,
+      "validated_count": 2,
+      "rejection_categories": {
+        "ik_unreachable": 33,
+        "ik_branch_discontinuity": 11,
+        "pregrasp_collision": 12,
+        "approach_collision": 6
+      },
+      "inference_seconds": 0.8015698999997767,
+      "attempt_count": 1,
+      "first_feasible_attempt_task_success": true,
+      "first_three_feasible_attempts_task_success": true,
+      "eventual_task_success": true,
+      "status": "success",
+      "attempts": [
+        {
+          "candidate_id": 33,
+          "candidate_score": 0.6501016020774841,
+          "grasp_success": true,
+          "task_success": true,
+          "failure_stage": null,
+          "error": null,
+          "hold_min_lift_m": 0.1394684471944776,
+          "hold_both_fingers_contact_fraction": 1.0,
+          "final_target_position_m": [
+            0.5086281425980459,
+            0.2835884388790782,
+            0.06897310128646654
+          ],
+          "final_target_speed_m_s": 1.3266694945726871e-05,
+          "final_target_angular_speed_rad_s": 0.00031960194223426314,
+          "animation": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\baseline_L1\\20261118_163501\\cup\\execution\\candidate_33\\pick_place.gif",
+          "attempt": 1,
+          "original_score_rank": 39,
+          "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\baseline_L1\\20261118_163501\\cup\\execution\\candidate_33\\result.json",
+          "result_sha256": "461449c0147e8c6306285d22733eae33896b49d44dde3347a4035b74bc86687b",
+          "placement_xy_error_m": 0.02778516520621035
+        }
+      ],
+      "input_sha256": "3802cd7c24a530189f81951a3816a95a1ac628f4c83e1bf05707810186a6c87a",
+      "candidate_sha256": "68d3070872e5d7fdc18404bef0fcbb269f55859b8d101d01ae995b9c0bf0601e",
+      "scene_fingerprint": "edddec0235cd91cb7edb234f730e2868b5f3202b8ad0fb0798a186fd95ef0c48"
+    },
+    {
+      "target": "milk",
+      "input_points": 1064,
+      "candidate_count": 64,
+      "validated_count": 1,
+      "rejection_categories": {
+        "pregrasp_collision": 18,
+        "ik_unreachable": 32,
+        "ik_branch_discontinuity": 6,
+        "approach_collision": 7
+      },
+      "inference_seconds": 0.531755100000737,
+      "attempt_count": 1,
+      "first_feasible_attempt_task_success": true,
+      "first_three_feasible_attempts_task_success": true,
+      "eventual_task_success": true,
+      "status": "success",
+      "attempts": [
+        {
+          "candidate_id": 33,
+          "candidate_score": 0.397003173828125,
+          "grasp_success": true,
+          "task_success": true,
+          "failure_stage": null,
+          "error": null,
+          "hold_min_lift_m": 0.14071069508049755,
+          "hold_both_fingers_contact_fraction": 1.0,
+          "final_target_position_m": [
+            0.5033021392881225,
+            0.304773845467211,
+            0.05022936030543419
+          ],
+          "final_target_speed_m_s": 1.3812890620099497e-05,
+          "final_target_angular_speed_rad_s": 0.0009388042926316448,
+          "animation": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\baseline_L1\\20261118_163501\\milk\\execution\\candidate_33\\pick_place.gif",
+          "attempt": 1,
+          "original_score_rank": 47,
+          "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\baseline_L1\\20261118_163501\\milk\\execution\\candidate_33\\result.json",
+          "result_sha256": "4cc6d12bd8620e1f676561ac4c1409291aff6372c547ad6f933a0ea9512ad7ff",
+          "placement_xy_error_m": 0.006181975014407081
+        }
+      ],
+      "input_sha256": "83588a1c2a04455ed56e6e14c2a1a3a01ba481fb66a0b4173ffcff28ddf02d51",
+      "candidate_sha256": "beda7735985faa999f015a2da3e4e7ba3a7954159c46339d7fce59ab42c6c453",
+      "scene_fingerprint": "4efbb95de0ec8678eaa78da3a52d8647a0e4d0a609897c3f48e0b31f5130efda"
+    },
+    {
+      "target": "pill",
+      "input_points": 2034,
+      "candidate_count": 64,
+      "validated_count": 8,
+      "rejection_categories": {
+        "ik_unreachable": 30,
+        "approach_collision": 4,
+        "pregrasp_collision": 9,
+        "ik_branch_discontinuity": 13
+      },
+      "inference_seconds": 0.5074874000001728,
+      "attempt_count": 3,
+      "first_feasible_attempt_task_success": false,
+      "first_three_feasible_attempts_task_success": true,
+      "eventual_task_success": true,
+      "status": "success",
+      "attempts": [
+        {
+          "candidate_id": 31,
+          "candidate_score": 0.8927475810050964,
+          "grasp_success": true,
+          "task_success": false,
+          "failure_stage": "transfer",
+          "error": "PlanningError: ik_unreachable: position_error=0.0411, angle_error=0.0162",
+          "hold_min_lift_m": 0.14064658377945233,
+          "hold_both_fingers_contact_fraction": 1.0,
+          "final_target_position_m": [
+            0.5078809975634325,
+            -0.04907705777619461,
+            0.18984771140047185
+          ],
+          "final_target_speed_m_s": null,
+          "final_target_angular_speed_rad_s": null,
+          "animation": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\baseline_L1\\20261118_163501\\pill\\execution\\candidate_31\\pick_place.gif",
+          "attempt": 1,
+          "original_score_rank": 1,
+          "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\baseline_L1\\20261118_163501\\pill\\execution\\candidate_31\\result.json",
+          "result_sha256": "84d2b6ac6c82cdca4f7d6c61e9b454861510b2bf5ce872d4e510611bc6568600"
+        },
+        {
+          "candidate_id": 45,
+          "candidate_score": 0.7508611083030701,
+          "grasp_success": true,
+          "task_success": false,
+          "failure_stage": "transfer",
+          "error": "PlanningError: ik_unreachable: position_error=0.0033, angle_error=0.0013",
+          "hold_min_lift_m": 0.10637238659291025,
+          "hold_both_fingers_contact_fraction": 1.0,
+          "final_target_position_m": [
+            0.5118112087885679,
+            -0.03989980547703737,
+            0.1555411706050999
+          ],
+          "final_target_speed_m_s": null,
+          "final_target_angular_speed_rad_s": null,
+          "animation": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\baseline_L1\\20261118_163501\\pill\\execution\\candidate_45\\pick_place.gif",
+          "attempt": 2,
+          "original_score_rank": 14,
+          "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\baseline_L1\\20261118_163501\\pill\\execution\\candidate_45\\result.json",
+          "result_sha256": "c16352a8e1254e7d688e9121b4ddd2d9b3f3d497eef2a331e2033e030b09b2d6"
+        },
+        {
+          "candidate_id": 33,
+          "candidate_score": 0.4938693046569824,
+          "grasp_success": true,
+          "task_success": true,
+          "failure_stage": null,
+          "error": null,
+          "hold_min_lift_m": 0.1399959126746408,
+          "hold_both_fingers_contact_fraction": 1.0,
+          "final_target_position_m": [
+            0.4985484068412066,
+            0.31266967335907714,
+            0.04915881746955979
+          ],
+          "final_target_speed_m_s": 3.845357494278505e-05,
+          "final_target_angular_speed_rad_s": 0.000735909374671673,
+          "animation": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\baseline_L1\\20261118_163501\\pill\\execution\\candidate_33\\pick_place.gif",
+          "attempt": 3,
+          "original_score_rank": 44,
+          "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\baseline_L1\\20261118_163501\\pill\\execution\\candidate_33\\result.json",
+          "result_sha256": "311464d59e6b48e61876afc00b180e53f80a7e67b1ca7b658283a555f14b4f5d",
+          "placement_xy_error_m": 0.0030387955743718617
+        }
+      ],
+      "input_sha256": "bd39df46b821f7d6ca6ccbb3f7cbb5f8e485c03adb80930c2f30e6e1be544046",
+      "candidate_sha256": "059943991158c1f7ce52cf0cc12954cb3741ba3512976ae26e05dd1e9434e661",
+      "scene_fingerprint": "28b6b6a0bc4aa19de9ea4b645e8e2133987d59dffa3594a873e0054e77eacdc2"
+    },
+    {
+      "target": "lotion",
+      "input_points": 438,
+      "candidate_count": 64,
+      "validated_count": 4,
+      "rejection_categories": {
+        "ik_unreachable": 24,
+        "pregrasp_collision": 17,
+        "ik_branch_discontinuity": 12,
+        "approach_collision": 7
+      },
+      "inference_seconds": 0.5178267000001142,
+      "attempt_count": 4,
+      "first_feasible_attempt_task_success": false,
+      "first_three_feasible_attempts_task_success": false,
+      "eventual_task_success": false,
+      "status": "attempts_exhausted",
+      "attempts": [
+        {
+          "candidate_id": 40,
+          "candidate_score": 0.7995085716247559,
+          "grasp_success": true,
+          "task_success": false,
+          "failure_stage": "placement_verification",
+          "error": null,
+          "hold_min_lift_m": 0.13208262050780342,
+          "hold_both_fingers_contact_fraction": 1.0,
+          "final_target_position_m": [
+            -0.49898743362898756,
+            0.4269071496094701,
+            -21.502727915196644
+          ],
+          "final_target_speed_m_s": 13.84408020119075,
+          "final_target_angular_speed_rad_s": 6.899946156279076,
+          "animation": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\baseline_L1\\20261118_163501\\lotion\\execution\\candidate_40\\pick_place.gif",
+          "attempt": 1,
+          "original_score_rank": 4,
+          "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\baseline_L1\\20261118_163501\\lotion\\execution\\candidate_40\\result.json",
+          "result_sha256": "49721b729ae1e80c1302f0feaa8c0aeed1cd9eabb0d969b33c39e9a6d01bf19f"
+        },
+        {
+          "candidate_id": 36,
+          "candidate_score": 0.7817091345787048,
+          "grasp_success": true,
+          "task_success": false,
+          "failure_stage": "placement_verification",
+          "error": null,
+          "hold_min_lift_m": 0.12996371155184067,
+          "hold_both_fingers_contact_fraction": 1.0,
+          "final_target_position_m": [
+            0.7580382743804368,
+            0.44475929528761005,
+            0.013839286356749556
+          ],
+          "final_target_speed_m_s": 0.22213043338594904,
+          "final_target_angular_speed_rad_s": 15.578736977963104,
+          "animation": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\baseline_L1\\20261118_163501\\lotion\\execution\\candidate_36\\pick_place.gif",
+          "attempt": 2,
+          "original_score_rank": 8,
+          "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\baseline_L1\\20261118_163501\\lotion\\execution\\candidate_36\\result.json",
+          "result_sha256": "70973211c93128f25143700bd773a38a54ec2d7fc11b842b9a307003b518dd2d"
+        },
+        {
+          "candidate_id": 55,
+          "candidate_score": 0.69579017162323,
+          "grasp_success": true,
+          "task_success": false,
+          "failure_stage": "retreat",
+          "error": "PlanningError: ik_unreachable: position_error=0.0084, angle_error=0.0021",
+          "hold_min_lift_m": 0.12816474807166234,
+          "hold_both_fingers_contact_fraction": 1.0,
+          "final_target_position_m": [
+            0.5579712062783466,
+            0.35204147336385194,
+            0.013480660182976468
+          ],
+          "final_target_speed_m_s": null,
+          "final_target_angular_speed_rad_s": null,
+          "animation": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\baseline_L1\\20261118_163501\\lotion\\execution\\candidate_55\\pick_place.gif",
+          "attempt": 3,
+          "original_score_rank": 16,
+          "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\baseline_L1\\20261118_163501\\lotion\\execution\\candidate_55\\result.json",
+          "result_sha256": "115eb9a81b2e6c92b1c1215c0b8826f8f400f157812cf194b35a065dda7e1bf0"
+        },
+        {
+          "candidate_id": 17,
+          "candidate_score": 0.511990487575531,
+          "grasp_success": true,
+          "task_success": false,
+          "failure_stage": "placement_verification",
+          "error": null,
+          "hold_min_lift_m": 0.14186769668948854,
+          "hold_both_fingers_contact_fraction": 1.0,
+          "final_target_position_m": [
+            1.6431225200997126,
+            0.021790491392181328,
+            -24.116417784401868
+          ],
+          "final_target_speed_m_s": 14.111840278847172,
+          "final_target_angular_speed_rad_s": 6.733058928310782,
+          "animation": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\baseline_L1\\20261118_163501\\lotion\\execution\\candidate_17\\pick_place.gif",
+          "attempt": 4,
+          "original_score_rank": 28,
+          "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\baseline_L1\\20261118_163501\\lotion\\execution\\candidate_17\\result.json",
+          "result_sha256": "adbbf43caf1359071b3e113232187c2e9090683371c615ef68ce3ce3f03758ff"
+        }
+      ],
+      "input_sha256": "60eb1a88f0ddc36b7e70e8b8654107727a77bfecfd0fb8bd1ed6ba1b20c09d82",
+      "candidate_sha256": "d9bd89a3ce2ceed6e9d7fcb638871851f4f7cb0cf751d5e682f322ce53e6267c",
+      "scene_fingerprint": "f2d67281e3fe3b2ef2d9c55dd301235558da3dd963fe48b235626e82901494a0"
+    },
+    {
+      "target": "VE",
+      "input_points": 1544,
+      "candidate_count": 64,
+      "validated_count": 0,
+      "rejection_categories": {
+        "ik_unreachable": 40,
+        "ik_branch_discontinuity": 9,
+        "pregrasp_collision": 12,
+        "approach_collision": 3
+      },
+      "inference_seconds": 0.5782625000001644,
+      "attempt_count": 0,
+      "first_feasible_attempt_task_success": false,
+      "first_three_feasible_attempts_task_success": false,
+      "eventual_task_success": false,
+      "status": "no_valid_candidate",
+      "attempts": [],
+      "input_sha256": "681123c8fa91d4380f7d30467238f2aee2676dc7dd506f0eda992a28032204fe",
+      "candidate_sha256": "95e3c0f430e38c3138fb548a5bcea07af417286d30a12fd593a67e9593d90927",
+      "scene_fingerprint": "21aec4fefc2d0b1a4dea104e5a9516f5a0be2575c37338665faf072460be7924"
+    }
+  ],
+  "audit_passed": true,
+  "target_count": 5,
+  "candidate_count": 320,
+  "validated_count": 15,
+  "first_feasible_success_count": 2,
+  "any_grasp_hold_success_count": 4,
+  "first_three_feasible_success_count": 3,
+  "eventual_success_count": 3,
+  "rejection_categories": {
+    "ik_unreachable": 159,
+    "ik_branch_discontinuity": 51,
+    "pregrasp_collision": 68,
+    "approach_collision": 27
+  },
+  "scope": "One fixed L1 scene, one inference seed, five target trials; not an estimate of real-world or generalization success rate."
+}

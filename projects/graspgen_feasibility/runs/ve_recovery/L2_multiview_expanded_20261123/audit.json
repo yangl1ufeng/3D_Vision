@@ -1,0 +1,45 @@
+{
+  "passed": true,
+  "task_complete": true,
+  "objects": [
+    "VE",
+    "cup",
+    "lotion",
+    "milk",
+    "pill"
+  ],
+  "executions": [
+    {
+      "target": "cup",
+      "candidate_id": 38,
+      "candidate_source": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L2_multiview_20261120_v2\\generated_candidates\\cup\\candidates\\candidates.npz",
+      "hold_min_lift_m": 0.1411840730093283,
+      "dual_contact_fraction": 1.0,
+      "placement_xy_error_m": 0.012755936437597867
+    },
+    {
+      "target": "milk",
+      "candidate_id": 33,
+      "candidate_source": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L2_multiview_20261120_v2\\generated_candidates\\milk\\candidates\\candidates.npz",
+      "hold_min_lift_m": 0.1402597562302651,
+      "dual_contact_fraction": 1.0,
+      "placement_xy_error_m": 0.0018485447624739697
+    },
+    {
+      "target": "VE",
+      "candidate_id": 190,
+      "candidate_source": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L2_multiview_20261121_200\\generated_candidates\\VE\\candidates\\candidates.npz",
+      "hold_min_lift_m": 0.13630181826201598,
+      "dual_contact_fraction": 1.0,
+      "placement_xy_error_m": 0.006262176542551592
+    }
+  ],
+  "continuous_execution_from_original_layout": true,
+  "all_candidates_preserved": true,
+  "recorded_code_matches_current": {
+    "simulation/sequential_recovery.py": true,
+    "simulation/planning.py": true,
+    "simulation/planned_demo.py": true
+  },
+  "scope": "Fixed sequence replay with verified source candidates and continuous contact-driven simulation. Does not establish a completed automatic 200-candidate search or real-world success."
+}

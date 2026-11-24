@@ -1,0 +1,49 @@
+{
+  "passed": true,
+  "total_candidates": 320,
+  "model_input_is_measured_fusion_plus_translation": true,
+  "proxy_crop_applied": false,
+  "objects": {
+    "cup": {
+      "point_count": 5522,
+      "candidate_count": 64,
+      "min_score": 0.07076160609722137,
+      "max_score": 0.927056074142456,
+      "inference_seconds": 0.7288351000006514,
+      "candidate_sha256": "269ab8c34734fef275943c0b996997086d2973087fe0fd994dc3c8c68d2fe810"
+    },
+    "lotion": {
+      "point_count": 775,
+      "candidate_count": 64,
+      "min_score": 0.1779678761959076,
+      "max_score": 0.8512719869613647,
+      "inference_seconds": 0.5190717000004952,
+      "candidate_sha256": "481f249eb22fda55ac85563901d79b5f8074b53adb0f301aa2a505c115ef0dea"
+    },
+    "milk": {
+      "point_count": 1290,
+      "candidate_count": 64,
+      "min_score": 0.09715104848146439,
+      "max_score": 0.9026168584823608,
+      "inference_seconds": 0.5195447000005515,
+      "candidate_sha256": "f9c59768040d2a55a0aff98ad3298e76dc451243fe98a8462ac2dac2bfdcc707"
+    },
+    "pill": {
+      "point_count": 2059,
+      "candidate_count": 64,
+      "min_score": 0.08476363867521286,
+      "max_score": 0.9036349058151245,
+      "inference_seconds": 0.4930685999997877,
+      "candidate_sha256": "b0f9a624798469a9d829f94b844b81926721b6c98f6e57256f62688f3b8128b8"
+    },
+    "VE": {
+      "point_count": 2011,
+      "candidate_count": 64,
+      "min_score": 0.26463833451271057,
+      "max_score": 0.8464882373809814,
+      "inference_seconds": 0.49412179999944783,
+      "candidate_sha256": "da214a1bda95302d02954a731eb2ae7a34bb94186b2a5b57f9a781d937232763"
+    }
+  },
+  "metadata_note": "Legacy input_provenance.segmentation string says geometric crop; actual arrays match all label-selected fused samples. No proxy crop was applied."
+}

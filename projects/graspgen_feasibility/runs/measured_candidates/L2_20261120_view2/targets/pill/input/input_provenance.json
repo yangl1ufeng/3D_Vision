@@ -1,0 +1,95 @@
+{
+  "scene_fingerprint": "29441640432df0e2dfafc0adbed55dba9f223ca0717f002f11f27142db87c071",
+  "target": "pill",
+  "execution_eligible": false,
+  "input_points_sha256": "a16e28379db0622f604684e1960439af86ca0d5b59df90f92024dad97f91fbb8",
+  "segmentation": "Named SAM2 mask and measured aligned depth; no shape proxy or object pose correction",
+  "frame": "virtual robot base, metres",
+  "source_manifest": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\measured_candidates\\L2_20261120_view2\\manifest.json",
+  "source_binding": {
+    "schema": "measured_candidates_only_v1",
+    "execution_eligible": false,
+    "capture": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\gemini_static\\L2-V2",
+    "source_sha256": {
+      "rgb.png": "9e8b1399874d9b58210e08d3e3276cf026cb270b4948d6141483b8320bdc4cbe",
+      "depth_m.npy": "27c8d41d5f2d2d3520294b722078c3b7b97ac5c7957826783882cb58386f51ae",
+      "report.json": "898bbdd6fafd98684d0096346bee97537ac5b8f7c33cc3578206e6ddbee929e8"
+    },
+    "segmentation": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\interactive_segmentation\\L2-V2\\20261120_142743_889622",
+    "segmentation_sha256": "8c5636ef165c5032c2008e149cb15166d32ef52803b65281e65aa7aa2d62c30d",
+    "camera_intrinsic": {
+      "fx": 690.8866577148438,
+      "fy": 690.5953369140625,
+      "cx": 644.2142944335938,
+      "cy": 358.5982360839844,
+      "width": 1280,
+      "height": 720
+    },
+    "table_rois": [
+      [
+        350,
+        270,
+        420,
+        320
+      ],
+      [
+        350,
+        550,
+        420,
+        620
+      ],
+      [
+        690,
+        510,
+        760,
+        570
+      ]
+    ],
+    "table_fit_p95_error_m": 0.003613509949244421,
+    "table_fit_inlier_fraction": 0.9628571428571429,
+    "R_table_to_camera": [
+      [
+        0.9998507283314269,
+        0.0,
+        -0.017277761866495565
+      ],
+      [
+        -0.013451782868843676,
+        -0.6275695596817857,
+        -0.7784442801501331
+      ],
+      [
+        -0.01084299740684337,
+        0.7785604971746315,
+        -0.6274758813264663
+      ]
+    ],
+    "table_origin_camera_m": [
+      -0.048781774966183127,
+      0.07381323449894184,
+      0.4214566320628322
+    ],
+    "table_to_robot_translation_m": [
+      0.55,
+      0.0,
+      0.0
+    ],
+    "preprocessing": {
+      "voxel_m": 0.002,
+      "component_radius_m": 0.008,
+      "height_min_m": 0.003,
+      "height_max_m": 0.5,
+      "minimum_points": 100,
+      "keep_largest_component": true
+    },
+    "object_pose_modified": false,
+    "collision_proxies_created": false,
+    "unseen_surfaces_completed": false,
+    "source_code_sha256": "502a19ed4a8b79e7dae1cbd41c6fc518d109063b60d55d4f240e23c9fd38e7ad",
+    "execution_limitations": [],
+    "target": "pill",
+    "mask_sha256": "b2252a41920d81a1d04c0b308ae9d9ffe70a48a2d69de7fa58515dfaeb16d936",
+    "measured_points_sha256": "d8402fe7595c6fd488af6a9d1a264a1ad943bdb625fcc949548b96d86cf4f207"
+  },
+  "retained_raw_indices": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\measured_candidates\\L2_20261120_view2\\objects\\pill\\retained_raw_indices.npy"
+}

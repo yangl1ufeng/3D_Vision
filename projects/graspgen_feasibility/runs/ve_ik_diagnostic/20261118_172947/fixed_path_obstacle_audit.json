@@ -1,0 +1,136 @@
+{
+  "source_paths_sha256": "a88494828e1976df262d718a0ac8ec9b40de83dd2b6962ff3cf80971498d0a16",
+  "candidate_sha256": "95e3c0f430e38c3138fb548a5bcea07af417286d30a12fd593a67e9593d90927",
+  "collision_margin_m": 0.004,
+  "joint_step_rad": 0.005,
+  "grasp_executed": false,
+  "records": [
+    {
+      "candidate_id": 9,
+      "seed_index": 0,
+      "same_path": true,
+      "original_home_verified": true,
+      "goal_position_error_m": 8.531223862984127e-07,
+      "goal_angle_error_rad": 0.0,
+      "conditions": {
+        "full": {
+          "passed": false,
+          "reason": "fine_validation_rejected: {'kind': 'environment_collision', 'object': 'pill', 'link': 'right_inner_finger_pad', 'distance_m': 0.002994509905309568}",
+          "collision": {
+            "kind": "environment_collision",
+            "object": "pill",
+            "link": "right_inner_finger_pad",
+            "distance_m": 0.002994509905309568
+          }
+        },
+        "without_all_neighbors": {
+          "passed": true
+        },
+        "without_cup": {
+          "passed": false,
+          "reason": "fine_validation_rejected: {'kind': 'environment_collision', 'object': 'pill', 'link': 'right_inner_finger_pad', 'distance_m': 0.002994509905309568}",
+          "collision": {
+            "kind": "environment_collision",
+            "object": "pill",
+            "link": "right_inner_finger_pad",
+            "distance_m": 0.002994509905309568
+          }
+        },
+        "without_milk": {
+          "passed": false,
+          "reason": "fine_validation_rejected: {'kind': 'environment_collision', 'object': 'pill', 'link': 'right_inner_finger_pad', 'distance_m': 0.002994509905309568}",
+          "collision": {
+            "kind": "environment_collision",
+            "object": "pill",
+            "link": "right_inner_finger_pad",
+            "distance_m": 0.002994509905309568
+          }
+        },
+        "without_pill": {
+          "passed": false,
+          "reason": "fine_validation_rejected: {'kind': 'environment_collision', 'object': 'cup', 'link': 'right_inner_knuckle', 'distance_m': 0.003878955622928032}",
+          "collision": {
+            "kind": "environment_collision",
+            "object": "cup",
+            "link": "right_inner_knuckle",
+            "distance_m": 0.003878955622928032
+          }
+        },
+        "without_lotion": {
+          "passed": false,
+          "reason": "fine_validation_rejected: {'kind': 'environment_collision', 'object': 'pill', 'link': 'right_inner_finger_pad', 'distance_m': 0.002994509905309568}",
+          "collision": {
+            "kind": "environment_collision",
+            "object": "pill",
+            "link": "right_inner_finger_pad",
+            "distance_m": 0.002994509905309568
+          }
+        }
+      }
+    },
+    {
+      "candidate_id": 55,
+      "seed_index": 12,
+      "same_path": true,
+      "original_home_verified": true,
+      "goal_position_error_m": 9.062629102473714e-07,
+      "goal_angle_error_rad": 0.0,
+      "conditions": {
+        "full": {
+          "passed": false,
+          "reason": "fine_validation_rejected: {'kind': 'environment_collision', 'object': 'milk', 'link': 'left_inner_finger_pad', 'distance_m': 0.0038497972830299227}",
+          "collision": {
+            "kind": "environment_collision",
+            "object": "milk",
+            "link": "left_inner_finger_pad",
+            "distance_m": 0.0038497972830299227
+          }
+        },
+        "without_all_neighbors": {
+          "passed": true
+        },
+        "without_cup": {
+          "passed": false,
+          "reason": "fine_validation_rejected: {'kind': 'environment_collision', 'object': 'milk', 'link': 'left_inner_finger_pad', 'distance_m': 0.0038497972830299227}",
+          "collision": {
+            "kind": "environment_collision",
+            "object": "milk",
+            "link": "left_inner_finger_pad",
+            "distance_m": 0.0038497972830299227
+          }
+        },
+        "without_milk": {
+          "passed": false,
+          "reason": "fine_validation_rejected: {'kind': 'environment_collision', 'object': 'cup', 'link': 'left_outer_finger', 'distance_m': 0.0037537910094302303}",
+          "collision": {
+            "kind": "environment_collision",
+            "object": "cup",
+            "link": "left_outer_finger",
+            "distance_m": 0.0037537910094302303
+          }
+        },
+        "without_pill": {
+          "passed": false,
+          "reason": "fine_validation_rejected: {'kind': 'environment_collision', 'object': 'milk', 'link': 'left_inner_finger_pad', 'distance_m': 0.0038497972830299227}",
+          "collision": {
+            "kind": "environment_collision",
+            "object": "milk",
+            "link": "left_inner_finger_pad",
+            "distance_m": 0.0038497972830299227
+          }
+        },
+        "without_lotion": {
+          "passed": false,
+          "reason": "fine_validation_rejected: {'kind': 'environment_collision', 'object': 'milk', 'link': 'left_inner_finger_pad', 'distance_m': 0.0038497972830299227}",
+          "collision": {
+            "kind": "environment_collision",
+            "object": "milk",
+            "link": "left_inner_finger_pad",
+            "distance_m": 0.0038497972830299227
+          }
+        }
+      }
+    }
+  ],
+  "scope": "Fixed-path clearance audit, without re-solving or replanning; retained table, pedestal, target and self collision in all conditions."
+}

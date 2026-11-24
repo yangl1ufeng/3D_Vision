@@ -1,0 +1,103 @@
+{
+  "status": "interrupted",
+  "goal_targets": [
+    "VE"
+  ],
+  "steps": [
+    {
+      "target": "cup",
+      "candidate_id": 66,
+      "drop_xy_robot_m": [
+        0.2,
+        -0.35
+      ],
+      "task_success": true,
+      "grasp_success": true,
+      "failure_stage": null,
+      "error": null,
+      "hold_min_lift_m": 0.14056333895805317,
+      "animation": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L2_multiview_20261121_200\\execution_01_cup\\pick_place.gif"
+    }
+  ],
+  "decisions": [
+    "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L2_multiview_20261121_200\\round_01\\decision.json"
+  ],
+  "candidate_selection": "unchanged GraspGen poses, score descending",
+  "collision_margin_m": 0.004,
+  "preview_physics_separate_from_execution": true,
+  "limitations": "Bounded greedy search, fixed-pose upright proxies, inactive objects static; no guarantee of globally minimal moves.",
+  "mapping": {
+    "passed": true,
+    "T_graspgen_base_simulation_tcp": [
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        -1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.2
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "official_collision_mesh_sha256": "553cbaa1383379bda82f72cd2328c70464b5395b239b0a1b97f1ed4da1303dbb",
+    "transformed_simulation_open_pad_centers_m": [
+      [
+        -0.06801731884479523,
+        2.9802322387695312e-08,
+        0.17696309089660645
+      ],
+      [
+        0.06801731139421463,
+        2.9802322387695312e-08,
+        0.17696309089660645
+      ]
+    ],
+    "official_mesh_open_pad_centers_m": [
+      [
+        -0.068017295,
+        5.4165000000000116e-05,
+        0.17696309999999998
+      ],
+      [
+        0.068017295,
+        -5.4165000000000116e-05,
+        0.17696309999999998
+      ]
+    ],
+    "pad_center_errors_m": [
+      5.413520369445567e-05,
+      5.419480556662915e-05
+    ],
+    "simulation_tcp_in_base_m": [
+      0.0,
+      7.450580596923828e-09,
+      0.19999998807907104
+    ],
+    "convention": "T_world_tcp = T_world_graspgen_base @ T_graspgen_base_simulation_tcp",
+    "limits": "Frame and open-pad landmarks verified; not proof of identical dynamics or all joint geometry."
+  },
+  "interruption_observed_date": "2026-11-23",
+  "reason": "Process no longer exists; last persisted execution is cup candidate 66. No final state or completed run was saved. Exact termination cause unknown.",
+  "completed_objects": [
+    "cup"
+  ],
+  "remaining_goals": [
+    "VE"
+  ],
+  "task_complete": false
+}

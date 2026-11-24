@@ -1,0 +1,85 @@
+{
+  "source": "Orbbec Gemini 2, repeated fixed-camera D2C aligned frames",
+  "color_shape": [
+    720,
+    1280,
+    3
+  ],
+  "depth_shape": [
+    720,
+    1280
+  ],
+  "depth_unit": "m",
+  "frames_requested": 20,
+  "capture_seconds": 2.280999999999949,
+  "quality": {
+    "frames_used": 20,
+    "valid_fraction": 0.9643326822916667,
+    "stable_pixel_fraction": 0.9041786024305556,
+    "per_frame_fraction_over_5cm": [
+      0.00953467169855182,
+      0.007528677350206768,
+      0.011832381072558268,
+      0.012900761044237591,
+      0.011156326558278704,
+      0.012328971265112863,
+      0.010112680350259985,
+      0.005821573496456908,
+      0.003432454204756401,
+      0.0025291932833571545,
+      0.0030307927579369866,
+      0.0030764774393666006,
+      0.0033411712446828543,
+      0.004092323000086942,
+      0.00302116990702422,
+      0.0028402029888491267,
+      0.0032286235048139466,
+      0.0032887236350168238,
+      0.005837053855081795,
+      0.007204823709957737
+    ],
+    "stationarity_warning": false,
+    "note": "Depth-change metric is a warning, not a camera-pose measurement."
+  },
+  "color_intrinsic": {
+    "fx": 690.8866577148438,
+    "fy": 690.5953369140625,
+    "cx": 644.2142944335938,
+    "cy": 358.5982360839844,
+    "width": 1280,
+    "height": 720
+  },
+  "aligned_depth_intrinsic": {
+    "fx": 690.8866577148438,
+    "fy": 690.5953369140625,
+    "cx": 644.2142944335938,
+    "cy": 358.5982360839844,
+    "width": 1280,
+    "height": 720
+  },
+  "color_distortion": {
+    "model": "OBCameraDistortionModel.BROWN_CONRADY_K6",
+    "k1": 47.97514343261719,
+    "k2": -100.48821258544922,
+    "k3": 114.12616729736328,
+    "k4": 47.80987548828125,
+    "k5": -100.19583129882812,
+    "k6": 114.5082778930664,
+    "p1": -0.00033206865191459656,
+    "p2": -0.00023953939671628177
+  },
+  "aligned_depth_distortion": {
+    "model": "OBCameraDistortionModel.BROWN_CONRADY_K6",
+    "k1": 0.0,
+    "k2": 0.0,
+    "k3": 0.0,
+    "k4": 0.0,
+    "k5": 0.0,
+    "k6": 0.0,
+    "p1": 0.0,
+    "p2": 0.0
+  },
+  "camera_pose_assumption": "Camera fixed and desk layout unchanged during burst",
+  "world_calibration_available": false,
+  "target_segmentation_available": false
+}
