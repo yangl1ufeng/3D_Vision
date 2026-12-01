@@ -1,0 +1,19 @@
+{
+  "source_sha256": {
+    "simulation/sequential_recovery.py": "94e7111440ab7e510d00aba7cc4188226081f65530751a7154932068f8ba2d05",
+    "simulation/planning.py": "59e471b844344c8fdb4f03a63f44c8a4f0b8b02bce4134f8a93d557ee42e6ca0",
+    "simulation/planned_demo.py": "840fdea7b6225b7099f72c4ebfc46b7691e825dab98b1f7cffa906864d56343b"
+  },
+  "protected_input_sha256": {
+    "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\reconstructed_scenes\\L2_multiview_20261120_v1\\scene.json": "f18280d039b29397ffdbf0f621223beffb4d710f0f066ebf01df1f2a8f13fb12",
+    "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L2_multiview_20261120_v2\\generated_candidates\\cup\\candidates\\candidates.npz": "269ab8c34734fef275943c0b996997086d2973087fe0fd994dc3c8c68d2fe810",
+    "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L2_multiview_20261120_v2\\generated_candidates\\milk\\candidates\\candidates.npz": "f9c59768040d2a55a0aff98ad3298e76dc451243fe98a8462ac2dac2bfdcc707",
+    "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L2_multiview_20261121_200\\generated_candidates\\VE\\candidates\\candidates.npz": "ee5406106a80298df1c00c3608f673e7047ad3638349f8600e9d2d234005f8bf"
+  },
+  "candidate_sources": [
+    "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L2_multiview_20261120_v2\\generated_candidates\\cup\\candidates\\candidates.npz",
+    "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L2_multiview_20261120_v2\\generated_candidates\\milk\\candidates\\candidates.npz",
+    "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\L2_multiview_20261121_200\\generated_candidates\\VE\\candidates\\candidates.npz"
+  ],
+  "selection_scope": "Replay of a specified, evidence-backed sequence; not a fresh automatic sequence search."
+}

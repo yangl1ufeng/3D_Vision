@@ -1,5 +1,7 @@
 # 桌面抓取仿真项目导航
 
+**图形化入口：[启动 Grasp Studio 本地工作台](launchers/start_grasp_studio.cmd)**。统一浏览采集与场景、旋转查看实测点云、选择抓取任务、跟踪运行日志和观看结果动画；[操作说明与当前范围](docs/current/GRASP_STUDIO.md)。
+
 当前新拍摄的 L1 已完成五件物品的首轮固定场景基线：cup、milk、pill 完成抓取搬运放置，lotion 和 VE 的失败记录已保留，见 [L1 基线结果](docs/current/BASELINE_L1_20261118.md)。本轮每目标一次固定种子推理，不代表真实机械臂总体成功率。前置处理见 [点云与场景重建](docs/current/SCENE_RECONSTRUCTION.md)。此前另一批数据的两视角实验见 [两视角记录](docs/current/TWO_VIEW_DESK.md)。
 
 ## 按用途查找
@@ -38,6 +40,7 @@ VE 未通过筛选的后续分析见 [多初值与障碍物诊断](docs/current/
 
 ## 启动
 
+- [Grasp Studio 本地工作台](launchers/start_grasp_studio.cmd)：[操作说明](docs/current/GRASP_STUDIO.md)
 - [自定义物品分割（新照片、数量不限）](launchers/start_object_segmentation.cmd)：[操作说明](docs/current/OBJECT_SEGMENTATION.md)
 - [自定义物品点云与场景重建](launchers/start_scene_reconstruction.cmd)：[操作说明与当前 L1 结果](docs/current/SCENE_RECONSTRUCTION.md)
 - [旋转查看已重建的实测点云](launchers/start_reconstructed_pointcloud.cmd)

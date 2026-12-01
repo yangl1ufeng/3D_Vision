@@ -4,6 +4,7 @@
 
 ## 常用入口
 
+- [Grasp Studio 本地工作台](projects/graspgen_feasibility/launchers/start_grasp_studio.cmd)：[界面与使用说明](projects/graspgen_feasibility/docs/current/GRASP_STUDIO.md)
 - [自定义物品分割](projects/graspgen_feasibility/launchers/start_object_segmentation.cmd)
 - [新 L2 双视角自动抓取](projects/graspgen_feasibility/launchers/start_automatic_clearing_L2_multiview.cmd)
 - [复现新 L2 已验证的清障与 VE 抓取](projects/graspgen_feasibility/launchers/start_ve_recovery_L2_multiview.cmd)

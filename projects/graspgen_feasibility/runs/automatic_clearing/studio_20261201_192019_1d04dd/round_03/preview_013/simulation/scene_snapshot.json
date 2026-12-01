@@ -1,0 +1,237 @@
+{
+  "version": 1,
+  "scene_id": "L2_multiview_20261120",
+  "geometry_path": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\reconstructed_scenes\\L2_multiview_20261120_v1\\geometry.json",
+  "pointcloud_path": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\reconstructed_scenes\\L2_multiview_20261120_v1\\objects_measured.ply",
+  "target": "lotion",
+  "table_to_robot_translation_m": [
+    0.55,
+    0,
+    0
+  ],
+  "drop_xy_robot_m": [
+    0.2,
+    0.25
+  ],
+  "table": {
+    "center_robot_m": [
+      0.55,
+      0,
+      -0.04
+    ],
+    "half_extents_m": [
+      0.45,
+      0.45,
+      0.04
+    ]
+  },
+  "pedestal": {
+    "center_robot_m": [
+      0,
+      0,
+      -0.04
+    ],
+    "half_extents_m": [
+      0.14,
+      0.16,
+      0.04
+    ]
+  },
+  "target_physics": {
+    "mass_kg": 0.09,
+    "lateral_friction": 1.2
+  },
+  "reconstruction_assumptions": [
+    "Upright supported objects; assumed mass and friction; virtual robot and rectangular table.",
+    "No hidden-surface completion for inference; parametric collision geometry only."
+  ],
+  "geometry": {
+    "objects": {
+      "cup": {
+        "shape": "solid_cylinder_proxy",
+        "center_table_m": [
+          -0.33838144448963303,
+          -0.34474276409443233,
+          0.06960439450787452
+        ],
+        "radius_m": 0.040698997623419074,
+        "height_m": 0.13923076162704495,
+        "visual_label": 1,
+        "grasp_points_proxy_crop": false,
+        "measured_surface_points": 5522,
+        "support_assumption": "upright and directly resting on tabletop",
+        "collision_note": "Robust lateral cylinder; unseen surface, lid steps and interior are approximated",
+        "fit": {
+          "lateral_points": 2538,
+          "lateral_support_within_5mm": 0.9897557131599685,
+          "lateral_arc_deg": 210.86941744805708,
+          "radial_error_p50_p95_m": [
+            0.0005976677344197365,
+            0.002825785095969663
+          ]
+        },
+        "mask_paths": [
+          "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\interactive_segmentation\\L2-V1\\20261120_142521_481035\\cup_mask.png",
+          "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\interactive_segmentation\\L2-V2\\20261120_142743_889622\\cup_mask.png"
+        ],
+        "mask_sha256s": [
+          "2f69453d9924fd797513d445fdf157c53497e67a4de22b03159e3fee9798545c",
+          "08509e9eb65489c0cc75e24b268269c2ea451c4d566c942541434e2250686f0f"
+        ],
+        "yaw_table_rad": -0.21117934388286835
+      },
+      "lotion": {
+        "shape": "solid_cylinder_proxy",
+        "center_table_m": [
+          -0.013192236142256286,
+          -0.01606176896285342,
+          0.044595336476188914
+        ],
+        "radius_m": 0.01548604121309888,
+        "height_m": 0.08919067295237783,
+        "visual_label": 2,
+        "grasp_points_proxy_crop": false,
+        "measured_surface_points": 775,
+        "support_assumption": "upright and directly resting on tabletop",
+        "collision_note": "Robust lateral cylinder; unseen surface, lid steps and interior are approximated",
+        "fit": {
+          "lateral_points": 451,
+          "lateral_support_within_5mm": 0.9046563192904656,
+          "lateral_arc_deg": 177.10614142402474,
+          "radial_error_p50_p95_m": [
+            0.001034792121463032,
+            0.005547301754066528
+          ]
+        },
+        "mask_paths": [
+          "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\interactive_segmentation\\L2-V1\\20261120_142521_481035\\lotion_mask.png",
+          "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\interactive_segmentation\\L2-V2\\20261120_142743_889622\\lotion_mask.png"
+        ],
+        "mask_sha256s": [
+          "ca2873ef9e5363460ff070d4777570fd643ffe4295105ed7d2f253da25090753",
+          "a0b2a8d8799dd89b7af62fed5c0de36ad1765987a55a22904bbb31e8f79250ad"
+        ],
+        "yaw_table_rad": 0.0
+      },
+      "milk": {
+        "shape": "solid_cylinder_proxy",
+        "center_table_m": [
+          0.10073823134268267,
+          0.24817383219100128,
+          0.05080245776905782
+        ],
+        "radius_m": 0.014920048700436762,
+        "height_m": 0.10162421918283536,
+        "visual_label": 3,
+        "grasp_points_proxy_crop": false,
+        "measured_surface_points": 1290,
+        "support_assumption": "upright and directly resting on tabletop",
+        "collision_note": "Robust lateral cylinder; unseen surface, lid steps and interior are approximated",
+        "fit": {
+          "lateral_points": 611,
+          "lateral_support_within_5mm": 1.0,
+          "lateral_arc_deg": 175.34300370353492,
+          "radial_error_p50_p95_m": [
+            0.0007038311823664208,
+            0.002082201193167191
+          ]
+        },
+        "mask_paths": [
+          "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\interactive_segmentation\\L2-V1\\20261120_142521_481035\\milk_mask.png",
+          "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\interactive_segmentation\\L2-V2\\20261120_142743_889622\\milk_mask.png"
+        ],
+        "mask_sha256s": [
+          "f7fb436f6dfe29f682959bf6c7386fc21bb0886ea2bbc1f3fabb3422219b51c3",
+          "ef73b18fa932f8f5deb3f315c9254df717987ea48bc2f58afa4a67e07776b973"
+        ],
+        "yaw_table_rad": 0.013073248296201004
+      },
+      "pill": {
+        "shape": "solid_cylinder_proxy",
+        "center_table_m": [
+          0.025321607693755688,
+          -0.025161987323112634,
+          0.046887979013838434
+        ],
+        "radius_m": 0.017699432747363904,
+        "height_m": 0.09377595802767687,
+        "visual_label": 4,
+        "grasp_points_proxy_crop": false,
+        "measured_surface_points": 2059,
+        "support_assumption": "upright and directly resting on tabletop",
+        "collision_note": "Robust lateral cylinder; unseen surface, lid steps and interior are approximated",
+        "fit": {
+          "lateral_points": 824,
+          "lateral_support_within_5mm": 0.9733009708737864,
+          "lateral_arc_deg": 251.70469781763435,
+          "radial_error_p50_p95_m": [
+            0.001265343134381907,
+            0.004651302509801628
+          ]
+        },
+        "mask_paths": [
+          "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\interactive_segmentation\\L2-V1\\20261120_142521_481035\\pill_mask.png",
+          "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\interactive_segmentation\\L2-V2\\20261120_142743_889622\\pill_mask.png"
+        ],
+        "mask_sha256s": [
+          "0c82195159b94722450fc6d292ccff2371506f3e79318bddbb3a2fc15117069f",
+          "b2252a41920d81a1d04c0b308ae9d9ffe70a48a2d69de7fa58515dfaeb16d936"
+        ],
+        "yaw_table_rad": 0.0
+      },
+      "VE": {
+        "shape": "solid_cylinder_proxy",
+        "center_table_m": [
+          -0.05720530047618472,
+          0.011643444634845164,
+          0.02481645510087948
+        ],
+        "radius_m": 0.030022554245718588,
+        "height_m": 0.04963291020175896,
+        "visual_label": 5,
+        "grasp_points_proxy_crop": false,
+        "measured_surface_points": 2011,
+        "support_assumption": "upright and directly resting on tabletop",
+        "collision_note": "Robust lateral cylinder; unseen surface, lid steps and interior are approximated",
+        "fit": {
+          "lateral_points": 571,
+          "lateral_support_within_5mm": 0.9019264448336253,
+          "lateral_arc_deg": 233.6407743984453,
+          "radial_error_p50_p95_m": [
+            0.001652733102918899,
+            0.013948812971688929
+          ]
+        },
+        "mask_paths": [
+          "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\interactive_segmentation\\L2-V1\\20261120_142521_481035\\VE_mask.png",
+          "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\interactive_segmentation\\L2-V2\\20261120_142743_889622\\VE_mask.png"
+        ],
+        "mask_sha256s": [
+          "c53c182d4803a7829edb0a066ba7b66eed9c1046164caad3cb42af97730297b9",
+          "0e67ff50b38ccc27e8481e895c3c959d57cde543867b9d040738718ddebc38a3"
+        ],
+        "yaw_table_rad": 0.0
+      }
+    },
+    "registration": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\reconstructed_scenes\\L2_multiview_20261120_v1\\registration.json",
+    "segmentation_views": [
+      {
+        "path": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\interactive_segmentation\\L2-V1\\20261120_142521_481035\\segmentation.json",
+        "sha256": "67ea3e97594e661aa91c1fde43ee5bff5f3e5ff61ff0a3fd921cf385b7e262d8"
+      },
+      {
+        "path": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\interactive_segmentation\\L2-V2\\20261120_142743_889622\\segmentation.json",
+        "sha256": "8c5636ef165c5032c2008e149cb15166d32ef52803b65281e65aa7aa2d62c30d"
+      }
+    ],
+    "fusion_report": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\reconstructed_scenes\\L2_multiview_20261120_v1\\fusion_report.json",
+    "fusion_report_sha256": "c090d32e138f3a66736b6c2330997e55aa9b415ae5d2555302660287068b395b",
+    "frame": "first-view tabletop metres z up",
+    "table": {
+      "shape": "plane",
+      "z_m": 0
+    },
+    "limitations": "Rejected incoming object views use first view only; robust cylinders approximate unseen geometry; background not modeled"
+  },
+  "pointcloud_sha256": "ec36b1aaf410158e7cbfd4cf804595e9b35e23658a409c8f9d4cbfdb98cf181e"
+}

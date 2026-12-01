@@ -1,0 +1,178 @@
+{
+  "status": "success",
+  "continuous_physics_client": true,
+  "objects_removed": false,
+  "steps": [
+    {
+      "target": "cup",
+      "candidate_id": 38,
+      "task_success": true,
+      "grasp_success": true,
+      "failure_stage": null,
+      "error": null,
+      "animation": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\ve_recovery\\studio_20261201_161549_8da4bb\\01_cup\\pick_place.gif"
+    },
+    {
+      "target": "milk",
+      "candidate_id": 33,
+      "task_success": true,
+      "grasp_success": true,
+      "failure_stage": null,
+      "error": null,
+      "animation": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\ve_recovery\\studio_20261201_161549_8da4bb\\02_milk\\pick_place.gif"
+    },
+    {
+      "target": "VE",
+      "candidate_id": 190,
+      "task_success": true,
+      "grasp_success": true,
+      "failure_stage": null,
+      "error": null,
+      "animation": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\ve_recovery\\studio_20261201_161549_8da4bb\\03_VE\\pick_place.gif"
+    }
+  ],
+  "settings": {
+    "collision_margin_m": 0.004,
+    "position_tolerance_m": 0.002,
+    "angle_tolerance_deg": 2,
+    "ik_initializations": 33,
+    "retreat": "vertical 0.12 m"
+  },
+  "limitations": "Non-active objects are static, as in baseline. All original objects retained with current poses. Simplified cylinder geometry and assumed friction/mass.",
+  "mapping": {
+    "passed": true,
+    "T_graspgen_base_simulation_tcp": [
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        -1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.2
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "official_collision_mesh_sha256": "553cbaa1383379bda82f72cd2328c70464b5395b239b0a1b97f1ed4da1303dbb",
+    "transformed_simulation_open_pad_centers_m": [
+      [
+        -0.06801731884479523,
+        2.9802322387695312e-08,
+        0.17696309089660645
+      ],
+      [
+        0.06801731139421463,
+        2.9802322387695312e-08,
+        0.17696309089660645
+      ]
+    ],
+    "official_mesh_open_pad_centers_m": [
+      [
+        -0.068017295,
+        5.4165000000000116e-05,
+        0.17696309999999998
+      ],
+      [
+        0.068017295,
+        -5.4165000000000116e-05,
+        0.17696309999999998
+      ]
+    ],
+    "pad_center_errors_m": [
+      5.413520369445567e-05,
+      5.419480556662915e-05
+    ],
+    "simulation_tcp_in_base_m": [
+      0.0,
+      7.450580596923828e-09,
+      0.19999998807907104
+    ],
+    "convention": "T_world_tcp = T_world_graspgen_base @ T_graspgen_base_simulation_tcp",
+    "limits": "Frame and open-pad landmarks verified; not proof of identical dynamics or all joint geometry."
+  },
+  "baseline_candidates_unchanged": true,
+  "elapsed_seconds": 67.92955849999998,
+  "fallback_ik_events": [],
+  "final_physical_poses": {
+    "cup": [
+      [
+        0.21161855551036698,
+        -0.34474276409443233,
+        0.06960439450787452
+      ],
+      [
+        4.3792618040950935e-06,
+        -4.456825789543957e-05,
+        -0.10539357443322543,
+        0.9944305870510423
+      ]
+    ],
+    "lotion": [
+      [
+        0.5368077638577438,
+        -0.01606176896285342,
+        0.044595336476188914
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "milk": [
+      [
+        0.6507382313426827,
+        0.24817383219100128,
+        0.05080245776905782
+      ],
+      [
+        -8.251862697122496e-05,
+        7.355232364931665e-05,
+        0.00653658363731313,
+        0.999978630199208
+      ]
+    ],
+    "pill": [
+      [
+        0.5753216076937557,
+        -0.025161987323112634,
+        0.046887979013838434
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "VE": [
+      [
+        0.5045208765423456,
+        0.3057255251008911,
+        0.02480584115336817
+      ],
+      [
+        -3.634476872225732e-05,
+        1.4661349496383084e-06,
+        0.24199222069243193,
+        0.9702781888722706
+      ]
+    ]
+  },
+  "animation": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\ve_recovery\\studio_20261201_161549_8da4bb\\sequence.gif"
+}

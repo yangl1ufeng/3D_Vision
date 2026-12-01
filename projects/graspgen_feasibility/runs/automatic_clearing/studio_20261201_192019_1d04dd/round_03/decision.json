@@ -1,0 +1,743 @@
+{
+  "round": 3,
+  "ranked_actions": [
+    {
+      "target": "VE",
+      "reason": "direct_goal",
+      "unlocks": []
+    },
+    {
+      "target": "pill",
+      "reason": "clear_blocker",
+      "unlocks": [
+        {
+          "target": "VE",
+          "candidate_id": 33,
+          "blockers": [
+            "pill"
+          ]
+        }
+      ]
+    },
+    {
+      "target": "lotion",
+      "reason": "clear_blocker",
+      "unlocks": [
+        {
+          "target": "VE",
+          "candidate_id": 9,
+          "blockers": [
+            "lotion"
+          ]
+        }
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "target": "VE",
+      "candidate_id": 11,
+      "drop_xy_robot_m": [
+        0.5,
+        0.31
+      ],
+      "task_success": false,
+      "failure_stage": "lift",
+      "error": "PlanningError: fine_validation_rejected: {'kind': 'environment_collision', 'object': 'pill', 'link': 'right_inner_knuckle', 'distance_m': 0.0007349907260626402}",
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\studio_20261201_192019_1d04dd\\round_03\\preview_001\\preview_result.json"
+    },
+    {
+      "target": "VE",
+      "candidate_id": 38,
+      "drop_xy_robot_m": [
+        0.5,
+        0.31
+      ],
+      "task_success": false,
+      "failure_stage": "lift",
+      "error": "PlanningError: fine_validation_rejected: {'kind': 'environment_collision', 'object': 'pill', 'link': 'right_inner_finger_pad', 'distance_m': 0.0014616342050377388}",
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\studio_20261201_192019_1d04dd\\round_03\\preview_002\\preview_result.json"
+    },
+    {
+      "target": "VE",
+      "candidate_id": 9,
+      "drop_xy_robot_m": [
+        0.5,
+        0.31
+      ],
+      "task_success": false,
+      "failure_stage": "lift",
+      "error": "PlanningError: fine_validation_rejected: {'kind': 'payload_collision', 'object': 'lotion', 'distance_m': -4.79497422870229e-05}",
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\studio_20261201_192019_1d04dd\\round_03\\preview_003\\preview_result.json"
+    },
+    {
+      "target": "pill",
+      "candidate_id": 36,
+      "drop_xy_robot_m": [
+        0.2,
+        0.25
+      ],
+      "task_success": false,
+      "failure_stage": "lift",
+      "error": "PlanningError: fine_validation_rejected: {'kind': 'environment_collision', 'object': 'lotion', 'link': 'right_inner_finger_pad', 'distance_m': 0.00014516669948338827}",
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\studio_20261201_192019_1d04dd\\round_03\\preview_004\\preview_result.json"
+    },
+    {
+      "target": "pill",
+      "candidate_id": 57,
+      "drop_xy_robot_m": [
+        0.2,
+        0.25
+      ],
+      "task_success": false,
+      "failure_stage": "lift",
+      "error": "PlanningError: fine_validation_rejected: {'kind': 'environment_collision', 'object': 'lotion', 'link': 'left_inner_finger_pad', 'distance_m': -6.870726449976854e-05}",
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\studio_20261201_192019_1d04dd\\round_03\\preview_005\\preview_result.json"
+    },
+    {
+      "target": "pill",
+      "candidate_id": 48,
+      "drop_xy_robot_m": [
+        0.2,
+        0.25
+      ],
+      "task_success": false,
+      "failure_stage": "lift",
+      "error": "PlanningError: fine_validation_rejected: {'kind': 'environment_collision', 'object': 'lotion', 'link': 'right_inner_finger_pad', 'distance_m': -1.826576107471882e-05}",
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\studio_20261201_192019_1d04dd\\round_03\\preview_006\\preview_result.json"
+    },
+    {
+      "target": "pill",
+      "candidate_id": 9,
+      "drop_xy_robot_m": [
+        0.2,
+        0.25
+      ],
+      "task_success": false,
+      "failure_stage": "lift",
+      "error": "PlanningError: fine_validation_rejected: {'kind': 'environment_collision', 'object': 'lotion', 'link': 'right_inner_finger_pad', 'distance_m': 0.00013503381687530926}",
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\studio_20261201_192019_1d04dd\\round_03\\preview_007\\preview_result.json"
+    },
+    {
+      "target": "pill",
+      "candidate_id": 40,
+      "drop_xy_robot_m": [
+        0.2,
+        0.25
+      ],
+      "task_success": false,
+      "failure_stage": "lift",
+      "error": "PlanningError: fine_validation_rejected: {'kind': 'environment_collision', 'object': 'lotion', 'link': 'right_inner_finger_pad', 'distance_m': 0.003658257997352604}",
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\studio_20261201_192019_1d04dd\\round_03\\preview_008\\preview_result.json"
+    },
+    {
+      "target": "lotion",
+      "candidate_id": 33,
+      "drop_xy_robot_m": [
+        0.2,
+        0.25
+      ],
+      "task_success": false,
+      "failure_stage": "lift",
+      "error": "PlanningError: fine_validation_rejected: {'kind': 'environment_collision', 'object': 'pill', 'link': 'right_inner_finger_pad', 'distance_m': -3.790849563435053e-05}",
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\studio_20261201_192019_1d04dd\\round_03\\preview_009\\preview_result.json"
+    },
+    {
+      "target": "lotion",
+      "candidate_id": 48,
+      "drop_xy_robot_m": [
+        0.2,
+        0.25
+      ],
+      "task_success": false,
+      "failure_stage": "lift",
+      "error": "PlanningError: fine_validation_rejected: {'kind': 'environment_collision', 'object': 'pill', 'link': 'left_inner_finger_pad', 'distance_m': 0.00024185373939366976}",
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\studio_20261201_192019_1d04dd\\round_03\\preview_010\\preview_result.json"
+    },
+    {
+      "target": "lotion",
+      "candidate_id": 40,
+      "drop_xy_robot_m": [
+        0.2,
+        0.25
+      ],
+      "task_success": false,
+      "failure_stage": "lift",
+      "error": "PlanningError: fine_validation_rejected: {'kind': 'environment_collision', 'object': 'pill', 'link': 'left_inner_finger_pad', 'distance_m': 0.00034144957344807523}",
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\studio_20261201_192019_1d04dd\\round_03\\preview_011\\preview_result.json"
+    },
+    {
+      "target": "lotion",
+      "candidate_id": 9,
+      "drop_xy_robot_m": [
+        0.2,
+        0.25
+      ],
+      "task_success": false,
+      "failure_stage": "lift",
+      "error": "PlanningError: fine_validation_rejected: {'kind': 'environment_collision', 'object': 'pill', 'link': 'left_inner_finger_pad', 'distance_m': -4.4068620580871385e-05}",
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\studio_20261201_192019_1d04dd\\round_03\\preview_012\\preview_result.json"
+    },
+    {
+      "target": "lotion",
+      "candidate_id": 38,
+      "drop_xy_robot_m": [
+        0.2,
+        0.25
+      ],
+      "task_success": false,
+      "failure_stage": "lift",
+      "error": "PlanningError: fine_validation_rejected: {'kind': 'environment_collision', 'object': 'pill', 'link': 'right_inner_finger_pad', 'distance_m': -1.5636974409928475e-05}",
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\studio_20261201_192019_1d04dd\\round_03\\preview_013\\preview_result.json"
+    }
+  ],
+  "parking_candidates": {
+    "VE": [
+      {
+        "xy": [
+          0.5,
+          0.31
+        ],
+        "score": 0,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {}
+      }
+    ],
+    "pill": [
+      {
+        "xy": [
+          0.2,
+          0.25
+        ],
+        "score": 0.07565193692419425,
+        "minimum_gap_m": 0.329826133853497,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      },
+      {
+        "xy": [
+          0.35,
+          0.25
+        ],
+        "score": 0.06903621323375668,
+        "minimum_gap_m": 0.2301344034276505,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      },
+      {
+        "xy": [
+          0.65,
+          -0.35
+        ],
+        "score": 0.05926620564466152,
+        "minimum_gap_m": 0.3194151846763341,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      },
+      {
+        "xy": [
+          0.8,
+          -0.35
+        ],
+        "score": 0.05522807435555706,
+        "minimum_gap_m": 0.39200259656101816,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      },
+      {
+        "xy": [
+          0.5,
+          -0.2
+        ],
+        "score": 0.025712874489027718,
+        "minimum_gap_m": 0.15439939834346833,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      },
+      {
+        "xy": [
+          0.5,
+          -0.35
+        ],
+        "score": 0.023535752263747003,
+        "minimum_gap_m": 0.23003093022777685,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      },
+      {
+        "xy": [
+          0.8,
+          -0.2
+        ],
+        "score": 0.018136786767580668,
+        "minimum_gap_m": 0.287911748080831,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      },
+      {
+        "xy": [
+          0.8,
+          -0.05
+        ],
+        "score": 0.004757460789318768,
+        "minimum_gap_m": 0.23218588223965902,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      },
+      {
+        "xy": [
+          0.65,
+          -0.2
+        ],
+        "score": 0.0034914735880704206,
+        "minimum_gap_m": 0.18279080983004745,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      },
+      {
+        "xy": [
+          0.65,
+          0.1
+        ],
+        "score": -0.002650121969546497,
+        "minimum_gap_m": 0.11555618973907919,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      },
+      {
+        "xy": [
+          0.2,
+          0.1
+        ],
+        "score": -0.026283096665578744,
+        "minimum_gap_m": 0.25811394442315405,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      },
+      {
+        "xy": [
+          0.8,
+          0.1
+        ],
+        "score": -0.0440162689642359,
+        "minimum_gap_m": 0.17770065579273447,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      },
+      {
+        "xy": [
+          0.35,
+          0.1
+        ],
+        "score": -0.05734765206210525,
+        "minimum_gap_m": 0.12019825326428601,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      },
+      {
+        "xy": [
+          0.2,
+          -0.05
+        ],
+        "score": -0.0652925355668439,
+        "minimum_gap_m": 0.23657324253726705,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      },
+      {
+        "xy": [
+          0.35,
+          -0.2
+        ],
+        "score": -0.06794351768097684,
+        "minimum_gap_m": 0.14185114375294364,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      },
+      {
+        "xy": [
+          0.35,
+          -0.05
+        ],
+        "score": -0.08594012679275889,
+        "minimum_gap_m": 0.10781013341471593,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      },
+      {
+        "xy": [
+          0.8,
+          0.25
+        ],
+        "score": -0.13330847261506476,
+        "minimum_gap_m": 0.11665345806762906,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      },
+      {
+        "xy": [
+          0.35,
+          -0.35
+        ],
+        "score": -0.14228557363657293,
+        "minimum_gap_m": 0.08008284167856014,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      },
+      {
+        "xy": [
+          0.2,
+          -0.2
+        ],
+        "score": -0.2123185562698322,
+        "minimum_gap_m": 0.08680989786779969,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      }
+    ],
+    "lotion": [
+      {
+        "xy": [
+          0.2,
+          0.25
+        ],
+        "score": 0.08690626369505486,
+        "minimum_gap_m": 0.33203952538776205,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      },
+      {
+        "xy": [
+          0.35,
+          0.25
+        ],
+        "score": 0.07888759838796454,
+        "minimum_gap_m": 0.23234779496191554,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      },
+      {
+        "xy": [
+          0.65,
+          -0.35
+        ],
+        "score": 0.035154833713157044,
+        "minimum_gap_m": 0.30012608713113054,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      },
+      {
+        "xy": [
+          0.5,
+          -0.2
+        ],
+        "score": 0.029197364808217538,
+        "minimum_gap_m": 0.1571869905988202,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      },
+      {
+        "xy": [
+          0.5,
+          -0.35
+        ],
+        "score": 0.025123048703524567,
+        "minimum_gap_m": 0.23224432176204188,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      },
+      {
+        "xy": [
+          0.8,
+          -0.35
+        ],
+        "score": 0.017453608761957742,
+        "minimum_gap_m": 0.3617830240861387,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      },
+      {
+        "xy": [
+          0.65,
+          0.1
+        ],
+        "score": -0.009737129396477757,
+        "minimum_gap_m": 0.1125622030300002,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      },
+      {
+        "xy": [
+          0.2,
+          0.1
+        ],
+        "score": -0.014220450993712892,
+        "minimum_gap_m": 0.2603273359574191,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      },
+      {
+        "xy": [
+          0.8,
+          -0.2
+        ],
+        "score": -0.027371550239459877,
+        "minimum_gap_m": 0.25150507847519854,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      },
+      {
+        "xy": [
+          0.65,
+          -0.2
+        ],
+        "score": -0.0288302666137868,
+        "minimum_gap_m": 0.15693341766856167,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      },
+      {
+        "xy": [
+          0.8,
+          -0.05
+        ],
+        "score": -0.04439781681307145,
+        "minimum_gap_m": 0.19286166015774683,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      },
+      {
+        "xy": [
+          0.35,
+          0.1
+        ],
+        "score": -0.04567813781423344,
+        "minimum_gap_m": 0.12241164479855104,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      },
+      {
+        "xy": [
+          0.8,
+          0.1
+        ],
+        "score": -0.04941737849708691,
+        "minimum_gap_m": 0.1799140473269995,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      },
+      {
+        "xy": [
+          0.2,
+          -0.05
+        ],
+        "score": -0.05367183253145531,
+        "minimum_gap_m": 0.23878663407153208,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      },
+      {
+        "xy": [
+          0.35,
+          -0.2
+        ],
+        "score": -0.059971727742711284,
+        "minimum_gap_m": 0.14406453528720867,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      },
+      {
+        "xy": [
+          0.35,
+          -0.05
+        ],
+        "score": -0.07452151756289135,
+        "minimum_gap_m": 0.11002352494898096,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      },
+      {
+        "xy": [
+          0.8,
+          0.25
+        ],
+        "score": -0.13584656745020415,
+        "minimum_gap_m": 0.11886684960189409,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      },
+      {
+        "xy": [
+          0.35,
+          -0.35
+        ],
+        "score": -0.13689800989858059,
+        "minimum_gap_m": 0.08229623321282517,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      },
+      {
+        "xy": [
+          0.2,
+          -0.2
+        ],
+        "score": -0.20253382612588425,
+        "minimum_gap_m": 0.08902328940206472,
+        "preserves_goal_path": true,
+        "goal_path_evidence": {
+          "VE": [
+            11
+          ]
+        }
+      }
+    ]
+  }
+}

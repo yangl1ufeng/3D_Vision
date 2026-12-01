@@ -1,0 +1,30 @@
+{
+  "source_ply": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\reconstructed_scenes\\L2_multiview_20261120_v1\\objects_measured.ply",
+  "source_ply_sha256": "ec36b1aaf410158e7cbfd4cf804595e9b35e23658a409c8f9d4cbfdb98cf181e",
+  "geometry_source": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\reconstructed_scenes\\L2_multiview_20261120_v1\\geometry.json",
+  "scene_fingerprint": "968154b54ace78b15006a5b40e6bcfee15d9b7acc522508705a7d892aca473b1",
+  "target": "milk",
+  "scene_snapshot": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\automatic_clearing\\studio_20261201_192019_1d04dd\\generated_candidates\\milk\\input\\scene_snapshot.json",
+  "input_points_sha256": "e3c7dc3c32ededcff21ef4855626bf79310d9f85d7e238ef75cdf7ca9e390d72",
+  "points": 1290,
+  "virtual_table_translation_m": [
+    0.55,
+    0.0,
+    0.0
+  ],
+  "frame": "virtual robot base, metres",
+  "segmentation": "SAM2 named multi-view masks with selectively fused measured depth; no collision-proxy crop",
+  "target_observation": null,
+  "unseen_surfaces_completed": false,
+  "segmentation_views": [
+    {
+      "path": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\interactive_segmentation\\L2-V1\\20261120_142521_481035\\segmentation.json",
+      "sha256": "67ea3e97594e661aa91c1fde43ee5bff5f3e5ff61ff0a3fd921cf385b7e262d8"
+    },
+    {
+      "path": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\interactive_segmentation\\L2-V2\\20261120_142743_889622\\segmentation.json",
+      "sha256": "8c5636ef165c5032c2008e149cb15166d32ef52803b65281e65aa7aa2d62c30d"
+    }
+  ],
+  "fusion_report_sha256": "c090d32e138f3a66736b6c2330997e55aa9b415ae5d2555302660287068b395b"
+}
