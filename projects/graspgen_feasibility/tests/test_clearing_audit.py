@@ -6,7 +6,7 @@ import unittest
 
 import numpy as np
 
-from simulation.audit_automatic_clearing import audit
+from simulation.audit_automatic_clearing import audit, audit_lookahead
 from simulation.graspgen_bridge import T_G_TCP
 from simulation.scene_spec import digest
 
@@ -100,6 +100,54 @@ class ClearingAuditTests(unittest.TestCase):
         self.summary.update(status='success', goal_targets=['clearer'], remaining_goals=[])
         self.save_summary()
         self.assertTrue(audit(self.root)['task_complete'])
+
+    def test_lookahead_checks_attained_branch_state_and_goal_completion(self):
+        initial={'poses':{'clearer':[[0,0,0],[0,0,0,1]],'goal':[[1,0,0],[0,0,0,1]]},'joints':[]}
+        state=json.loads(json.dumps(initial))
+        attempts=[];plan=[];prefix=[]
+        for index,name in enumerate(('clearer','goal'),1):
+            folder=self.root/f'branch_{index}'
+            setting={'target':name,'drop_xy_robot_m':[.2,.2]}
+            write(folder/'request.json',{'state':state,'setting':setting,'candidate':{'candidate_id':0}})
+            state=json.loads(json.dumps(state));state['poses'][name][0]=[.2,.2,0]
+            write(folder/'preview_result.json',{'task_success':True,'disposable_preview_only':True,
+                                                'physical_poses_after':state['poses'],'final_state':state})
+            attempts.append(dict(parent=prefix.copy(),target=name,candidate_id=0,
+                                 drop_xy_robot_m=[.2,.2],task_success=True,result=str(folder/'preview_result.json')))
+            prefix.append(dict(target=name,candidate_id=0,drop_xy_robot_m=[.2,.2]))
+            plan.append({'setting':setting,'candidate':{'candidate_id':0}})
+        selected={'plan':plan}
+        report={'attempts':attempts,'budget_previews':2,'selected_plan':selected,'complete_plans':[selected]}
+        write(self.root/'lookahead.json',report)
+        decision={'lookahead':str(self.root/'lookahead.json'),'attempts':attempts,
+                  'selected':{'setting':plan[0]['setting'],'candidate_id':0}}
+        audit_lookahead(decision,['goal'],[],initial['poses'])
+        with self.assertRaises(AssertionError):
+            audit_lookahead(decision,['another_goal'],[],initial['poses'])
+        request=json.loads((self.root/'branch_2/request.json').read_text())
+        request['state']['poses']['clearer'][0][0]=9.
+        write(self.root/'branch_2/request.json',request)
+        with self.assertRaisesRegex(AssertionError,'state discontinuity'):
+            audit_lookahead(decision,['goal'],[],initial['poses'])
+
+    def test_lookahead_can_stop_after_successful_preview_without_executing(self):
+        # A complete clearing action is not a complete goal plan.
+        state=self.summary['final_state']
+        folder=self.root/'terminal'
+        setting={'target':'goal','drop_xy_robot_m':[.2,.2]}
+        write(folder/'request.json',{'state':state,'setting':setting,'candidate':{'candidate_id':0}})
+        write(folder/'preview_result.json',{'task_success':True,'disposable_preview_only':True,
+                                           'physical_poses_after':state['poses'],'final_state':state})
+        attempt=dict(parent=[],target='goal',candidate_id=0,drop_xy_robot_m=[.2,.2],task_success=True,
+                     result=str(folder/'preview_result.json'))
+        write(folder/'lookahead.json',dict(attempts=[attempt],budget_previews=1,selected_plan=None,complete_plans=[]))
+        decision=dict(lookahead=str(folder/'lookahead.json'),attempts=[attempt])
+        # The remaining goal here is a different object, so this is just an
+        # intermediate successful action on an incomplete search branch.
+        audit_lookahead(decision,['other_goal'],[],state['poses'])
+        decision['selected']={'setting':setting,'candidate_id':0}
+        with self.assertRaises(AssertionError):
+            audit_lookahead(decision,['other_goal'],[],state['poses'])
 
 
 if __name__ == '__main__':

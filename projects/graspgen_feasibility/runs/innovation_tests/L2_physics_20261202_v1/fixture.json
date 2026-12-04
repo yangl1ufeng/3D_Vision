@@ -1,0 +1,23 @@
+{
+  "candidate_ids": {
+    "cup": [
+      38
+    ],
+    "milk": [
+      33
+    ],
+    "VE": [
+      67,
+      190
+    ],
+    "lotion": [],
+    "pill": []
+  },
+  "scope": "Historical known candidates plus a failed alternative; integration regression only, not search success rate.",
+  "source_sha256": {
+    "simulation/automatic_clearing.py": "c12fc3b27068d2fc1cbc39dcfdc527c8bb62ad08bd333a1c5be93378cf1e8d9f",
+    "simulation/observation_ranking.py": "9120ced860307f43a054605002bfff7f3e343cdc72f27878f2ccb47facf7a358",
+    "simulation/clearing_lookahead.py": "269ccb2aa737fa73e1ba154ed3784696fd22d6efbd0e04e1abe1984702335906",
+    "simulation/sequential_recovery.py": "94e7111440ab7e510d00aba7cc4188226081f65530751a7154932068f8ba2d05"
+  }
+}

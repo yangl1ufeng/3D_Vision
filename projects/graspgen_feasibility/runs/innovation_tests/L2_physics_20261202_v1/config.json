@@ -1,0 +1,30 @@
+{
+  "scene": "runs/reconstructed_scenes/L2_multiview_20261120_v1/scene.json",
+  "goal_targets": [
+    "VE"
+  ],
+  "candidate_root": "runs/automatic_clearing/L2_multiview_20261121_200/generated_candidates",
+  "candidate_count": 200,
+  "parking_grid_m": 0.15,
+  "parking_clearance_m": 0.05,
+  "max_parking_positions": 20,
+  "max_previews_per_round": 60,
+  "preview_timeout_seconds": 180,
+  "max_moves": 5,
+  "observation_ranking": {
+    "enabled": true,
+    "surface_tolerance_m": 0.008,
+    "contact_weight": 0.35,
+    "approach_weight": 0.15
+  },
+  "lookahead": {
+    "enabled": true,
+    "beam_width": 2,
+    "max_clear_moves": 2,
+    "candidate_limit": 200,
+    "parking_limit": 2,
+    "max_successors_per_node": 2,
+    "max_trials_per_node": 6,
+    "max_seconds": 600
+  }
+}

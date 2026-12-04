@@ -14,6 +14,46 @@ def read(path):
     return json.loads(Path(path).read_text(encoding='utf-8'))
 
 
+def audit_lookahead(decision,goals,completed,root_poses):
+    """Verify disposable branch continuity, not just successful action counts."""
+    report=read(decision['lookahead'])
+    attempts=report['attempts']
+    assert attempts==decision['attempts']
+    assert len(attempts)<=report['budget_previews']
+    branches={}
+    for attempt in attempts:
+        result_path=Path(attempt['result'])
+        result=read(result_path)
+        request=read(result_path.parent/'request.json')
+        prefix=tuple((r['target'],r['candidate_id'],tuple(r['drop_xy_robot_m'])) for r in attempt['parent'])
+        if prefix:
+            assert prefix in branches, 'Lookahead branch has no successful parent'
+            assert request['state']==branches[prefix], 'Lookahead branch state discontinuity'
+        else:
+            assert request['state']['poses']==root_poses, 'Preview root differs from execution world'
+        assert bool(result['task_success'])==attempt['task_success']
+        assert request['setting']=={'target':attempt['target'],'drop_xy_robot_m':attempt['drop_xy_robot_m']}
+        assert request['candidate']['candidate_id']==attempt['candidate_id']
+        if result['task_success']:
+            assert result['disposable_preview_only']
+            assert result['physical_poses_after']==result['final_state']['poses']
+            key=prefix+((attempt['target'],attempt['candidate_id'],tuple(attempt['drop_xy_robot_m'])),)
+            branches[key]=result['final_state']
+    selected=report['selected_plan']
+    if selected is None:
+        assert 'selected' not in decision
+        assert not report['complete_plans']
+        return
+    assert selected in report['complete_plans']
+    plan=selected['plan']
+    assert plan and set(goals)<=set(completed)|{r['setting']['target'] for r in plan}
+    key=tuple((r['setting']['target'],r['candidate']['candidate_id'],tuple(r['setting']['drop_xy_robot_m'])) for r in plan)
+    assert key in branches, 'Selected full plan lacks chained successful previews'
+    first=plan[0]
+    assert decision['selected']['setting']==first['setting']
+    assert decision['selected']['candidate_id']==first['candidate']['candidate_id']
+
+
 def audit(directory):
     directory=Path(directory).resolve()
     summary=read(directory/'summary.json')
@@ -37,6 +77,8 @@ def audit(directory):
         result=read(directory/f'execution_{index:02d}_{name}/result.json')
         decision=read(directory/f'round_{index:02d}/decision.json')
         selected=decision['selected']
+        if decision.get('lookahead'):
+            audit_lookahead(decision,summary['goal_targets'],[r['target'] for r in records],result['physical_poses_before'])
         assert selected['setting']['target']==name
         assert selected['candidate_id']==result['candidate_id']==entry['candidate_id']
         assert selected['setting']['drop_xy_robot_m']==result['drop_xy_robot_m']
@@ -81,11 +123,14 @@ def audit(directory):
         assert previous==summary['final_state']['poses'], 'Final state differs from last actual execution'
     if not task_complete and len(summary['decisions'])>len(records):
         terminal=read(summary['decisions'][-1])
-        assert 'selected' not in terminal and not any(r['task_success'] for r in terminal['attempts'])
-        for attempt in terminal['attempts']:
-            result_path=Path(attempt['result'])
-            assert not read(result_path)['task_success']
-            assert read(result_path.parent/'request.json')['state']==summary['final_state'], 'Failed preview changed execution state'
+        if terminal.get('lookahead'):
+            audit_lookahead(terminal,summary['goal_targets'],completed,summary['final_state']['poses'])
+        else:
+            assert 'selected' not in terminal and not any(r['task_success'] for r in terminal['attempts'])
+            for attempt in terminal['attempts']:
+                result_path=Path(attempt['result'])
+                assert not read(result_path)['task_success']
+                assert read(result_path.parent/'request.json')['state']==summary['final_state'], 'Failed preview changed execution state'
     assert summary['all_original_bodies_retained'] and summary['source_candidates_unchanged']
     report={'passed':True,'task_complete':task_complete,'run_status':summary['status'],
             'remaining_goals':sorted(remaining),'objects':sorted(names),'executions':records,

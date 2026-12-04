@@ -129,6 +129,35 @@ class WorkbenchTests(unittest.TestCase):
             self.assertNotIn('shell', launch.call_args.kwargs)
             self.assertEqual(result['status'], 'running')
 
+    def test_experimental_switches_are_explicit_and_written_to_config(self):
+        jobs = server.Jobs(self.root / '.cache/jobs')
+        python = self.root / '.venv-sim/Scripts/python.exe'
+        python.parent.mkdir(parents=True)
+        python.touch()
+        scene = {'id': 'runs/test/scene.json', 'objects': [{'name': 'goal'}],
+                 'observation_ranking_supported': True}
+        with patch.object(server, 'catalog', return_value={'scenes': [scene]}), \
+             patch.object(server.subprocess, 'Popen') as launch, patch.object(server.threading, 'Thread'):
+            launch.return_value = Mock(pid=123)
+            jobs.start({'action': 'automatic', 'scene': scene['id'], 'target': 'goal',
+                        'count': 200, 'observation_ranking': True, 'lookahead': True})
+            args = launch.call_args.args[0]
+            config = server.read(args[args.index('--config')+1])
+            self.assertTrue(config['observation_ranking']['enabled'])
+            self.assertTrue(config['lookahead']['enabled'])
+            self.assertEqual(config['lookahead']['candidate_limit'], 200)
+
+    def test_experimental_switch_rejects_unsupported_scene_and_string_boolean(self):
+        jobs = server.Jobs(self.root / '.cache/jobs')
+        scene = {'id': 'runs/test/scene.json', 'objects': [{'name': 'goal'}]}
+        request = {'action': 'automatic', 'scene': scene['id'], 'target': 'goal'}
+        with patch.object(server, 'catalog', return_value={'scenes': [scene]}), \
+             patch.object(server.subprocess, 'Popen') as launch:
+            for update in ({'observation_ranking': True}, {'lookahead': 'false'}):
+                with self.assertRaises(ValueError):
+                    jobs.start({**request, **update})
+            launch.assert_not_called()
+
 
 if __name__ == '__main__':
     unittest.main()

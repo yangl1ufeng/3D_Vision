@@ -1,0 +1,345 @@
+{
+  "attempts": [
+    {
+      "index": 1,
+      "depth": 1,
+      "parent": [],
+      "target": "cup",
+      "candidate_id": 38,
+      "drop_xy_robot_m": [
+        0.2,
+        -0.35
+      ],
+      "task_success": true,
+      "failure_stage": null,
+      "error": null,
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\innovation_tests\\L2_physics_20261202_v1\\preview_001\\preview_result.json"
+    },
+    {
+      "index": 2,
+      "depth": 1,
+      "parent": [],
+      "target": "cup",
+      "candidate_id": 38,
+      "drop_xy_robot_m": [
+        0.35,
+        -0.35
+      ],
+      "task_success": true,
+      "failure_stage": null,
+      "error": null,
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\innovation_tests\\L2_physics_20261202_v1\\preview_002\\preview_result.json"
+    },
+    {
+      "index": 3,
+      "depth": 2,
+      "parent": [
+        {
+          "target": "cup",
+          "candidate_id": 38,
+          "drop_xy_robot_m": [
+            0.2,
+            -0.35
+          ]
+        }
+      ],
+      "target": "VE",
+      "candidate_id": 67,
+      "drop_xy_robot_m": [
+        0.5,
+        0.31
+      ],
+      "task_success": false,
+      "failure_stage": "lift",
+      "error": "PlanningError: fine_validation_rejected: {'kind': 'environment_collision', 'object': 'table', 'link': 'left_inner_finger_pad', 'distance_m': 0.00190564507784881}",
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\innovation_tests\\L2_physics_20261202_v1\\preview_003\\preview_result.json"
+    },
+    {
+      "index": 4,
+      "depth": 2,
+      "parent": [
+        {
+          "target": "cup",
+          "candidate_id": 38,
+          "drop_xy_robot_m": [
+            0.2,
+            -0.35
+          ]
+        }
+      ],
+      "target": "milk",
+      "candidate_id": 33,
+      "drop_xy_robot_m": [
+        0.65,
+        0.25
+      ],
+      "task_success": true,
+      "failure_stage": null,
+      "error": null,
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\innovation_tests\\L2_physics_20261202_v1\\preview_004\\preview_result.json"
+    },
+    {
+      "index": 5,
+      "depth": 2,
+      "parent": [
+        {
+          "target": "cup",
+          "candidate_id": 38,
+          "drop_xy_robot_m": [
+            0.2,
+            -0.35
+          ]
+        }
+      ],
+      "target": "milk",
+      "candidate_id": 33,
+      "drop_xy_robot_m": [
+        0.8,
+        0.25
+      ],
+      "task_success": true,
+      "failure_stage": null,
+      "error": null,
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\innovation_tests\\L2_physics_20261202_v1\\preview_005\\preview_result.json"
+    },
+    {
+      "index": 6,
+      "depth": 2,
+      "parent": [
+        {
+          "target": "cup",
+          "candidate_id": 38,
+          "drop_xy_robot_m": [
+            0.35,
+            -0.35
+          ]
+        }
+      ],
+      "target": "VE",
+      "candidate_id": 67,
+      "drop_xy_robot_m": [
+        0.5,
+        0.31
+      ],
+      "task_success": false,
+      "failure_stage": "lift",
+      "error": "PlanningError: fine_validation_rejected: {'kind': 'environment_collision', 'object': 'table', 'link': 'left_inner_finger_pad', 'distance_m': 0.0019054865391566703}",
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\innovation_tests\\L2_physics_20261202_v1\\preview_006\\preview_result.json"
+    },
+    {
+      "index": 7,
+      "depth": 2,
+      "parent": [
+        {
+          "target": "cup",
+          "candidate_id": 38,
+          "drop_xy_robot_m": [
+            0.35,
+            -0.35
+          ]
+        }
+      ],
+      "target": "milk",
+      "candidate_id": 33,
+      "drop_xy_robot_m": [
+        0.65,
+        0.25
+      ],
+      "task_success": true,
+      "failure_stage": null,
+      "error": null,
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\innovation_tests\\L2_physics_20261202_v1\\preview_007\\preview_result.json"
+    },
+    {
+      "index": 8,
+      "depth": 2,
+      "parent": [
+        {
+          "target": "cup",
+          "candidate_id": 38,
+          "drop_xy_robot_m": [
+            0.35,
+            -0.35
+          ]
+        }
+      ],
+      "target": "milk",
+      "candidate_id": 33,
+      "drop_xy_robot_m": [
+        0.8,
+        0.25
+      ],
+      "task_success": true,
+      "failure_stage": null,
+      "error": null,
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\innovation_tests\\L2_physics_20261202_v1\\preview_008\\preview_result.json"
+    },
+    {
+      "index": 9,
+      "depth": 3,
+      "parent": [
+        {
+          "target": "cup",
+          "candidate_id": 38,
+          "drop_xy_robot_m": [
+            0.2,
+            -0.35
+          ]
+        },
+        {
+          "target": "milk",
+          "candidate_id": 33,
+          "drop_xy_robot_m": [
+            0.65,
+            0.25
+          ]
+        }
+      ],
+      "target": "VE",
+      "candidate_id": 67,
+      "drop_xy_robot_m": [
+        0.5,
+        0.31
+      ],
+      "task_success": false,
+      "failure_stage": "lift",
+      "error": "PlanningError: fine_validation_rejected: {'kind': 'environment_collision', 'object': 'table', 'link': 'left_inner_finger_pad', 'distance_m': 0.0019067380634177917}",
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\innovation_tests\\L2_physics_20261202_v1\\preview_009\\preview_result.json"
+    },
+    {
+      "index": 10,
+      "depth": 3,
+      "parent": [
+        {
+          "target": "cup",
+          "candidate_id": 38,
+          "drop_xy_robot_m": [
+            0.2,
+            -0.35
+          ]
+        },
+        {
+          "target": "milk",
+          "candidate_id": 33,
+          "drop_xy_robot_m": [
+            0.65,
+            0.25
+          ]
+        }
+      ],
+      "target": "VE",
+      "candidate_id": 190,
+      "drop_xy_robot_m": [
+        0.5,
+        0.31
+      ],
+      "task_success": true,
+      "failure_stage": null,
+      "error": null,
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\innovation_tests\\L2_physics_20261202_v1\\preview_010\\preview_result.json"
+    },
+    {
+      "index": 11,
+      "depth": 3,
+      "parent": [
+        {
+          "target": "cup",
+          "candidate_id": 38,
+          "drop_xy_robot_m": [
+            0.35,
+            -0.35
+          ]
+        },
+        {
+          "target": "milk",
+          "candidate_id": 33,
+          "drop_xy_robot_m": [
+            0.65,
+            0.25
+          ]
+        }
+      ],
+      "target": "VE",
+      "candidate_id": 67,
+      "drop_xy_robot_m": [
+        0.5,
+        0.31
+      ],
+      "task_success": false,
+      "failure_stage": "lift",
+      "error": "PlanningError: fine_validation_rejected: {'kind': 'environment_collision', 'object': 'table', 'link': 'left_inner_finger_pad', 'distance_m': 0.0019651588092644227}",
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\innovation_tests\\L2_physics_20261202_v1\\preview_011\\preview_result.json"
+    },
+    {
+      "index": 12,
+      "depth": 3,
+      "parent": [
+        {
+          "target": "cup",
+          "candidate_id": 38,
+          "drop_xy_robot_m": [
+            0.35,
+            -0.35
+          ]
+        },
+        {
+          "target": "milk",
+          "candidate_id": 33,
+          "drop_xy_robot_m": [
+            0.65,
+            0.25
+          ]
+        }
+      ],
+      "target": "VE",
+      "candidate_id": 190,
+      "drop_xy_robot_m": [
+        0.5,
+        0.31
+      ],
+      "task_success": true,
+      "failure_stage": null,
+      "error": null,
+      "result": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\innovation_tests\\L2_physics_20261202_v1\\preview_012\\preview_result.json"
+    }
+  ],
+  "lookahead": "D:\\3D_Vision\\projects\\graspgen_feasibility\\runs\\innovation_tests\\L2_physics_20261202_v1\\lookahead.json",
+  "selected": {
+    "setting": {
+      "target": "cup",
+      "drop_xy_robot_m": [
+        0.2,
+        -0.35
+      ]
+    },
+    "candidate_id": 38,
+    "reason": {
+      "target": "cup",
+      "reason": "clear_blocker",
+      "unlocks": [
+        {
+          "target": "VE",
+          "candidate_id": 67,
+          "blockers": [
+            "cup"
+          ]
+        },
+        {
+          "target": "VE",
+          "candidate_id": 190,
+          "blockers": [
+            "cup",
+            "milk"
+          ]
+        },
+        {
+          "target": "milk",
+          "candidate_id": 33,
+          "blockers": [
+            "cup"
+          ]
+        }
+      ]
+    }
+  }
+}

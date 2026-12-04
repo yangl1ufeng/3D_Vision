@@ -1,0 +1,38 @@
+{
+  "status": "interrupted",
+  "phase": "initial_candidate_screening",
+  "goal_targets": [
+    "VE"
+  ],
+  "steps": [],
+  "completed_objects": [],
+  "remaining_goals": [
+    "VE"
+  ],
+  "grasp_executed": false,
+  "elapsed_seconds": 977.6754755973816,
+  "screened_objects": [
+    "cup",
+    "lotion"
+  ],
+  "experimental_methods": {
+    "observation_ranking": {
+      "enabled": true,
+      "surface_tolerance_m": 0.008,
+      "contact_weight": 0.35,
+      "approach_weight": 0.15
+    },
+    "lookahead": {
+      "enabled": true,
+      "beam_width": 2,
+      "max_clear_moves": 2,
+      "candidate_limit": 200,
+      "parking_limit": 2,
+      "max_successors_per_node": 3,
+      "max_trials_per_node": 12,
+      "max_seconds": 900
+    }
+  },
+  "source_candidates_unchanged": true,
+  "reason": "Stopped explicitly after the separate reduced-pool physics integration regression completed. Full-pool search and comparative benefit remain unvalidated."
+}

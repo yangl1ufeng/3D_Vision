@@ -61,6 +61,10 @@ function updateButtons(){
   $('#run-auto').disabled=running||!state.scene;
   $('#prepare').disabled=running||!state.scene;
   $('#run-replay').disabled=running||!state.scene?.replay;
+  $('#observation-ranking').disabled=running||!state.scene?.observation_ranking_supported;
+  if(!state.scene?.observation_ranking_supported)$('#observation-ranking').checked=false;
+  $('#observation-hint').textContent=state.scene?.observation_ranking_supported?'利用融合观测评价抓取附近的几何可靠性。':'此场景缺少融合配准与观测来源，暂不支持可信度排序。';
+  $('#lookahead').disabled=running||!state.scene;
   $$('[data-action],[data-segment]').forEach(el=>el.disabled=running);
 }
 async function loadCloud(){
@@ -160,12 +164,12 @@ async function showRun(id){
   if(!run){toast('尚未生成完整摘要，请先查看任务日志。',true);return;}
   $('#result-title').textContent=run.name;$('#result-kind').textContent=run.kind;
   const metrics=run.metrics.filter(m=>m.target);
-  $('#result-content').innerHTML=`${badge(run.status)}<p class="result-description">${esc(run.kind==='固定方案回放'?'使用已选定的候选和顺序进行连续仿真；不能视为一次新的自动搜索成功。':'动作由本轮自动搜索选择。未完成和被拒绝的尝试均保留在实验记录中。')}</p>${run.animation?`<img class="result-animation" src="${esc(run.animation)}" alt="${esc(run.name)} 连续执行动画">`:'<div class="empty">本次实验没有保存连续执行动画。</div>'}${metrics.length?`<div class="result-metrics table-wrap"><table><thead><tr><th>物品</th><th>最低抬升</th><th>双指接触</th><th>放置平面误差</th></tr></thead><tbody>${metrics.map(m=>`<tr><td>${esc(m.target)}</td><td>${Number.isFinite(m.hold_min_lift_m)?(m.hold_min_lift_m*100).toFixed(2)+' cm':'—'}</td><td>${Number.isFinite(m.dual_contact_fraction)?(m.dual_contact_fraction*100).toFixed(0)+'%':'—'}</td><td>${Number.isFinite(m.placement_xy_error_m)?(m.placement_xy_error_m*1000).toFixed(2)+' mm':'—'}</td></tr>`).join('')}</tbody></table></div>`:''}<div class="result-links">${[['summary','原始摘要'],['audit','核验记录'],['report','实验报告'],['animation','打开动画']].filter(([key])=>run[key]).map(([key,label])=>`<a href="${esc(run[key])}" target="_blank" rel="noopener">${label}</a>`).join('')}</div><p class="result-description">${run.verified?'已保存通过的记录核验。':'未发现通过的独立核验记录。'} 仿真采用简化碰撞模型与假设物性，不代表真实机械臂成功率。</p>`;
+  $('#result-content').innerHTML=`${badge(run.status)}<p class="result-description">${esc(run.kind==='固定方案回放'?'使用已选定的候选和顺序进行连续仿真；不能视为一次新的自动搜索成功。':'动作由本轮自动搜索选择。未完成和被拒绝的尝试均保留在实验记录中。')}</p>${run.animation?`<img class="result-animation" src="${esc(run.animation)}" alt="${esc(run.name)} 连续执行动画">`:'<div class="empty">本次实验没有保存连续执行动画。</div>'}${metrics.length?`<div class="result-metrics table-wrap"><table><thead><tr><th>物品</th><th>最低抬升</th><th>双指接触</th><th>放置平面误差</th></tr></thead><tbody>${metrics.map(m=>`<tr><td>${esc(m.target)}</td><td>${Number.isFinite(m.hold_min_lift_m)?(m.hold_min_lift_m*100).toFixed(2)+' cm':'—'}</td><td>${Number.isFinite(m.dual_contact_fraction)?(m.dual_contact_fraction*100).toFixed(0)+'%':'—'}</td><td>${Number.isFinite(m.placement_xy_error_m)?(m.placement_xy_error_m*1000).toFixed(2)+' mm':'—'}</td></tr>`).join('')}</tbody></table></div>`:''}<div class="result-links">${[['summary','原始摘要'],['observation_ranking','观测排序依据'],['audit','核验记录'],['report','实验报告'],['animation','打开动画']].filter(([key])=>run[key]).map(([key,label])=>`<a href="${esc(run[key])}" target="_blank" rel="noopener">${label}</a>`).join('')}</div><p class="result-description">${run.verified?'已保存通过的记录核验。':'未发现通过的独立核验记录。'} 仿真采用简化碰撞模型与假设物性，不代表真实机械臂成功率。</p>`;
   $('#result-dialog').showModal();
 }
 async function start(action,extra={}){
   if(state.busy)return;state.busy=true;updateButtons();
-  try{const job=await api('/api/jobs',{action,scene:state.scene?.id,target:state.target,count:Number($('#candidate-count').value),...extra});state.logId=job.id;await refresh();navigate('tasks');await readLog();toast(job.message);}
+  try{const job=await api('/api/jobs',{action,scene:state.scene?.id,target:state.target,count:Number($('#candidate-count').value),observation_ranking:$('#observation-ranking').checked,lookahead:$('#lookahead').checked,...extra});state.logId=job.id;await refresh();navigate('tasks');await readLog();toast(job.message);}
   catch(error){toast(error.message,true);}finally{state.busy=false;updateButtons();}
 }
 async function readLog(){if(!state.logId)return;try{const data=await api('/api/log?id='+encodeURIComponent(state.logId));$('#job-log').textContent=data.text||'任务刚刚启动，等待程序输出…';const job=state.data?.jobs.find(j=>j.id===state.logId);$('#log-title').textContent=job?job.title+' · 日志':'运行日志';}catch(error){$('#job-log').textContent=error.message;}}

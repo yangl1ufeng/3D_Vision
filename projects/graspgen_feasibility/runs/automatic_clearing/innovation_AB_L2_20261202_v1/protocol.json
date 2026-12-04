@@ -1,0 +1,42 @@
+{
+  "scene_fingerprint": "87a0b70b6a5e06d9dd319dad52b57a755a77647d03a7a1972a248face6c7b5b8",
+  "source_sha256": {
+    "simulation/automatic_clearing.py": "c12fc3b27068d2fc1cbc39dcfdc527c8bb62ad08bd333a1c5be93378cf1e8d9f",
+    "simulation/sequential_recovery.py": "94e7111440ab7e510d00aba7cc4188226081f65530751a7154932068f8ba2d05",
+    "simulation/planning.py": "59e471b844344c8fdb4f03a63f44c8a4f0b8b02bce4134f8a93d557ee42e6ca0",
+    "simulation/planned_demo.py": "840fdea7b6225b7099f72c4ebfc46b7691e825dab98b1f7cffa906864d56343b",
+    "simulation/observation_ranking.py": "9120ced860307f43a054605002bfff7f3e343cdc72f27878f2ccb47facf7a358",
+    "simulation/clearing_lookahead.py": "269ccb2aa737fa73e1ba154ed3784696fd22d6efbd0e04e1abe1984702335906"
+  },
+  "ik_position_tolerance_m": 0.002,
+  "ik_orientation_tolerance_deg": 2,
+  "ik_initializations": 33,
+  "planning_clearance_m": 0.004,
+  "validation_joint_step_rad": 0.005,
+  "execution_penetration_limit_m": 0.001,
+  "minimum_hold_lift_m": 0.1,
+  "minimum_dual_contact_fraction": 0.95,
+  "hold_steps": 720,
+  "simulation_hz": 240,
+  "search": "Complete-action bounded beam",
+  "experimental_methods": {
+    "observation_ranking": {
+      "enabled": true,
+      "surface_tolerance_m": 0.008,
+      "contact_weight": 0.35,
+      "approach_weight": 0.15
+    },
+    "lookahead": {
+      "enabled": true,
+      "beam_width": 2,
+      "max_clear_moves": 2,
+      "candidate_limit": 200,
+      "parking_limit": 2,
+      "max_successors_per_node": 3,
+      "max_trials_per_node": 12,
+      "max_seconds": 900
+    }
+  },
+  "candidate_pose_reuse": "Only if original target translation differs by less than 1 mm and rotation matrix norm differs by less than 0.01",
+  "blocker_edges": "Path-specific witnesses; not proofs of globally unavoidable obstruction"
+}

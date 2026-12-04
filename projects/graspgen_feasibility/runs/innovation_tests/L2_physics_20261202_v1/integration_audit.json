@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "checks": [
+    "complete plan branch continuity",
+    "actual execution continuity",
+    "all original bodies retained",
+    "all neighbors remain obstacles",
+    "raw candidate poses and hashes unchanged",
+    "original hold and collision criteria"
+  ],
+  "scope": "Historical reduced candidate integration fixture only"
+}

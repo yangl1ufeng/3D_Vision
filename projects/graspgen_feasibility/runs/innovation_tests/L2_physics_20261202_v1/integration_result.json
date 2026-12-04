@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "previews": 12,
+  "complete_plans": 2,
+  "selected_cost": 2.7464071457396257,
+  "steps": [
+    {
+      "target": "cup",
+      "candidate_id": 38,
+      "task_success": true,
+      "hold_min_lift_m": 0.14118409213765695,
+      "hold_both_fingers_contact_fraction": 1.0,
+      "failure_stage": null,
+      "error": null
+    },
+    {
+      "target": "milk",
+      "candidate_id": 33,
+      "task_success": true,
+      "hold_min_lift_m": 0.1400920663591626,
+      "hold_both_fingers_contact_fraction": 1.0,
+      "failure_stage": null,
+      "error": null
+    },
+    {
+      "target": "VE",
+      "candidate_id": 190,
+      "task_success": true,
+      "hold_min_lift_m": 0.13630031107431412,
+      "hold_both_fingers_contact_fraction": 1.0,
+      "failure_stage": null,
+      "error": null
+    }
+  ],
+  "source_candidates_unchanged": true,
+  "elapsed_seconds": 356.3999057000001,
+  "scope": "Reduced historical candidate fixture; not a full-pool automatic success or comparative benefit."
+}

@@ -91,7 +91,7 @@ def relevant_actions(graph, goals, moved):
             return
         rows = [r for r in graph.get(target,[]) if r['status']=='blocked'
                 and not set(r['blockers']) & set(moved)]
-        for row in sorted(rows,key=lambda r:(len(r['blockers']),-r['score'])):
+        for row in sorted(rows,key=lambda r:(len(r['blockers']),-r.get('selection_score',r['score']))):
             for blocker in row['blockers']:
                 if blocker in direct:
                     value=(1,depth+len(row['blockers']),blocker)
@@ -148,11 +148,15 @@ def prepare_candidates(config, spec, out):
                 'source_candidate_sha256':digest(source)} for cid in np.argsort(-scores)]
     write(out/'candidate_manifest.json',{'root':str(root),'all_objects_prepared_before_motion':True,
           'objects':{n:{'count':len(v),'sha256':v[0]['source_candidate_sha256']} for n,v in result.items()}})
+    if config.get('observation_ranking',{}).get('enabled',False):
+        from .observation_ranking import apply_ranking
+        result=apply_ranking(result,spec,config['observation_ranking'],out)
     return result,root
 
 
 def physical_state(demo):
     return {'poses':{name:p.getBasePositionAndOrientation(body) for name,body in demo.object_bodies.items()},
+            'velocities':{name:p.getBaseVelocity(body) for name,body in demo.object_bodies.items()},
             'joints':[list(p.getJointState(demo.robot,j)[:2]) for j in range(p.getNumJoints(demo.robot))]}
 
 
@@ -291,21 +295,26 @@ def preview_worker(request_path):
         # Initialization of a disposable copy only; never used in execution client.
         for name,pose in request['state']['poses'].items():
             p.resetBasePositionAndOrientation(demo.object_bodies[name],*pose)
+            if name in request['state'].get('velocities',{}):
+                p.resetBaseVelocity(demo.object_bodies[name],*request['state']['velocities'][name])
         for joint,(position,velocity) in enumerate(request['state']['joints']):
             p.resetJointState(demo.robot,joint,position,velocity)
         install_sync(demo)
         enable_multistart(demo.scene,demo.adapter.home)
         result=step(demo,spec,request['setting'],request['candidate'],out,record_frames=False)
         result['disposable_preview_only']=True
+        if result['task_success']:
+            result['final_state']=physical_state(demo)
         write(out/'result.json',result)
     finally:
         demo.scene.close();p.disconnect(demo.client)
 
 
-def preview(demo,spec,setting,candidate,out,timeout):
+def preview(demo,spec,setting,candidate,out,timeout,state=None):
+    began=time.perf_counter()
     out.mkdir(parents=True,exist_ok=False)
     spec.save(out/'source_scene.json')
-    write(out/'request.json',{'scene':str(out/'source_scene.json'),'state':physical_state(demo),
+    write(out/'request.json',{'scene':str(out/'source_scene.json'),'state':physical_state(demo) if state is None else state,
           'setting':setting,'candidate':candidate,'output':str(out/'simulation')})
     try:
         with (out/'worker.log').open('w',encoding='utf-8') as log:
@@ -317,11 +326,62 @@ def preview(demo,spec,setting,candidate,out,timeout):
             result=json.loads((out/'simulation/result.json').read_text(encoding='utf-8'))
     except subprocess.TimeoutExpired:
         result={'task_success':False,'failure_stage':'preview_budget','error':'preview_timeout'}
+    result['preview_elapsed_seconds']=time.perf_counter()-began
+    result['preview_result_path']=str(out/'preview_result.json')
     write(out/'preview_result.json',result)
     return result
 
 
+def choose_lookahead(demo,spec,graph,goals,moved,config,round_out,state,budget,decision):
+    from .clearing_lookahead import search, settings
+    options=settings(config['lookahead'])
+    reserved=[(spec.drop_xy.tolist(),max(footprint(spec.geometry['objects'][n]) for n in goals))] if len(goals)==1 else []
+
+    def proposals(current_graph,parked,current_state):
+        actions=relevant_actions(current_graph,goals,parked)
+        choices=[]
+        for action in actions:
+            name=action['target']
+            slots=([{'xy':spec.drop_xy.tolist()}] if len(goals)==1 and name==goals[0] else
+                   parking_options(spec,current_state['poses'],name,reserved,
+                       config.get('parking_grid_m',.15),config.get('parking_clearance_m',.05)))
+            rows=[r for r in current_graph[name] if r['status']=='direct'][:options['candidate_limit']]
+            choices.append((action,slots[:options['parking_limit']],rows))
+        # Interleave objects, candidates, then parking alternatives.
+        for slot_index in range(options['parking_limit']):
+            for candidate_index in range(options['candidate_limit']):
+                for action,slots,rows in choices:
+                    if slot_index<len(slots) and candidate_index<len(rows):
+                        yield ({'target':action['target'],'drop_xy_robot_m':slots[slot_index]['xy']},
+                               rows[candidate_index],action)
+
+    def simulate(current_state,setting,candidate,index,seconds):
+        print('Lookahead preview',index,setting['target'],candidate['candidate_id'],flush=True)
+        return preview(demo,spec,setting,candidate,round_out/f'preview_{index:03d}',
+                       min(config.get('preview_timeout_seconds',180),seconds),state=current_state)
+
+    def emit(report):
+        write(round_out/'lookahead.json',report)
+        decision['attempts']=report['attempts']
+        write(round_out/'decision.json',decision)
+
+    report=search(state,graph,goals,moved,config['lookahead'],budget,proposals,simulate,
+                  lambda result:preview_blocker(result,spec.geometry['objects']),emit,
+                  lambda current,name:unchanged_target(spec,name,current['poses'][name]))
+    decision['lookahead']=str(round_out/'lookahead.json')
+    if report['selected_plan']:
+        first=report['selected_plan']['plan'][0]
+        return first['setting'],first['candidate'],first['action']
+    return None
+
+
 def run(config,out):
+    if config.get('lookahead',{}).get('enabled',False):
+        from .clearing_lookahead import settings
+        settings(config['lookahead'])
+    if config.get('observation_ranking',{}).get('enabled',False):
+        from .observation_ranking import settings
+        settings(config['observation_ranking'])
     out=Path(out).resolve();out.mkdir(parents=True,exist_ok=False)
     began=time.perf_counter()
     spec=load_scene(PROJECT/config['scene'])
@@ -353,18 +413,21 @@ def run(config,out):
     write(out/'protocol.json',{'scene_fingerprint':spec.fingerprint,
         'source_sha256':{name:digest(PROJECT/name) for name in (
             'simulation/automatic_clearing.py','simulation/sequential_recovery.py',
-            'simulation/planning.py','simulation/planned_demo.py')},
+            'simulation/planning.py','simulation/planned_demo.py',
+            'simulation/observation_ranking.py','simulation/clearing_lookahead.py')},
         'ik_position_tolerance_m':.002,'ik_orientation_tolerance_deg':2,
         'ik_initializations':33,'planning_clearance_m':.004,'validation_joint_step_rad':.005,
         'execution_penetration_limit_m':.001,'minimum_hold_lift_m':.10,
         'minimum_dual_contact_fraction':.95,'hold_steps':720,'simulation_hz':240,
-        'search':'Greedy dependencies, finite candidates, grid slots, and full physics preview budget',
+        'search':'Complete-action bounded beam' if config.get('lookahead',{}).get('enabled',False) else 'Greedy dependencies, finite candidates, grid slots, and full physics preview budget',
+        'experimental_methods':{k:config.get(k,{'enabled':False}) for k in ('observation_ranking','lookahead')},
         'candidate_pose_reuse':'Only if original target translation differs by less than 1 mm and rotation matrix norm differs by less than 0.01',
         'blocker_edges':'Path-specific witnesses; not proofs of globally unavoidable obstruction'})
     summary={'status':'running','goal_targets':goals,'steps':[],'decisions':[],
-             'candidate_selection':'unchanged GraspGen poses, score descending',
+             'candidate_selection':'unchanged GraspGen poses, local observation ranking' if config.get('observation_ranking',{}).get('enabled',False) else 'unchanged GraspGen poses, score descending',
+             'experimental_methods':{k:config.get(k,{'enabled':False}) for k in ('observation_ranking','lookahead')},
              'collision_margin_m':.004,'preview_physics_separate_from_execution':True,
-             'limitations':'Bounded greedy search, fixed-pose upright proxies, inactive objects static; no guarantee of globally minimal moves.'}
+             'limitations':'Bounded heuristic search, fixed-pose upright proxies, inactive objects static; no guarantee of globally minimal moves.'}
     demo=RecordedDemo(out)
     moved=set();frames=[]
     try:
@@ -379,13 +442,22 @@ def run(config,out):
                 summary['status']='success';break
             round_out=out/f'round_{round_index+1:02d}'
             round_out.mkdir()
+            screen_began=time.perf_counter()
             graph=screen_all(demo,spec,candidates,moved,round_out)
             actions=relevant_actions(graph,goals,moved)
-            decision={'round':round_index+1,'ranked_actions':actions,'attempts':[]}
+            decision={'round':round_index+1,'ranked_actions':actions,'attempts':[],
+                      'screening_seconds':time.perf_counter()-screen_began}
             selected=None
             budget=config.get('max_previews_per_round',60)
             state=physical_state(demo)
-            for action in actions:
+            use_lookahead=config.get('lookahead',{}).get('enabled',False)
+            if use_lookahead:
+                remaining=config.get('max_moves',len(candidates))-round_index
+                search_config=copy.deepcopy(config)
+                clear_cap=max(0,remaining-len(set(goals)-moved))
+                search_config['lookahead']['max_clear_moves']=min(config['lookahead'].get('max_clear_moves',2),clear_cap)
+                selected=choose_lookahead(demo,spec,graph,goals,moved,search_config,round_out,state,budget,decision)
+            for action in ([] if use_lookahead else actions):
                 name=action['target']
                 # A single requested target has a reserved final destination.
                 # All-object mode uses separate automatically selected slots.
@@ -444,7 +516,7 @@ def run(config,out):
                     break
             summary['decisions'].append(str(round_out/'decision.json'))
             if selected is None:
-                summary.update(status='needs_review',reason='No complete action passed within configured search budget; no execution attempted in this round')
+                summary.update(status='needs_review',reason=('No complete goal plan found within lookahead budget; no execution attempted in this round' if use_lookahead else 'No complete action passed within configured search budget; no execution attempted in this round'))
                 write(round_out/'decision.json',decision);break
             setting,candidate,action=selected
             decision['selected']={'setting':setting,'candidate_id':candidate['candidate_id'],'reason':action}
@@ -491,8 +563,11 @@ def write_report(out,summary):
             '',f"耗时 {summary['elapsed_seconds']:.1f} 秒；保留全部原始物体：{summary['all_original_bodies_retained']}；候选文件未改变：{summary['source_candidates_unchanged']}。",
             '',f"尚未完成的目标：{summary['remaining_goals']}。",'',
             '预演在独立进程进行，失败预演不计为执行成功。真实执行记录位于 execution_*；实际失败立即停止，保留达到的位置，不回滚物体。',
-            '', '限制：这是有限预算的贪心搜索，不保证最少搬运次数或所有可行解。阻挡关系针对已找到的路径；暂存区来自配置桌面平面，并不证明该区域已被相机完整观测。',
+            '', '限制：这是有限预算的启发式搜索，不保证最少搬运次数或所有可行解。阻挡关系针对已找到的路径；暂存区来自配置桌面平面，并不证明该区域已被相机完整观测。',
             '非活动物品仍采用静态障碍物假设；质量、摩擦与简化外形沿用现有仿真。新场景、倾斜堆叠和未分割背景需要另外验证。','']
+    methods=summary.get('experimental_methods',{})
+    lines+=['',f"观测可信度排序：{methods.get('observation_ranking',{}).get('enabled',False)}；完整动作前瞻：{methods.get('lookahead',{}).get('enabled',False)}。",
+            '启用前瞻时，lookahead.json 记录完整目标计划及分支预算；中间动作预演成功不等于目标完成。','']
     (out/'report.md').write_text('\n'.join(lines),encoding='utf-8')
 
 
@@ -501,6 +576,8 @@ def main():
     parser.add_argument('--config',type=Path)
     parser.add_argument('--output',type=Path)
     parser.add_argument('--prepare-only',action='store_true',help='Prepare all candidates and validate scene; never execute grasps')
+    parser.add_argument('--observation-ranking',action='store_true',help='Enable local RGB-D evidence ranking (registered fused scenes only)')
+    parser.add_argument('--lookahead',action='store_true',help='Require a complete goal plan in bounded disposable physics search')
     targets=parser.add_mutually_exclusive_group()
     targets.add_argument('--targets',nargs='+',help='Requested object names; other objects may be cleared')
     targets.add_argument('--all-targets',action='store_true',help='Process every named object into separate auto-selected slots')
@@ -511,6 +588,10 @@ def main():
     if not args.config:
         parser.error('--config is required')
     config=json.loads(args.config.read_text(encoding='utf-8-sig'))
+    if args.observation_ranking:
+        config.setdefault('observation_ranking',{})['enabled']=True
+    if args.lookahead:
+        config.setdefault('lookahead',{})['enabled']=True
     if args.prepare_only:
         config['prepare_only']=True
     if args.all_targets:

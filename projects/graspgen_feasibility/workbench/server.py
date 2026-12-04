@@ -79,6 +79,7 @@ def scene_record(path):
             'reprojection': asset(path.parent / 'reprojection_check.png'),
             'has_cloud': bool(asset(data.get('pointcloud_path', ''))),
             'fusion': bool(geo.get('segmentation_views')), 'checked': checked,
+            'observation_ranking_supported': bool(geo.get('registration') and geo.get('fusion_report')),
             'validation': asset(validation), 'target': data.get('target'),
             'replay': relative(path) == PREFERRED and (PROJECT / REPLAY_CONFIG).exists()}
 
@@ -101,6 +102,8 @@ def run_record(path):
             'elapsed': data.get('elapsed_seconds'), 'animation': asset(path.parent / 'sequence.gif'),
             'overview': asset(path.parent / 'sequence_overview.png'),
             'report': asset(path.parent / 'report.md'), 'summary': asset(path),
+            'observation_ranking': asset(path.parent / 'observation_ranking.json'),
+            'experimental_methods': data.get('experimental_methods', {}),
             'audit': asset(audit_path), 'verified': bool(audit.get('passed')),
             'metrics': audit.get('executions', []), 'mtime': path.stat().st_mtime}
 
@@ -247,6 +250,14 @@ class Jobs:
                 config = {'scene': selected, 'goal_targets': [request['target']], 'candidate_count': count,
                           'parking_grid_m': .15, 'parking_clearance_m': .05, 'max_parking_positions': 20,
                           'max_previews_per_round': 60, 'preview_timeout_seconds': 180, 'max_moves': 5}
+                for key in ('observation_ranking', 'lookahead'):
+                    enabled = request.get(key, False)
+                    if type(enabled) is not bool:
+                        raise ValueError('实验功能开关必须为布尔值')
+                    config[key] = {'enabled': enabled}
+                if config['observation_ranking']['enabled'] and not known[selected].get('observation_ranking_supported'):
+                    raise ValueError('观测可信度排序需要带相机配准与采集来源的融合场景')
+                config['lookahead']['candidate_limit'] = count
                 config_path = self.folder / f'config_{stamp}.json'
                 config_path.write_text(json.dumps(config, indent=2), encoding='utf-8')
                 args = ['-m', 'simulation.automatic_clearing', '--config', str(config_path), '--output', output]
